@@ -1,0 +1,26 @@
+[
+  {
+    "project": "frameworks/base",
+    "base_revision": "008444ab4b0b846a884dcbe6de97d8d5cd4e7451",
+    "patch": "patches/frameworks_base/0001-stilldroid-local-changes.patch",
+    "sha256": "8760f5acc3efead6cdee7f1c53ac0286365cf2ce77e803e9bd6820478e60e174",
+    "changed_files": 4,
+    "check": "git apply --cached --check against private HEAD index: PASS"
+  },
+  {
+    "project": "packages/apps/Contacts",
+    "base_revision": "820a8a55030a17a540920e6f2b00a61cf6c8dfcd",
+    "patch": "patches/packages_apps_Contacts/0001-stilldroid-local-changes.patch",
+    "sha256": "2e2f074993c03bb9a2d4b88265d4fc530d57f76513854ded734e4eef58b21301",
+    "changed_files": 56,
+    "check": "git apply --cached --check against private HEAD index: PASS"
+  },
+  {
+    "project": "packages/apps/Settings",
+    "base_revision": "b4105a769c098f3a9e80f4f97487cde1118c9ffd",
+    "patch": "patches/packages_apps_Settings/0001-stilldroid-local-changes.patch",
+    "sha256": "708a551d26c090d3f39f57e3494da52c50d87c05f431b50e11bb14f6e517ba59",
+    "changed_files": 56,
+    "check": "git apply --cached --check against private HEAD index: PASS"
+  }
+]

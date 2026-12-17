@@ -1,0 +1,47 @@
+{
+  "status": "BLOCKED_NOT_BUILDABLE_NOT_FLASHABLE",
+  "blockers": [
+    {
+      "id": "VINTF_KERNEL_FCM5",
+      "kind": "observed_tool_failure",
+      "exit_code": 65,
+      "error": "ERROR: files are incompatible: Runtime info and framework compatibility matrix are incompatible: No kernel entry found for kernel version 4.14 at kernel FCM version 5. The following kernel requirements are checked:",
+      "log": "logs/checkvintf-aosp-metadata-stock-vendor-stock-kernel.stderr.txt"
+    },
+    {
+      "id": "VINTF_HAL_CONTRACT",
+      "kind": "observed_tool_failure",
+      "error": "The following instances are in the device manifest but not specified in framework compatibility matrix:",
+      "log": "logs/checkvintf-aosp-metadata-stock-vendor-stock-kernel.stderr.txt",
+      "scope": "Generated Cuttlefish framework metadata is NOT a complete a32 framework contract."
+    },
+    {
+      "id": "DONOR_KERNEL_ARTIFACTS",
+      "kind": "missing_artifacts",
+      "probe_exit_code": 70,
+      "error": "ERROR: No such device: No runtime info from device",
+      "missing": [
+        "Donor final merged .config",
+        "Matching Image.gz and DTB/DTBO with provenance"
+      ],
+      "note": "The upstream defconfig was not accepted as runtime configuration; no compiled donor kernel has been checked."
+    },
+    {
+      "id": "A32_TARGET_METADATA",
+      "kind": "missing_artifacts",
+      "error": "No built a32 system/system_ext/product/APEX VINTF metadata exists. Full a32 compatibility cannot be certified."
+    },
+    {
+      "id": "AVB_DEVICE_TRUST",
+      "kind": "unknown_not_a_tool_failure",
+      "error": "SM-A325F bootloader/KG/RMM/FRP state and acceptance of a custom signed AVB chain have not been checked.",
+      "confirmed": "Factory vbmeta and vbmeta_system: SHA256_RSA4096, Flags 0, Rollback Index 0. info_image does not verify the complete chain or establish trust."
+    },
+    {
+      "id": "AOSP17_FBE",
+      "kind": "unknown_not_a_tool_failure",
+      "error": "AOSP17 vold/keymaster/gatekeeper integration and encrypted /data unlock/reboot/persistence are not tested.",
+      "confirmed": "Factory fstab enables FBE; compiled factory kernel includes encryption support. Donor unencrypted /data is rejected."
+    }
+  ]
+}

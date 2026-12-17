@@ -1,0 +1,20 @@
+[
+  {
+    "path": "prebuilts/clang/host/darwin-x86",
+    "name": "platform/prebuilts/clang/host/darwin-x86",
+    "groups": "notdefault,platform-darwin,pdk,darwin,sysui-studio",
+    "clone-depth": "1"
+  },
+  {
+    "path": "prebuilts/go/darwin-x86",
+    "name": "platform/prebuilts/go/darwin-x86",
+    "groups": "notdefault,platform-darwin,darwin,pdk,tradefed",
+    "clone-depth": "1"
+  },
+  {
+    "path": "prebuilts/rust-toolchain/darwin",
+    "name": "platform/prebuilts/rust-toolchain/darwin",
+    "groups": "notdefault,platform-darwin,darwin,pdk",
+    "clone-depth": "1"
+  }
+]

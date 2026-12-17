@@ -1,0 +1,22 @@
+# SPDX-License-Identifier: Apache-2.0
+$(error STILLDROID_A32_STAGE1_BLOCKED_VINTF_KERNEL_AVB_FBE)
+
+TARGET_ARCH := arm64
+TARGET_ARCH_VARIANT := armv8-a
+TARGET_CPU_ABI := arm64-v8a
+TARGET_CPU_VARIANT := generic
+TARGET_2ND_ARCH := arm
+TARGET_2ND_ARCH_VARIANT := armv7-a-neon
+TARGET_2ND_CPU_ABI := armeabi-v7a
+TARGET_2ND_CPU_VARIANT := generic
+# Conservative instruction baseline: no unverified dot-product CPU flags.
+
+TARGET_BOARD_PLATFORM := mt6768
+# Factory boot header facts; 2048 is NOT the kernel memory page size.
+BOARD_BOOTIMG_HEADER_VERSION := 2
+BOARD_KERNEL_PAGESIZE := 2048
+BOARD_AVB_ENABLE := true
+
+# Deliberately unresolved: partition sizes/PIT, image offsets and DTB/DTBO,
+# final kernel artifact/config, signed AVB chain, FBE/keymaster integration,
+# and a valid device manifest/matrix. No kernel-check or SELinux bypasses.

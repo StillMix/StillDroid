@@ -1,0 +1,64 @@
+{
+  "factory_dir": "${FACTORY_DIR}",
+  "vendor_properties": {
+    "sdk": 31,
+    "vndk": 31,
+    "fcm": 5,
+    "selinux_policy": "31.0"
+  },
+  "files": [
+    {
+      "vendor_path": "/etc/fstab.mt6768",
+      "factory_build": "A325FXXSCDYB2",
+      "sha256": "d4a4cbeb34fc78850e5537e00652a92dc23d820a0f8c39a865bc8d6e071fce53",
+      "bytes": 4971,
+      "activated": false,
+      "role": "boot/storage compatibility reference; no HAL enabled"
+    },
+    {
+      "vendor_path": "/etc/fstab.mt6769t",
+      "factory_build": "A325FXXSCDYB2",
+      "sha256": "d4a4cbeb34fc78850e5537e00652a92dc23d820a0f8c39a865bc8d6e071fce53",
+      "bytes": 4971,
+      "activated": false,
+      "role": "boot/storage compatibility reference; no HAL enabled"
+    },
+    {
+      "vendor_path": "/bin/hw/android.hardware.keymaster@4.0-service",
+      "factory_build": "A325FXXSCDYB2",
+      "sha256": "31201d63382a962b7ed50df54d233e3a7328d948fad76a52aef84de5324b084c",
+      "bytes": 15424,
+      "activated": false,
+      "role": "boot/storage compatibility reference; no HAL enabled",
+      "elf_class": 64
+    },
+    {
+      "vendor_path": "/bin/hw/android.hardware.gatekeeper@1.0-service",
+      "factory_build": "A325FXXSCDYB2",
+      "sha256": "1a42b18a0496174b4bf2c748fc41ca45752ad3fa801427f81e6cf7ad7d9f1f0e",
+      "bytes": 11160,
+      "activated": false,
+      "role": "boot/storage compatibility reference; no HAL enabled",
+      "elf_class": 64
+    },
+    {
+      "vendor_path": "/lib/hw/gatekeeper.mt6769t.so",
+      "factory_build": "A325FXXSCDYB2",
+      "sha256": "321776c855ac42f83f58eaf9f01b639343ff58fab55ad6cc912b9aa6d9497002",
+      "bytes": 8588,
+      "activated": false,
+      "role": "boot/storage compatibility reference; no HAL enabled",
+      "elf_class": 32
+    },
+    {
+      "vendor_path": "/lib64/hw/gatekeeper.mt6769t.so",
+      "factory_build": "A325FXXSCDYB2",
+      "sha256": "bfca4fee3c89a6b390e05b806da74e8a49c66635d2a6c00d107f6e2b5a8c6903",
+      "bytes": 11184,
+      "activated": false,
+      "role": "boot/storage compatibility reference; no HAL enabled",
+      "elf_class": 64
+    }
+  ],
+  "dependency_closure": "NOT VERIFIED; no files are installed into a product"
+}

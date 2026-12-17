@@ -1,0 +1,71 @@
+Minimum libavb version:   1.0
+Header Block:             256 bytes
+Authentication Block:     576 bytes
+Auxiliary Block:          2048 bytes
+Public key (sha1):        26310e68e32782fb788fc1207a59d0696fd5acf9
+Algorithm:                SHA256_RSA4096
+Rollback Index:           0
+Flags:                    0
+Rollback Index Location:  0
+Release String:           'avbtool 1.2.0'
+Descriptors:
+    Hashtree descriptor:
+      Version of dm-verity:  1
+      Image Size:            4194304 bytes
+      Tree Offset:           4194304
+      Tree Size:             36864 bytes
+      Data Block Size:       4096 bytes
+      Hash Block Size:       4096 bytes
+      FEC num roots:         2
+      FEC offset:            4231168
+      FEC size:              40960 bytes
+      Hash Algorithm:        sha256
+      Partition Name:        odm
+      Salt:                  2b64a22c0695f31f324b6e1e67ae7372e956d7ead809e6e5f7302bf8fc25da9e
+      Root Digest:           6136353d1d72e1d61d387053d3c5f8f03c608c2f93f16330aac3aef811a6e847
+      Flags:                 0
+    Hashtree descriptor:
+      Version of dm-verity:  1
+      Image Size:            1375543296 bytes
+      Tree Offset:           1375543296
+      Tree Size:             10838016 bytes
+      Data Block Size:       4096 bytes
+      Hash Block Size:       4096 bytes
+      FEC num roots:         2
+      FEC offset:            1386381312
+      FEC size:              10960896 bytes
+      Hash Algorithm:        sha256
+      Partition Name:        product
+      Salt:                  84eb996f7239212ad6597314e74757e2303a36e40c202fbce6cf3a58d06e98ef
+      Root Digest:           2dba148468f4f38b855803f055aab812e1c760a9b6029cd13b97067c483606e8
+      Flags:                 0
+    Hashtree descriptor:
+      Version of dm-verity:  1
+      Image Size:            4944916480 bytes
+      Tree Offset:           4944916480
+      Tree Size:             38940672 bytes
+      Data Block Size:       4096 bytes
+      Hash Block Size:       4096 bytes
+      FEC num roots:         2
+      FEC offset:            4983857152
+      FEC size:              39403520 bytes
+      Hash Algorithm:        sha256
+      Partition Name:        system
+      Salt:                  d6995f5a60a45850917036efee017c0de0d388b256904a9218bf487586d6e483
+      Root Digest:           27503f33a05766f0c98ec068e53f900414a5e5a16d458dca6087e3650a7065fc
+      Flags:                 0
+    Hashtree descriptor:
+      Version of dm-verity:  1
+      Image Size:            817209344 bytes
+      Tree Offset:           817209344
+      Tree Size:             6443008 bytes
+      Data Block Size:       4096 bytes
+      Hash Block Size:       4096 bytes
+      FEC num roots:         2
+      FEC offset:            823652352
+      FEC size:              6512640 bytes
+      Hash Algorithm:        sha256
+      Partition Name:        vendor
+      Salt:                  4a372a41432618c8c973b203e6873cb8b43a24f18440ac5d6efa434d2bbeba1f
+      Root Digest:           43fb685c28efb3f739b6576887e4cade99c310acacd57fbdd0d70a05176260d7
+      Flags:                 0

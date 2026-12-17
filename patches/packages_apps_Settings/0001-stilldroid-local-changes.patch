@@ -1,0 +1,2619 @@
+diff --git a/res/drawable/ic_launcher_settings.xml b/res/drawable/ic_launcher_settings.xml
+index 8cb3a48166ba313ac125f1b8c743495105a773ff..e257ccc01bd522678b1eff97eef76409515d7338 100644
+--- a/res/drawable/ic_launcher_settings.xml
++++ b/res/drawable/ic_launcher_settings.xml
+@@ -1,47 +1,11 @@
+ <?xml version="1.0" encoding="utf-8"?>
+-<!--
+-  Copyright (C) 2026 The Android Open Source Project
+-
+-  Licensed under the Apache License, Version 2.0 (the "License");
+-  you may not use this file except in compliance with the License.
+-  You may obtain a copy of the License at
+-
+-       http://www.apache.org/licenses/LICENSE-2.0
+-
+-  Unless required by applicable law or agreed to in writing, software
+-  distributed under the License is distributed on an "AS IS" BASIS,
+-  WITHOUT WARRANTIES OR CONDITIONS OF ANY KIND, either express or implied.
+-  See the License for the specific language governing permissions and
+-  limitations under the License.
+-  -->
++<!-- Copyright (C) 2026 The Android Open Source Project
++     SPDX-License-Identifier: Apache-2.0 -->
+ <vector xmlns:android="http://schemas.android.com/apk/res/android"
+-    xmlns:aapt="http://schemas.android.com/aapt"
+-    android:width="108dp"
+-    android:height="108dp"
+-    android:viewportWidth="108"
+-    android:viewportHeight="108">
+-  <path
+-      android:pathData="M54,28c1.33,0,2.63.1,3.91.29,1.49.22,2.69,1.29,3.26,2.68l.99,2.4c.92,2.24,3.23,3.57,5.63,3.25l2.57-.35c1.49-.2,3.01.3,3.95,1.48,1.63,2.03,2.95,4.31,3.92,6.77.55,1.4.22,2.97-.7,4.16l-1.59,2.06c-1.48,1.91-1.48,4.59,0,6.5l1.59,2.06c.92,1.19,1.24,2.76.7,4.16-.96,2.46-2.29,4.74-3.92,6.77-.94,1.17-2.46,1.68-3.95,1.48l-2.57-.35c-2.4-.32-4.71,1.01-5.63,3.25l-.99,2.4c-.57,1.39-1.77,2.46-3.26,2.68-1.27.19-2.58.29-3.91.29s-2.63-.1-3.91-.29c-1.49-.22-2.69-1.29-3.26-2.68l-.99-2.4c-.92-2.24-3.23-3.57-5.63-3.25l-2.57.35c-1.49.2-3.01-.3-3.95-1.48-1.63-2.03-2.95-4.31-3.92-6.77-.55-1.4-.22-2.97.7-4.16l1.59-2.06c1.48-1.91,1.48-4.59,0-6.5l-1.59-2.06c-.92-1.19-1.24-2.76-.7-4.16.96-2.46,2.29-4.74,3.92-6.77.94-1.17,2.46-1.68,3.95-1.48l2.57.35c2.4.32,4.71-1.01,5.63-3.25l.99-2.4c.57-1.39,1.77-2.46,3.26-2.68,1.27-.19,2.58-.29,3.91-.29Z"
+-      android:fillColor="#3186ff"/>
+-  <path
+-      android:pathData="M54,28c1.33,0,2.63.1,3.91.29,1.49.22,2.69,1.29,3.26,2.68l.99,2.4c.92,2.24,3.23,3.57,5.63,3.25l2.57-.35c1.49-.2,3.01.3,3.95,1.48,1.63,2.03,2.95,4.31,3.92,6.77.55,1.4.22,2.97-.7,4.16l-1.59,2.06c-1.48,1.91-1.48,4.59,0,6.5l1.59,2.06c.92,1.19,1.24,2.76.7,4.16-.96,2.46-2.29,4.74-3.92,6.77-.94,1.17-2.46,1.68-3.95,1.48l-2.57-.35c-2.4-.32-4.71,1.01-5.63,3.25l-.99,2.4c-.57,1.39-1.77,2.46-3.26,2.68-1.27.19-2.58.29-3.91.29s-2.63-.1-3.91-.29c-1.49-.22-2.69-1.29-3.26-2.68l-.99-2.4c-.92-2.24-3.23-3.57-5.63-3.25l-2.57.35c-1.49.2-3.01-.3-3.95-1.48-1.63-2.03-2.95-4.31-3.92-6.77-.55-1.4-.22-2.97.7-4.16l1.59-2.06c1.48-1.91,1.48-4.59,0-6.5l-1.59-2.06c-.92-1.19-1.24-2.76-.7-4.16.96-2.46,2.29-4.74,3.92-6.77.94-1.17,2.46-1.68,3.95-1.48l2.57.35c2.4.32,4.71-1.01,5.63-3.25l.99-2.4c.57-1.39,1.77-2.46,3.26-2.68,1.27-.19,2.58-.29,3.91-.29Z">
+-    <aapt:attr name="android:fillColor">
+-      <gradient
+-          android:type="linear"
+-          android:startX="54"
+-          android:startY="-11.71"
+-          android:endX="54"
+-          android:endY="82.36">
+-        <item android:offset="0.5" android:color="#003A4BDF"/>
+-        <item android:offset="1.0" android:color="#FF7473FE"/>
+-      </gradient>
+-    </aapt:attr>
+-  </path>
+-  <path
+-      android:pathData="M 54 54 m -14.18, 0 a 14.18,14.18 0 1,1 28.36,0 a 14.18,14.18 0 1,1 -28.36,0"
+-      android:fillColor="#9dd2ff"
+-      android:fillAlpha="0.85"/>
+-  <path
+-      android:pathData="M 54 54 m -7.09, 0 a 7.09,7.09 0 1,1 14.18,0 a 7.09,7.09 0 1,1 -14.18,0"
+-      android:fillColor="#2c3796"/>
++    android:width="108dp" android:height="108dp"
++    android:viewportWidth="108" android:viewportHeight="108">
++    <path android:fillColor="#FFFFFF" android:fillType="evenOdd"
++        android:pathData="M45.283,34.949 Q45.964,34.599 46.692,34.365 L48.547,33.771 Q49.276,33.538 49.386,32.173 L49.666,28.698 Q49.776,27.332 51.635,27.332 L56.365,27.332 Q58.224,27.332 58.334,28.698 L58.614,32.173 Q58.724,33.538 59.453,33.771 L61.308,34.365 Q62.036,34.599 62.717,34.949 L64.448,35.841 Q65.128,36.191 66.172,35.303 L68.827,33.044 Q69.870,32.157 71.184,33.471 L74.529,36.816 Q75.843,38.130 74.956,39.173 L72.697,41.828 Q71.809,42.872 72.159,43.552 L73.051,45.283 Q73.401,45.964 73.635,46.692 L74.229,48.547 Q74.462,49.276 75.827,49.386 L79.302,49.666 Q80.668,49.776 80.668,51.635 L80.668,56.365 Q80.668,58.224 79.302,58.334 L75.827,58.614 Q74.462,58.724 74.229,59.453 L73.635,61.308 Q73.401,62.036 73.051,62.717 L72.159,64.448 Q71.809,65.128 72.697,66.172 L74.956,68.827 Q75.843,69.870 74.529,71.184 L71.184,74.529 Q69.870,75.843 68.827,74.956 L66.172,72.697 Q65.128,71.809 64.448,72.159 L62.717,73.051 Q62.036,73.401 61.308,73.635 L59.453,74.229 Q58.724,74.462 58.614,75.827 L58.334,79.302 Q58.224,80.668 56.365,80.668 L51.635,80.668 Q49.776,80.668 49.666,79.302 L49.386,75.827 Q49.276,74.462 48.547,74.229 L46.692,73.635 Q45.964,73.401 45.283,73.051 L43.552,72.159 Q42.872,71.809 41.828,72.697 L39.173,74.956 Q38.130,75.843 36.816,74.529 L33.471,71.184 Q32.157,69.870 33.044,68.827 L35.303,66.172 Q36.191,65.128 35.841,64.448 L34.949,62.717 Q34.599,62.036 34.365,61.308 L33.771,59.453 Q33.538,58.724 32.173,58.614 L28.698,58.334 Q27.332,58.224 27.332,56.365 L27.332,51.635 Q27.332,49.776 28.698,49.666 L32.173,49.386 Q33.538,49.276 33.771,48.547 L34.365,46.692 Q34.599,45.964 34.949,45.283 L35.841,43.552 Q36.191,42.872 35.303,41.828 L33.044,39.173 Q32.157,38.130 33.471,36.816 L36.816,33.471 Q38.130,32.157 39.173,33.044 L41.828,35.303 Q42.872,36.191 43.552,35.841 L45.283,34.949 Z M43,54 a11,11 0 1,0 22,0 a11,11 0 1,0 -22,0 Z" />
++    <path android:fillColor="#BFD3FF"
++        android:pathData="M50,54 a4,4 0 1,0 8,0 a4,4 0 1,0 -8,0 Z" />
+ </vector>
+diff --git a/res/drawable/themed_icon_settings.xml b/res/drawable/themed_icon_settings.xml
+index e2a0f0de47b93e242ad33c2a2f1a8a69c83ff590..be7deab35369bc7304845321bd96c20c148c5633 100644
+--- a/res/drawable/themed_icon_settings.xml
++++ b/res/drawable/themed_icon_settings.xml
+@@ -1,25 +1,11 @@
+ <?xml version="1.0" encoding="utf-8"?>
+-<!--
+-  Copyright (C) 2025 The Android Open Source Project
+-
+-  Licensed under the Apache License, Version 2.0 (the "License");
+-  you may not use this file except in compliance with the License.
+-  You may obtain a copy of the License at
+-
+-       http://www.apache.org/licenses/LICENSE-2.0
+-
+-  Unless required by applicable law or agreed to in writing, software
+-  distributed under the License is distributed on an "AS IS" BASIS,
+-  WITHOUT WARRANTIES OR CONDITIONS OF ANY KIND, either express or implied.
+-  See the License for the specific language governing permissions and
+-  limitations under the License.
+-  -->
++<!-- Copyright (C) 2026 The Android Open Source Project
++     SPDX-License-Identifier: Apache-2.0 -->
+ <vector xmlns:android="http://schemas.android.com/apk/res/android"
+-    android:width="120dp"
+-    android:height="120dp"
+-    android:viewportWidth="108"
+-    android:viewportHeight="108">
+-  <path
+-      android:fillColor="@android:color/white"
+-      android:pathData="M75.94,57.25 C74.46,55.34 74.46,52.66 75.94,50.75 L77.53,48.69 C78.45,47.5 78.77,45.93 78.23,44.53 C77.27,42.07 75.94,39.79 74.31,37.76 C73.37,36.59 71.85,36.08 70.36,36.28 L67.79,36.63 C65.39,36.95 63.08,35.62 62.16,33.38 L61.17,30.98 C60.6,29.59 59.4,28.52 57.91,28.3 C56.64,28.11 55.33,28.01 54,28.01 S51.37,28.11 50.09,28.3 C48.6,28.52 47.4,29.59 46.83,30.98 L45.84,33.38 C44.92,35.62 42.61,36.95 40.21,36.63 L37.64,36.28 C36.15,36.08 34.63,36.58 33.69,37.76 C32.06,39.79 30.74,42.07 29.77,44.53 C29.22,45.93 29.55,47.5 30.47,48.69 L32.06,50.75 C33.54,52.66 33.54,55.34 32.06,57.25 L30.47,59.31 C29.55,60.5 29.23,62.07 29.77,63.47 C30.73,65.93 32.06,68.21 33.69,70.24 C34.63,71.41 36.15,71.92 37.64,71.72 L40.21,71.37 C42.61,71.05 44.92,72.38 45.84,74.62 L46.83,77.02 C47.4,78.41 48.6,79.48 50.09,79.7 C51.36,79.89 52.67,79.99 54,79.99 S56.63,79.89 57.91,79.7 C59.4,79.48 60.6,78.41 61.17,77.02 L62.16,74.62 C63.08,72.38 65.39,71.05 67.79,71.37 L70.36,71.72 C71.85,71.92 73.37,71.42 74.31,70.24 C75.94,68.21 77.26,65.93 78.23,63.47 C78.78,62.07 78.45,60.5 77.53,59.31 L75.94,57.25 Z M54,68.18 C46.17,68.18 39.82,61.83 39.82,54 S46.17,39.82 54,39.82 S68.18,46.17 68.18,54 S61.83,68.18 54,68.18 Z M54,46.91 C50.08,46.91 46.91,50.08 46.91,54 S50.08,61.09 54,61.09 S61.09,57.92 61.09,54 S57.92,46.91 54,46.91 Z"/>
++    android:width="108dp" android:height="108dp"
++    android:viewportWidth="108" android:viewportHeight="108">
++    <path android:fillColor="#FFFFFF" android:fillType="evenOdd"
++        android:pathData="M45.283,34.949 Q45.964,34.599 46.692,34.365 L48.547,33.771 Q49.276,33.538 49.386,32.173 L49.666,28.698 Q49.776,27.332 51.635,27.332 L56.365,27.332 Q58.224,27.332 58.334,28.698 L58.614,32.173 Q58.724,33.538 59.453,33.771 L61.308,34.365 Q62.036,34.599 62.717,34.949 L64.448,35.841 Q65.128,36.191 66.172,35.303 L68.827,33.044 Q69.870,32.157 71.184,33.471 L74.529,36.816 Q75.843,38.130 74.956,39.173 L72.697,41.828 Q71.809,42.872 72.159,43.552 L73.051,45.283 Q73.401,45.964 73.635,46.692 L74.229,48.547 Q74.462,49.276 75.827,49.386 L79.302,49.666 Q80.668,49.776 80.668,51.635 L80.668,56.365 Q80.668,58.224 79.302,58.334 L75.827,58.614 Q74.462,58.724 74.229,59.453 L73.635,61.308 Q73.401,62.036 73.051,62.717 L72.159,64.448 Q71.809,65.128 72.697,66.172 L74.956,68.827 Q75.843,69.870 74.529,71.184 L71.184,74.529 Q69.870,75.843 68.827,74.956 L66.172,72.697 Q65.128,71.809 64.448,72.159 L62.717,73.051 Q62.036,73.401 61.308,73.635 L59.453,74.229 Q58.724,74.462 58.614,75.827 L58.334,79.302 Q58.224,80.668 56.365,80.668 L51.635,80.668 Q49.776,80.668 49.666,79.302 L49.386,75.827 Q49.276,74.462 48.547,74.229 L46.692,73.635 Q45.964,73.401 45.283,73.051 L43.552,72.159 Q42.872,71.809 41.828,72.697 L39.173,74.956 Q38.130,75.843 36.816,74.529 L33.471,71.184 Q32.157,69.870 33.044,68.827 L35.303,66.172 Q36.191,65.128 35.841,64.448 L34.949,62.717 Q34.599,62.036 34.365,61.308 L33.771,59.453 Q33.538,58.724 32.173,58.614 L28.698,58.334 Q27.332,58.224 27.332,56.365 L27.332,51.635 Q27.332,49.776 28.698,49.666 L32.173,49.386 Q33.538,49.276 33.771,48.547 L34.365,46.692 Q34.599,45.964 34.949,45.283 L35.841,43.552 Q36.191,42.872 35.303,41.828 L33.044,39.173 Q32.157,38.130 33.471,36.816 L36.816,33.471 Q38.130,32.157 39.173,33.044 L41.828,35.303 Q42.872,36.191 43.552,35.841 L45.283,34.949 Z M43,54 a11,11 0 1,0 22,0 a11,11 0 1,0 -22,0 Z" />
++    <path android:fillColor="#FFFFFF"
++        android:pathData="M50,54 a4,4 0 1,0 8,0 a4,4 0 1,0 -8,0 Z" />
+ </vector>
+diff --git a/res/layout/search_bar.xml b/res/layout/search_bar.xml
+index b54e1c399dc6b94d7eb76c8adc5a7fb9df8d177a..d41954dc78ac48d028d9e69683c800ea0ae9cf07 100644
+--- a/res/layout/search_bar.xml
++++ b/res/layout/search_bar.xml
+@@ -1,51 +1,24 @@
+ <?xml version="1.0" encoding="utf-8"?>
+-<!--
+-     Copyright (C) 2018 The Android Open Source Project
+-
+-     Licensed under the Apache License, Version 2.0 (the "License");
+-     you may not use this file except in compliance with the License.
+-     You may obtain a copy of the License at
+-
+-          http://www.apache.org/licenses/LICENSE-2.0
+-
+-     Unless required by applicable law or agreed to in writing, software
+-     distributed under the License is distributed on an "AS IS" BASIS,
+-     WITHOUT WARRANTIES OR CONDITIONS OF ANY KIND, either express or implied.
+-     See the License for the specific language governing permissions and
+-     limitations under the License.
+--->
+-
+-<com.google.android.material.card.MaterialCardView
+-    xmlns:android="http://schemas.android.com/apk/res/android"
+-    style="@style/SearchBarStyle_v2"
+-    android:layout_width="match_parent"
+-    android:layout_height="wrap_content">
+-
+-    <LinearLayout
+-        android:id="@+id/search_action_bar"
+-        android:layout_width="match_parent"
+-        android:layout_height="wrap_content"
+-        android:minHeight="@dimen/search_bar_min_height"
+-        android:gravity="center_vertical"
+-        android:orientation="horizontal"
+-        android:paddingStart="24dp"
+-        android:paddingEnd="24dp"
+-        android:focusedByDefault="true"
+-        android:background="@drawable/search_bar_selected_background">
+-
+-        <ImageView
+-            android:id="@+id/imageView"
+-            android:layout_width="wrap_content"
+-            android:layout_height="wrap_content"
+-            android:importantForAccessibility="no"
+-            android:src="@drawable/ic_homepage_search" />
+-        <TextView
+-            android:id="@+id/search_bar_title"
+-            style="@style/TextAppearance.SearchBar"
+-            android:layout_width="wrap_content"
+-            android:layout_height="wrap_content"
+-            android:layout_marginStart="@dimen/search_bar_title_margin_start"
+-            android:paddingEnd="8dp"
+-            android:text="@string/homepage_search"/>
+-    </LinearLayout>
+-</com.google.android.material.card.MaterialCardView>
++<!-- Copyright (C) 2026 The Android Open Source Project
++     SPDX-License-Identifier: Apache-2.0 -->
++<FrameLayout xmlns:android="http://schemas.android.com/apk/res/android"
++    android:layout_width="match_parent" android:layout_height="wrap_content">
++<LinearLayout xmlns:android="http://schemas.android.com/apk/res/android"
++    android:id="@+id/search_action_bar"
++    android:layout_width="match_parent" android:layout_height="wrap_content"
++    android:minHeight="44dp" android:gravity="center_vertical"
++    android:orientation="horizontal" android:paddingStart="16dp" android:paddingEnd="16dp"
++    android:paddingTop="10dp" android:paddingBottom="10dp"
++    android:focusable="true" android:clickable="true"
++    android:background="@drawable/calm_search_background">
++    <ImageView android:id="@+id/imageView"
++        android:layout_width="20dp" android:layout_height="20dp"
++        android:importantForAccessibility="no" android:contentDescription="@null"
++        android:src="@drawable/ic_homepage_search" android:tint="@color/calm_text_secondary" />
++    <TextView android:id="@+id/search_bar_title"
++        android:layout_width="0dp" android:layout_height="wrap_content" android:layout_weight="1"
++        android:layout_marginStart="12dp" android:fontFamily="sans-serif"
++        android:textSize="15sp" android:textColor="@color/calm_text_secondary"
++        android:text="@string/homepage_search" />
++</LinearLayout>
++</FrameLayout>
+diff --git a/res/layout/settings_homepage_container.xml b/res/layout/settings_homepage_container.xml
+index a1da92cafe47d231ab621a363285b5e7512902e5..d58442826ad88cd6716df5bb08fe971427f5bae8 100644
+--- a/res/layout/settings_homepage_container.xml
++++ b/res/layout/settings_homepage_container.xml
+@@ -22,7 +22,7 @@
+     android:layout_width="match_parent"
+     android:layout_height="match_parent">
+ 
+-    <androidx.core.widget.NestedScrollView
++    <FrameLayout
+         android:id="@+id/main_content_scrollable_container"
+         android:layout_width="match_parent"
+         android:layout_height="match_parent"
+@@ -31,8 +31,7 @@
+         <LinearLayout
+             android:id="@+id/homepage_container"
+             android:layout_width="match_parent"
+-            android:layout_height="wrap_content"
+-            android:layout_marginTop="-8dp"
++            android:layout_height="match_parent"
+             android:orientation="vertical">
+ 
+             <FrameLayout
+@@ -62,11 +61,11 @@
+             <FrameLayout
+                 android:id="@+id/main_content"
+                 android:layout_width="match_parent"
+-                android:layout_height="wrap_content"
+-                android:animateLayoutChanges="true"/>
++                android:layout_height="0dp"
++                android:layout_weight="1"/>
+ 
+         </LinearLayout>
+-    </androidx.core.widget.NestedScrollView>
++    </FrameLayout>
+ 
+     <com.google.android.material.appbar.AppBarLayout
+         android:id="@+id/app_bar"
+@@ -79,13 +78,24 @@
+             android:id="@+id/app_bar_container"
+             android:layout_width="match_parent"
+             android:layout_height="wrap_content"
+-            android:orientation="horizontal"
++            android:orientation="vertical"
+             android:paddingTop="@dimen/search_bar_container_top_padding"
+-            android:paddingBottom="@dimen/settingslib_expressive_space_extrasmall4"
+-            android:paddingStart="?android:attr/listPreferredItemPaddingStart"
+-            android:paddingEnd="?android:attr/listPreferredItemPaddingEnd"
++            android:paddingBottom="4dp"
++            android:paddingStart="20dp"
++            android:paddingEnd="20dp"
+             android:background="?android:attr/colorBackground">
+ 
++            <TextView
++                android:layout_width="match_parent"
++                android:layout_height="wrap_content"
++                android:paddingTop="8dp"
++                android:paddingBottom="14dp"
++                android:text="@string/settings_label"
++                android:textSize="30sp"
++                android:fontFamily="sans-serif-medium"
++                android:textColor="@color/calm_text"
++                android:accessibilityHeading="true" />
++
+             <include layout="@layout/search_bar"/>
+ 
+         </LinearLayout>
+diff --git a/res/values-night/themes.xml b/res/values-night/themes.xml
+index 2f7153b04c9aa139ffdada011c9af9633e80c39a..42f94ca8eb8554bc5a1152738088c561754da34f 100644
+--- a/res/values-night/themes.xml
++++ b/res/values-night/themes.xml
+@@ -20,10 +20,16 @@
+     <style name="Theme.Settings.Home" parent="Theme.Settings.HomeBase">
+         <item name="colorPrimary">@*android:color/primary_device_default_settings</item>
+         <item name="colorPrimaryDark">@*android:color/primary_dark_device_default_settings</item>
+-        <item name="android:colorBackground">@android:color/system_surface_container_dark</item>
+         <!-- Homepage should follow device default design, the values is same as device default theme.-->
+-        <item name="android:navigationBarColor">@android:color/black</item>
+-        <item name="android:statusBarColor">?attr/colorPrimaryDark</item>
++
++        <item name="android:colorBackground">@color/calm_background</item>
++        <item name="android:windowBackground">@color/calm_background</item>
++        <item name="android:textColorPrimary">@color/calm_text</item>
++        <item name="android:textColorSecondary">@color/calm_text_secondary</item>
++        <item name="android:colorAccent">@color/calm_accent</item>
++        <item name="colorAccent">@color/calm_accent</item>
++        <item name="android:statusBarColor">@android:color/transparent</item>
++        <item name="android:navigationBarColor">@android:color/transparent</item>
+     </style>
+ 
+     <style name="Theme.SubSettings" parent="Theme.SubSettings.Base"/>
+diff --git a/res/values/colors.xml b/res/values/colors.xml
+index 11e23c2ab4dfbcc1acfe4af650038e594207e4ae..d9c0602216f0d6e6fce0d7e1006ff0134cf967f6 100644
+--- a/res/values/colors.xml
++++ b/res/values/colors.xml
+@@ -144,7 +144,7 @@
+     <color name="notification_importance_button_unselected">#DADCE0</color>
+ 
+     <!-- launcher icon color -->
+-    <color name="icon_launcher_setting_color">@android:color/white</color>
++    <color name="icon_launcher_setting_color">#4669D8</color>
+ 
+     <color name="face_enroll_icon_color">#42a5f5</color> <!-- Blue 400 -->
+ 
+diff --git a/res/values/themes.xml b/res/values/themes.xml
+index b08655ec3b54c2d1aaac259bf0ebb545676c0db7..33975fb46b4861c8c6b579af84e50bbf93015d45 100644
+--- a/res/values/themes.xml
++++ b/res/values/themes.xml
+@@ -82,7 +82,13 @@
+         <item name="notification_importance_button_foreground_color_selected">@color/materialColorOnSecondaryContainer</item>
+ 
+         <!-- For AppCompat widgets, e.g. TextInputLayout -->
+-        <item name="colorAccent">?android:attr/colorAccent</item>
++
++        <item name="android:colorBackground">@color/calm_background</item>
++        <item name="android:windowBackground">@color/calm_background</item>
++        <item name="android:textColorPrimary">@color/calm_text</item>
++        <item name="android:textColorSecondary">@color/calm_text_secondary</item>
++        <item name="android:colorAccent">@color/calm_accent</item>
++        <item name="colorAccent">@color/calm_accent</item>
+     </style>
+ 
+     <!-- Settings theme with transparent background -->
+@@ -203,7 +209,6 @@
+ 
+     <style name="Theme.Settings.HomeBase" parent="Theme.Settings.NoActionBar">
+         <item name="colorPrimary">@*android:color/primary_device_default_settings_light</item>
+-        <item name="colorAccent">@*android:color/accent_device_default_light</item>
+         <item name="android:listPreferredItemPaddingStart">16dp</item>
+         <item name="preferenceTheme">@style/SettingsPreferenceTheme</item>
+ 
+@@ -212,6 +217,15 @@
+ 
+         <!-- Define this color for material design -->
+         <item name="colorPrimaryVariant">@android:color/white</item>
++
++        <item name="android:colorBackground">@color/calm_background</item>
++        <item name="android:windowBackground">@color/calm_background</item>
++        <item name="android:textColorPrimary">@color/calm_text</item>
++        <item name="android:textColorSecondary">@color/calm_text_secondary</item>
++        <item name="android:colorAccent">@color/calm_accent</item>
++        <item name="colorAccent">@color/calm_accent</item>
++        <item name="android:statusBarColor">@android:color/transparent</item>
++        <item name="android:navigationBarColor">@android:color/transparent</item>
+     </style>
+ 
+     <style name="Theme.Settings.Home" parent="Theme.Settings.HomeBase">
+@@ -219,9 +233,15 @@
+         <item name="android:windowLightStatusBar">true</item>
+         <item name="android:navigationBarDividerColor">@*android:color/ripple_material_light</item>
+         <!-- Homepage should follow device default design, the values is same as device default theme.-->
+-        <item name="android:navigationBarColor">@android:color/white</item>
+-        <item name="android:statusBarColor">?attr/colorPrimaryDark</item>
+-        <item name="android:colorBackground">@color/settingslib_materialColorSurfaceContainerLow</item>
++
++        <item name="android:colorBackground">@color/calm_background</item>
++        <item name="android:windowBackground">@color/calm_background</item>
++        <item name="android:textColorPrimary">@color/calm_text</item>
++        <item name="android:textColorSecondary">@color/calm_text_secondary</item>
++        <item name="android:colorAccent">@color/calm_accent</item>
++        <item name="colorAccent">@color/calm_accent</item>
++        <item name="android:statusBarColor">@android:color/transparent</item>
++        <item name="android:navigationBarColor">@android:color/transparent</item>
+     </style>
+ 
+     <style name="Theme.Settings.Home.NoAnimation">
+diff --git a/res/values/themes_expressive.xml b/res/values/themes_expressive.xml
+index 908d14a2fc3bf3fbf4e1e32d8447e4f98c0537e2..3ee36c5fa4d067e326ce10adf9e6f1fbbbc22b0c 100644
+--- a/res/values/themes_expressive.xml
++++ b/res/values/themes_expressive.xml
+@@ -74,7 +74,13 @@
+         <item name="notification_importance_button_foreground_color_selected">@color/materialColorOnSecondaryContainer</item>
+ 
+         <!-- For AppCompat widgets, e.g. TextInputLayout -->
+-        <item name="colorAccent">?android:attr/colorAccent</item>
++
++        <item name="android:colorBackground">@color/calm_background</item>
++        <item name="android:windowBackground">@color/calm_background</item>
++        <item name="android:textColorPrimary">@color/calm_text</item>
++        <item name="android:textColorSecondary">@color/calm_text_secondary</item>
++        <item name="android:colorAccent">@color/calm_accent</item>
++        <item name="colorAccent">@color/calm_accent</item>
+     </style>
+ 
+     <style name="Theme.Settings.Expressive.NoActionBar">
+@@ -98,7 +104,15 @@
+     </style>
+ 
+     <style name="Theme.Settings.Home.Expressive" parent="Theme.Settings.Expressive.NoActionBar">
+-        <item name="android:colorBackground">@color/settingslib_materialColorSurfaceContainer</item>
++
++        <item name="android:colorBackground">@color/calm_background</item>
++        <item name="android:windowBackground">@color/calm_background</item>
++        <item name="android:textColorPrimary">@color/calm_text</item>
++        <item name="android:textColorSecondary">@color/calm_text_secondary</item>
++        <item name="android:colorAccent">@color/calm_accent</item>
++        <item name="colorAccent">@color/calm_accent</item>
++        <item name="android:statusBarColor">@android:color/transparent</item>
++        <item name="android:navigationBarColor">@android:color/transparent</item>
+     </style>
+ 
+     <style name="Theme.LockSettings.Expressive" parent="Theme.SubSettings.Expressive">
+diff --git a/res/xml/top_level_settings.xml b/res/xml/top_level_settings.xml
+index c5531f348448b43f6d1b8e74c14018e45350f39d..a651e14c0827cfc1b8f4a39bfcc7ebe594f4d0a4 100644
+--- a/res/xml/top_level_settings.xml
++++ b/res/xml/top_level_settings.xml
+@@ -23,13 +23,14 @@
+     <PreferenceCategory
+         android:order="-140"
+         android:key="top_level_account_category"
+-        android:layout="@layout/settingslib_untitled_preference_category">
++        android:layout="@layout/calm_empty_category">
+     </PreferenceCategory>
+ 
+     <PreferenceCategory
+         android:order="-130"
+         android:key="top_level_connectivity_category"
+-        android:layout="@layout/settingslib_expressive_untitled_preference_category">
++        android:title="@string/calm_group_connections"
++        android:layout="@layout/calm_homepage_category">
+         <com.android.settings.widget.HomepagePreference
+             android:fragment="com.android.settings.network.NetworkDashboardFragment"
+             android:icon="@drawable/ic_settings_wireless_filled"
+@@ -54,7 +55,8 @@
+     <PreferenceCategory
+         android:order="-120"
+         android:key="top_level_personalize_category"
+-        android:layout="@layout/settingslib_expressive_untitled_preference_category">
++        android:title="@string/calm_group_daily"
++        android:layout="@layout/calm_homepage_category">
+         <com.android.settings.widget.HomepagePreference
+             android:fragment="com.android.settings.applications.AppDashboardFragment"
+             android:icon="@drawable/ic_apps_filled"
+@@ -125,7 +127,8 @@
+     <PreferenceCategory
+         android:order="-110"
+         android:key="top_level_system_info_category"
+-        android:layout="@layout/settingslib_expressive_untitled_preference_category">
++        android:title="@string/calm_group_device"
++        android:layout="@layout/calm_homepage_category">
+         <com.android.settings.widget.HomepagePreference
+             android:fragment="com.android.settings.deviceinfo.StorageDashboardFragment"
+             android:icon="@drawable/ic_storage_filled"
+@@ -169,7 +172,8 @@
+     <PreferenceCategory
+         android:order="-100"
+         android:key="top_level_security_privacy_category"
+-        android:layout="@layout/settingslib_expressive_untitled_preference_category">
++        android:title="@string/calm_group_privacy"
++        android:layout="@layout/calm_homepage_category">
+         <com.android.settings.widget.HomepagePreference
+             android:icon="@drawable/ic_settings_safety_center_filled"
+             android:key="top_level_safety_center"
+@@ -263,7 +267,8 @@
+     <PreferenceCategory
+         android:order="100"
+         android:key="top_level_support_category"
+-        android:layout="@layout/settingslib_expressive_untitled_preference_category">
++        android:title="@string/calm_group_support"
++        android:layout="@layout/calm_homepage_category">
+ 
+         <com.android.settings.widget.HomepagePreference
+             android:fragment="com.android.settings.accessibility.AccessibilitySettings"
+diff --git a/res/xml/top_level_settings_expressive.xml b/res/xml/top_level_settings_expressive.xml
+index d19588bf9eb1640c1266634b0f084b91633040d6..aa1843cd27b4563513cf11c28d192d12812b08de 100644
+--- a/res/xml/top_level_settings_expressive.xml
++++ b/res/xml/top_level_settings_expressive.xml
+@@ -20,16 +20,19 @@
+     xmlns:settings="http://schemas.android.com/apk/res-auto"
+     android:key="top_level_settings">
+ 
+-    <com.android.settingslib.widget.UntitledPreferenceCategory
++    <PreferenceCategory
+         android:order="-140"
+-        android:key="top_level_account_category"/>
++        android:key="top_level_account_category"
++        android:layout="@layout/calm_empty_category"/>
+ 
+-    <com.android.settingslib.widget.UntitledPreferenceCategory
++    <PreferenceCategory
+         android:order="-130"
+-        android:key="top_level_connectivity_category">
++        android:key="top_level_connectivity_category"
++        android:title="@string/calm_group_connections"
++        android:layout="@layout/calm_homepage_category">
+         <com.android.settings.widget.HomepagePreference
+             android:fragment="com.android.settings.network.NetworkDashboardFragment"
+-            android:icon="@drawable/ic_homepage_network"
++            android:icon="@drawable/ic_settings_wireless_filled"
+             android:key="top_level_network"
+             android:order="-20"
+             android:title="@string/network_dashboard_title"
+@@ -39,21 +42,23 @@
+ 
+         <com.android.settings.widget.HomepagePreference
+             android:fragment="com.android.settings.connecteddevice.ConnectedDeviceDashboardFragment"
+-            android:icon="@drawable/ic_homepage_connected_device"
++            android:icon="@drawable/ic_devices_other_filled"
+             android:key="top_level_connected_devices"
+             android:order="-10"
+             android:title="@string/connected_devices_dashboard_title"
+             android:summary="@string/connected_devices_dashboard_default_summary"
+             settings:highlightableMenuKey="@string/menu_key_connected_devices"
+             settings:controller="com.android.settings.connecteddevice.TopLevelConnectedDevicesPreferenceController"/>
+-    </com.android.settingslib.widget.UntitledPreferenceCategory>
++    </PreferenceCategory>
+ 
+-    <com.android.settingslib.widget.UntitledPreferenceCategory
++    <PreferenceCategory
+         android:order="-120"
+-        android:key="top_level_personalize_category">
++        android:key="top_level_personalize_category"
++        android:title="@string/calm_group_daily"
++        android:layout="@layout/calm_homepage_category">
+         <com.android.settings.widget.HomepagePreference
+             android:fragment="com.android.settings.applications.AppDashboardFragment"
+-            android:icon="@drawable/ic_homepage_apps"
++            android:icon="@drawable/ic_apps_filled"
+             android:key="top_level_apps"
+             android:order="-60"
+             android:title="@string/apps_dashboard_title"
+@@ -62,7 +67,7 @@
+ 
+         <com.android.settings.widget.HomepagePreference
+             android:fragment="com.android.settings.notification.ConfigureNotificationSettings"
+-            android:icon="@drawable/ic_homepage_notification"
++            android:icon="@drawable/ic_notifications_filled"
+             android:key="top_level_notifications"
+             android:order="-50"
+             android:title="@string/configure_notification_settings"
+@@ -71,7 +76,7 @@
+ 
+         <com.android.settings.widget.HomepagePreference
+             android:fragment="com.android.settings.notification.SoundSettings"
+-            android:icon="@drawable/ic_homepage_sound"
++            android:icon="@drawable/ic_volume_up_filled"
+             android:key="top_level_sound"
+             android:order="-40"
+             android:title="@string/sound_settings"
+@@ -80,7 +85,7 @@
+ 
+         <com.android.settings.widget.RestrictedHomepagePreference
+             android:fragment="com.android.settings.notification.modes.ZenModesListFragment"
+-            android:icon="@drawable/ic_homepage_modes"
++            android:icon="@*android:drawable/ic_zen_priority_modes"
+             android:key="top_level_priority_modes"
+             android:order="-35"
+             android:title="@string/zen_modes_list_title"
+@@ -90,7 +95,7 @@
+ 
+         <com.android.settings.widget.HomepagePreference
+             android:fragment="com.android.settings.communal.CommunalDashboardFragment"
+-            android:icon="@drawable/ic_homepage_hub_mode"
++            android:icon="@drawable/ia_settings_communal"
+             android:key="top_level_communal"
+             android:order="-30"
+             android:title="@string/communal_settings_title"
+@@ -100,7 +105,7 @@
+ 
+         <com.android.settings.widget.HomepagePreference
+             android:fragment="com.android.settings.DisplaySettings"
+-            android:icon="@drawable/ic_homepage_display"
++            android:icon="@drawable/ic_settings_display_filled"
+             android:key="top_level_display"
+             android:order="-20"
+             android:title="@string/display_settings"
+@@ -109,22 +114,23 @@
+             settings:controller="com.android.settings.display.TopLevelDisplayPreferenceController"/>
+ 
+         <com.android.settings.widget.RestrictedHomepagePreference
+-            android:icon="@drawable/ic_homepage_wallpaper"
++            android:icon="@drawable/ic_settings_wallpaper_filled"
+             android:key="top_level_wallpaper"
+             android:order="-10"
+             android:title="@string/wallpaper_settings_title"
+             android:summary="@string/wallpaper_dashboard_summary"
+             settings:highlightableMenuKey="@string/menu_key_wallpaper"
+             settings:controller="com.android.settings.display.TopLevelWallpaperPreferenceController"/>
+-    </com.android.settingslib.widget.UntitledPreferenceCategory>
++    </PreferenceCategory>
+ 
+-    <com.android.settingslib.widget.UntitledPreferenceCategory
++    <PreferenceCategory
+         android:order="-110"
+         android:key="top_level_system_info_category"
+-        android:layout="@layout/settingslib_expressive_untitled_preference_category">
++        android:title="@string/calm_group_device"
++        android:layout="@layout/calm_homepage_category">
+         <com.android.settings.widget.HomepagePreference
+             android:fragment="com.android.settings.deviceinfo.StorageDashboardFragment"
+-            android:icon="@drawable/ic_homepage_storage"
++            android:icon="@drawable/ic_storage_filled"
+             android:key="top_level_storage"
+             android:order="-50"
+             android:title="@string/storage_settings"
+@@ -134,7 +140,7 @@
+ 
+         <com.android.settings.widget.HomepagePreference
+             android:fragment="com.android.settings.fuelgauge.batteryusage.PowerUsageSummary"
+-            android:icon="@drawable/ic_homepage_battery"
++            android:icon="@drawable/ic_settings_battery_filled"
+             android:key="top_level_battery"
+             android:order="-30"
+             android:title="@string/power_usage_summary_title"
+@@ -144,7 +150,7 @@
+ 
+         <com.android.settings.widget.HomepagePreference
+             android:fragment="com.android.settings.system.SystemDashboardFragment"
+-            android:icon="@drawable/ic_homepage_system_dashboard"
++            android:icon="@drawable/ic_settings_system_dashboard_filled"
+             android:key="top_level_system"
+             android:order="-20"
+             android:title="@string/header_category_system"
+@@ -153,21 +159,22 @@
+ 
+         <com.android.settings.widget.HomepagePreference
+             android:fragment="com.android.settings.deviceinfo.aboutphone.MyDeviceInfoFragment"
+-            android:icon="@drawable/ic_homepage_about"
++            android:icon="@drawable/ic_settings_about_device_filled"
+             android:key="top_level_about_device"
+             android:order="-10"
+             android:title="@string/about_settings"
+             android:summary="@string/summary_placeholder"
+             settings:highlightableMenuKey="@string/menu_key_about_device"
+             settings:controller="com.android.settings.deviceinfo.aboutphone.TopLevelAboutDevicePreferenceController"/>
+-    </com.android.settingslib.widget.UntitledPreferenceCategory>
++    </PreferenceCategory>
+ 
+-    <com.android.settingslib.widget.UntitledPreferenceCategory
++    <PreferenceCategory
+         android:order="-100"
+         android:key="top_level_security_privacy_category"
+-        android:layout="@layout/settingslib_expressive_untitled_preference_category">
++        android:title="@string/calm_group_privacy"
++        android:layout="@layout/calm_homepage_category">
+         <com.android.settings.widget.HomepagePreference
+-            android:icon="@drawable/ic_homepage_safety_center"
++            android:icon="@drawable/ic_settings_safety_center_filled"
+             android:key="top_level_safety_center"
+             android:order="-50"
+             android:title="@string/safety_center_title"
+@@ -177,7 +184,7 @@
+ 
+         <com.android.settings.widget.HomepagePreference
+             android:fragment="com.android.settings.security.SecuritySettings"
+-            android:icon="@drawable/ic_homepage_security"
++            android:icon="@drawable/ic_settings_security_filled"
+             android:key="top_level_security"
+             android:order="-40"
+             android:title="@string/security_settings_title"
+@@ -187,7 +194,7 @@
+ 
+         <com.android.settings.widget.HomepagePreference
+             android:fragment="com.android.settings.privacy.PrivacyDashboardFragment"
+-            android:icon="@drawable/ic_homepage_privacy"
++            android:icon="@drawable/ic_settings_privacy_filled"
+             android:key="top_level_privacy"
+             android:order="-30"
+             android:title="@string/privacy_dashboard_title"
+@@ -197,7 +204,7 @@
+ 
+         <com.android.settings.widget.HomepagePreference
+             android:fragment="com.android.settings.location.LocationSettings"
+-            android:icon="@drawable/ic_homepage_location"
++            android:icon="@drawable/ic_settings_location_filled"
+             android:key="top_level_location"
+             android:order="-20"
+             android:title="@string/location_settings_title"
+@@ -207,7 +214,7 @@
+ 
+         <com.android.settings.widget.HomepagePreference
+             android:fragment="com.android.settings.accounts.AccountDashboardFragment"
+-            android:icon="@drawable/ic_homepage_accounts"
++            android:icon="@drawable/ic_settings_passwords_filled"
+             android:key="top_level_accounts"
+             android:order="-10"
+             android:summary="@string/summary_placeholder"
+@@ -218,7 +225,7 @@
+                 is ready to display user's accounts instead of AccountDashboardFragment. -->
+         <com.android.settings.widget.HomepagePreference
+             android:fragment="com.android.settings.backup.AccountsAndBackupDashboardFragment"
+-            android:icon="@drawable/ic_homepage_accounts_and_backup"
++            android:icon="@drawable/ic_settings_accounts_and_backup_filled"
+             android:key="top_level_accounts_and_backup"
+             android:order="-5"
+             android:title="@string/accounts_and_backup_title"
+@@ -230,7 +237,7 @@
+             android:key="top_level_supervision"
+             android:title="@string/supervision_settings_title"
+             android:summary="@string/supervision_settings_summary"
+-            android:icon="@drawable/ic_homepage_supervision"
++            android:icon="@drawable/ic_account_child_invert"
+             android:order="5"
+             settings:highlightableMenuKey="@string/menu_key_supervision"
+             settings:controller="com.android.settings.supervision.TopLevelSupervisionPreferenceController"/>
+@@ -249,21 +256,22 @@
+             android:key="top_level_emergency"
+             android:title="@string/emergency_settings_preference_title"
+             android:summary="@string/emergency_dashboard_summary"
+-            android:icon="@drawable/ic_homepage_emergency"
++            android:icon="@drawable/ic_settings_emergency_filled"
+             android:order="10"
+             android:fragment="com.android.settings.emergency.EmergencyDashboardFragment"
+             settings:isPreferenceVisible="@bool/config_show_emergency_settings"
+             settings:highlightableMenuKey="@string/menu_key_emergency"/>
+-    </com.android.settingslib.widget.UntitledPreferenceCategory>
++    </PreferenceCategory>
+ 
+-    <com.android.settingslib.widget.UntitledPreferenceCategory
++    <PreferenceCategory
+         android:order="100"
+         android:key="top_level_support_category"
+-        android:layout="@layout/settingslib_expressive_untitled_preference_category">
++        android:title="@string/calm_group_support"
++        android:layout="@layout/calm_homepage_category">
+ 
+         <com.android.settings.widget.HomepagePreference
+             android:fragment="com.android.settings.accessibility.AccessibilitySettings"
+-            android:icon="@drawable/ic_homepage_accessibility"
++            android:icon="@drawable/ic_settings_accessibility_filled"
+             android:key="top_level_accessibility"
+             android:order="-20"
+             android:title="@string/accessibility_settings"
+@@ -272,13 +280,13 @@
+             settings:controller="com.android.settings.accessibility.TopLevelAccessibilityPreferenceController"/>
+ 
+         <com.android.settings.widget.HomepagePreference
+-            android:icon="@drawable/ic_homepage_support"
++            android:icon="@drawable/ic_help_filled"
+             android:key="top_level_support"
+             android:order="-10"
+             android:title="@string/page_tab_title_support"
+             android:summary="@string/support_summary"
+             settings:highlightableMenuKey="@string/menu_key_support"
+             settings:controller="com.android.settings.support.SupportPreferenceController"/>
+-    </com.android.settingslib.widget.UntitledPreferenceCategory>
++    </PreferenceCategory>
+ </PreferenceScreen>
+ 
+diff --git a/res/xml/top_level_settings_expressive_desktop.xml b/res/xml/top_level_settings_expressive_desktop.xml
+index c3f5a174a94938b8f2bc16dfc38da0a3292e0b07..2abe9cef052ca5ef173d3bc74605a995f6b961d3 100644
+--- a/res/xml/top_level_settings_expressive_desktop.xml
++++ b/res/xml/top_level_settings_expressive_desktop.xml
+@@ -20,9 +20,10 @@
+     xmlns:settings="http://schemas.android.com/apk/res-auto"
+     android:key="top_level_settings">
+ 
+-    <com.android.settingslib.widget.UntitledPreferenceCategory
++    <PreferenceCategory
+         android:order="-140"
+-        android:key="top_level_account_category"/>
++        android:key="top_level_account_category"
++        android:layout="@layout/calm_empty_category"/>
+ 
+     <com.android.settingslib.widget.UntitledPreferenceCategory
+         android:order="-130"
+@@ -38,12 +39,14 @@
+             settings:controller="com.android.settings.device.TopLevelDevicePreferenceController"/>
+     </com.android.settingslib.widget.UntitledPreferenceCategory>
+ 
+-    <com.android.settingslib.widget.UntitledPreferenceCategory
++    <PreferenceCategory
+         android:order="-125"
+-        android:key="top_level_connectivity_category">
++        android:key="top_level_connectivity_category"
++        android:title="@string/calm_group_connections"
++        android:layout="@layout/calm_homepage_category">
+         <com.android.settings.widget.HomepagePreference
+             android:fragment="com.android.settings.network.NetworkDashboardFragment"
+-            android:icon="@drawable/ic_homepage_network"
++            android:icon="@drawable/ic_settings_wireless_filled"
+             android:key="top_level_network"
+             android:order="-30"
+             android:title="@string/network_dashboard_title"
+@@ -63,21 +66,23 @@
+ 
+         <com.android.settings.widget.HomepagePreference
+             android:fragment="com.android.settings.connecteddevice.ConnectedDeviceDashboardFragment"
+-            android:icon="@drawable/ic_homepage_connected_device"
++            android:icon="@drawable/ic_devices_other_filled"
+             android:key="top_level_connected_devices"
+             android:order="-10"
+             android:title="@string/connected_devices_dashboard_title"
+             android:summary="@string/connected_devices_dashboard_default_summary"
+             settings:highlightableMenuKey="@string/menu_key_connected_devices"
+             settings:controller="com.android.settings.connecteddevice.TopLevelConnectedDevicesPreferenceController"/>
+-    </com.android.settingslib.widget.UntitledPreferenceCategory>
++    </PreferenceCategory>
+ 
+-    <com.android.settingslib.widget.UntitledPreferenceCategory
++    <PreferenceCategory
+         android:order="-120"
+-        android:key="top_level_personalize_category">
++        android:key="top_level_personalize_category"
++        android:title="@string/calm_group_daily"
++        android:layout="@layout/calm_homepage_category">
+         <com.android.settings.widget.HomepagePreference
+             android:fragment="com.android.settings.applications.AppDashboardFragment"
+-            android:icon="@drawable/ic_homepage_apps"
++            android:icon="@drawable/ic_apps_filled"
+             android:key="top_level_apps"
+             android:order="-60"
+             android:title="@string/apps_dashboard_title"
+@@ -86,7 +91,7 @@
+ 
+         <com.android.settings.widget.HomepagePreference
+             android:fragment="com.android.settings.notification.ConfigureNotificationSettings"
+-            android:icon="@drawable/ic_homepage_notification"
++            android:icon="@drawable/ic_notifications_filled"
+             android:key="top_level_notifications"
+             android:order="-50"
+             android:title="@string/configure_notification_settings"
+@@ -95,7 +100,7 @@
+ 
+         <com.android.settings.widget.RestrictedHomepagePreference
+             android:fragment="com.android.settings.notification.modes.ZenModesListFragment"
+-            android:icon="@drawable/ic_homepage_modes"
++            android:icon="@*android:drawable/ic_zen_priority_modes"
+             android:key="top_level_priority_modes"
+             android:order="-35"
+             android:title="@string/zen_modes_list_title"
+@@ -105,7 +110,7 @@
+ 
+         <com.android.settings.widget.HomepagePreference
+             android:fragment="com.android.settings.communal.CommunalDashboardFragment"
+-            android:icon="@drawable/ic_homepage_hub_mode"
++            android:icon="@drawable/ia_settings_communal"
+             android:key="top_level_communal"
+             android:order="-30"
+             android:title="@string/communal_settings_title"
+@@ -114,22 +119,23 @@
+             settings:controller="com.android.settings.communal.CommunalPreferenceController"/>
+ 
+         <com.android.settings.widget.RestrictedHomepagePreference
+-            android:icon="@drawable/ic_homepage_wallpaper"
++            android:icon="@drawable/ic_settings_wallpaper_filled"
+             android:key="top_level_wallpaper"
+             android:order="-10"
+             android:title="@string/wallpaper_settings_title"
+             android:summary="@string/wallpaper_dashboard_summary"
+             settings:highlightableMenuKey="@string/menu_key_wallpaper"
+             settings:controller="com.android.settings.display.TopLevelWallpaperPreferenceController"/>
+-    </com.android.settingslib.widget.UntitledPreferenceCategory>
++    </PreferenceCategory>
+ 
+-    <com.android.settingslib.widget.UntitledPreferenceCategory
++    <PreferenceCategory
+         android:order="-110"
+         android:key="top_level_system_info_category"
+-        android:layout="@layout/settingslib_expressive_untitled_preference_category">
++        android:title="@string/calm_group_device"
++        android:layout="@layout/calm_homepage_category">
+         <com.android.settings.widget.HomepagePreference
+             android:fragment="com.android.settings.deviceinfo.StorageDashboardFragment"
+-            android:icon="@drawable/ic_homepage_storage"
++            android:icon="@drawable/ic_storage_filled"
+             android:key="top_level_storage"
+             android:order="-50"
+             android:title="@string/storage_settings"
+@@ -139,7 +145,7 @@
+ 
+         <com.android.settings.widget.HomepagePreference
+             android:fragment="com.android.settings.fuelgauge.batteryusage.PowerUsageSummary"
+-            android:icon="@drawable/ic_homepage_battery"
++            android:icon="@drawable/ic_settings_battery_filled"
+             android:key="top_level_battery"
+             android:order="-30"
+             android:title="@string/power_usage_summary_title"
+@@ -149,7 +155,7 @@
+ 
+         <com.android.settings.widget.HomepagePreference
+             android:fragment="com.android.settings.system.SystemDashboardFragment"
+-            android:icon="@drawable/ic_homepage_system_dashboard"
++            android:icon="@drawable/ic_settings_system_dashboard_filled"
+             android:key="top_level_system"
+             android:order="-20"
+             android:title="@string/header_category_system"
+@@ -158,21 +164,22 @@
+ 
+         <com.android.settings.widget.HomepagePreference
+             android:fragment="com.android.settings.deviceinfo.aboutphone.MyDeviceInfoFragment"
+-            android:icon="@drawable/ic_homepage_about_desktop"
++            android:icon="@drawable/ic_settings_about_device_filled"
+             android:key="top_level_about_device"
+             android:order="-10"
+             android:title="@string/about_settings"
+             android:summary="@string/summary_placeholder"
+             settings:highlightableMenuKey="@string/menu_key_about_device"
+             settings:controller="com.android.settings.deviceinfo.aboutphone.TopLevelAboutDevicePreferenceController"/>
+-    </com.android.settingslib.widget.UntitledPreferenceCategory>
++    </PreferenceCategory>
+ 
+-    <com.android.settingslib.widget.UntitledPreferenceCategory
++    <PreferenceCategory
+         android:order="-100"
+         android:key="top_level_security_privacy_category"
+-        android:layout="@layout/settingslib_expressive_untitled_preference_category">
++        android:title="@string/calm_group_privacy"
++        android:layout="@layout/calm_homepage_category">
+         <com.android.settings.widget.HomepagePreference
+-            android:icon="@drawable/ic_homepage_safety_center"
++            android:icon="@drawable/ic_settings_safety_center_filled"
+             android:key="top_level_safety_center"
+             android:order="-50"
+             android:title="@string/safety_center_title"
+@@ -182,7 +189,7 @@
+ 
+         <com.android.settings.widget.HomepagePreference
+             android:fragment="com.android.settings.security.SecuritySettings"
+-            android:icon="@drawable/ic_homepage_security"
++            android:icon="@drawable/ic_settings_security_filled"
+             android:key="top_level_security"
+             android:order="-40"
+             android:title="@string/security_settings_title"
+@@ -192,7 +199,7 @@
+ 
+         <com.android.settings.widget.HomepagePreference
+             android:fragment="com.android.settings.privacy.PrivacyDashboardFragment"
+-            android:icon="@drawable/ic_homepage_privacy"
++            android:icon="@drawable/ic_settings_privacy_filled"
+             android:key="top_level_privacy"
+             android:order="-30"
+             android:title="@string/privacy_dashboard_title"
+@@ -202,7 +209,7 @@
+ 
+         <com.android.settings.widget.HomepagePreference
+             android:fragment="com.android.settings.location.LocationSettings"
+-            android:icon="@drawable/ic_homepage_location"
++            android:icon="@drawable/ic_settings_location_filled"
+             android:key="top_level_location"
+             android:order="-20"
+             android:title="@string/location_settings_title"
+@@ -212,7 +219,7 @@
+ 
+         <com.android.settings.widget.HomepagePreference
+             android:fragment="com.android.settings.accounts.AccountDashboardFragment"
+-            android:icon="@drawable/ic_homepage_accounts"
++            android:icon="@drawable/ic_settings_passwords_filled"
+             android:key="top_level_accounts"
+             android:order="-10"
+             android:summary="@string/summary_placeholder"
+@@ -223,7 +230,7 @@
+                 is ready to display user's accounts instead of AccountDashboardFragment. -->
+         <com.android.settings.widget.HomepagePreference
+             android:fragment="com.android.settings.backup.AccountsAndBackupDashboardFragment"
+-            android:icon="@drawable/ic_homepage_accounts_and_backup"
++            android:icon="@drawable/ic_settings_accounts_and_backup_filled"
+             android:key="top_level_accounts_and_backup"
+             android:order="-5"
+             android:title="@string/accounts_and_backup_title"
+@@ -235,7 +242,7 @@
+             android:key="top_level_supervision"
+             android:title="@string/supervision_settings_title"
+             android:summary="@string/supervision_settings_summary"
+-            android:icon="@drawable/ic_homepage_supervision"
++            android:icon="@drawable/ic_account_child_invert"
+             android:order="5"
+             settings:highlightableMenuKey="@string/menu_key_supervision"
+             settings:controller="com.android.settings.supervision.TopLevelSupervisionPreferenceController"/>
+@@ -254,21 +261,22 @@
+             android:key="top_level_emergency"
+             android:title="@string/emergency_settings_preference_title"
+             android:summary="@string/emergency_dashboard_summary"
+-            android:icon="@drawable/ic_homepage_emergency"
++            android:icon="@drawable/ic_settings_emergency_filled"
+             android:order="10"
+             android:fragment="com.android.settings.emergency.EmergencyDashboardFragment"
+             settings:isPreferenceVisible="@bool/config_show_emergency_settings"
+             settings:highlightableMenuKey="@string/menu_key_emergency"/>
+-    </com.android.settingslib.widget.UntitledPreferenceCategory>
++    </PreferenceCategory>
+ 
+-    <com.android.settingslib.widget.UntitledPreferenceCategory
++    <PreferenceCategory
+         android:order="100"
+         android:key="top_level_support_category"
+-        android:layout="@layout/settingslib_expressive_untitled_preference_category">
++        android:title="@string/calm_group_support"
++        android:layout="@layout/calm_homepage_category">
+ 
+         <com.android.settings.widget.HomepagePreference
+             android:fragment="com.android.settings.accessibility.AccessibilitySettings"
+-            android:icon="@drawable/ic_homepage_accessibility"
++            android:icon="@drawable/ic_settings_accessibility_filled"
+             android:key="top_level_accessibility"
+             android:order="-20"
+             android:title="@string/accessibility_settings"
+@@ -277,12 +285,12 @@
+             settings:controller="com.android.settings.accessibility.TopLevelAccessibilityPreferenceController"/>
+ 
+         <com.android.settings.widget.HomepagePreference
+-            android:icon="@drawable/ic_homepage_support"
++            android:icon="@drawable/ic_help_filled"
+             android:key="top_level_support"
+             android:order="-10"
+             android:title="@string/page_tab_title_support"
+             android:summary="@string/support_summary"
+             settings:highlightableMenuKey="@string/menu_key_support"
+             settings:controller="com.android.settings.support.SupportPreferenceController"/>
+-    </com.android.settingslib.widget.UntitledPreferenceCategory>
++    </PreferenceCategory>
+ </PreferenceScreen>
+diff --git a/src/com/android/settings/SettingsPreferenceFragment.java b/src/com/android/settings/SettingsPreferenceFragment.java
+index 2299ab4d4095ce4df5dfe0ae6f814b31a86e561e..37b456f0ac04f6e1475345890140f2d8b2574da0 100644
+--- a/src/com/android/settings/SettingsPreferenceFragment.java
++++ b/src/com/android/settings/SettingsPreferenceFragment.java
+@@ -195,6 +195,24 @@ public abstract class SettingsPreferenceFragment extends InstrumentedPreferenceF
+         return AccessibilityFragmentUtils.addCollectionInfoToAccessibilityDelegate(recyclerView);
+     }
+ 
++    @Override
++    public void onViewCreated(View view, Bundle savedInstanceState) {
++        super.onViewCreated(view, savedInstanceState);
++        RecyclerView list = getListView();
++        list.setItemAnimator(null);
++        setDivider(null);
++        // Replace individual card gaps with a single cheap canvas separator.
++        for (int i = list.getItemDecorationCount() - 1; i >= 0; i--) {
++            if (list.getItemDecorationAt(i) instanceof
++                    com.android.settingslib.widget.SettingsBasePreferenceFragment
++                            .MarginItemDecoration) {
++                list.removeItemDecorationAt(i);
++            }
++        }
++        list.addItemDecoration(new com.android.settings.widget.SettingsRowDivider(
++                requireContext(), this instanceof com.android.settings.homepage.TopLevelSettings));
++    }
++
+     @Override
+     public void addPreferencesFromResource(@XmlRes int preferencesResId) {
+         super.addPreferencesFromResource(preferencesResId);
+diff --git a/src/com/android/settings/core/RoundCornerPreferenceAdapter.java b/src/com/android/settings/core/RoundCornerPreferenceAdapter.java
+index 6c46d294c55592e27b535232128e0762daf8d20a..64cd4ca6485396b656d80cc72749d5c6dec0195a 100644
+--- a/src/com/android/settings/core/RoundCornerPreferenceAdapter.java
++++ b/src/com/android/settings/core/RoundCornerPreferenceAdapter.java
+@@ -80,6 +80,26 @@ public class RoundCornerPreferenceAdapter extends PreferenceGroupAdapter {
+             return 0;
+         }
+ 
++        // Keep this visual treatment local to Settings home, including two-pane highlighting.
++        if ("top_level_settings".equals(mPreferenceGroup.getKey())) {
++            final boolean top = (CornerType & ROUND_CORNER_TOP) != 0;
++            final boolean bottom = (CornerType & ROUND_CORNER_BOTTOM) != 0;
++            if (top && bottom) {
++                return isSelected ? com.android.settings.R.drawable.calm_card_single_selected
++                        : com.android.settings.R.drawable.calm_card_single;
++            }
++            if (top) {
++                return isSelected ? com.android.settings.R.drawable.calm_card_top_selected
++                        : com.android.settings.R.drawable.calm_card_top;
++            }
++            if (bottom) {
++                return isSelected ? com.android.settings.R.drawable.calm_card_bottom_selected
++                        : com.android.settings.R.drawable.calm_card_bottom;
++            }
++            return isSelected ? com.android.settings.R.drawable.calm_card_middle_selected
++                    : com.android.settings.R.drawable.calm_card_middle;
++        }
++
+         if (((CornerType & ROUND_CORNER_TOP) != 0) && ((CornerType & ROUND_CORNER_BOTTOM) == 0)) {
+             // the first
+             return isSelected
+diff --git a/src/com/android/settings/deviceinfo/TopLevelStoragePreferenceController.java b/src/com/android/settings/deviceinfo/TopLevelStoragePreferenceController.java
+index 315f21d95bf7cd780d75b496e304fe64887268ca..7a46ba8c95fb096cc098939bbcdbbe899e079579 100644
+--- a/src/com/android/settings/deviceinfo/TopLevelStoragePreferenceController.java
++++ b/src/com/android/settings/deviceinfo/TopLevelStoragePreferenceController.java
+@@ -55,7 +55,8 @@ public class TopLevelStoragePreferenceController extends BasePreferenceControlle
+ 
+     @Override
+     protected void refreshSummary(Preference preference) {
+-        if (preference == null) {
++        if (preference == null || mContext.getResources().getBoolean(
++                R.bool.config_settings_lightweight_homepage)) {
+             return;
+         }
+ 
+diff --git a/src/com/android/settings/homepage/SettingsHomepageActivity.java b/src/com/android/settings/homepage/SettingsHomepageActivity.java
+index baee648ae27408a7826c359c3b3b06fee61029f4..88ddce4977e05f1023129081d40074cd334d397a 100644
+--- a/src/com/android/settings/homepage/SettingsHomepageActivity.java
++++ b/src/com/android/settings/homepage/SettingsHomepageActivity.java
+@@ -256,6 +256,7 @@ public class SettingsHomepageActivity extends FragmentActivity implements
+ 
+         setupEdgeToEdge();
+         setContentView(R.layout.settings_homepage_container);
++        mSuggestionView = findViewById(R.id.suggestion_content);
+ 
+         mIsTwoPane = ActivityEmbeddingUtils.isAlreadyEmbedded(this);
+ 
+@@ -271,7 +272,8 @@ public class SettingsHomepageActivity extends FragmentActivity implements
+ 
+         final String highlightMenuKey = getHighlightMenuKey();
+         // Only allow features on high ram devices.
+-        if (!getSystemService(ActivityManager.class).isLowRamDevice()) {
++        if (!getResources().getBoolean(R.bool.config_settings_lightweight_homepage)
++                && !getSystemService(ActivityManager.class).isLowRamDevice()) {
+             final boolean scrollNeeded = mIsEmbeddingActivityEnabled
+                     && !TextUtils.equals(getString(DEFAULT_HIGHLIGHT_MENU_KEY), highlightMenuKey);
+             showSuggestionFragment(scrollNeeded);
+@@ -759,12 +761,12 @@ public class SettingsHomepageActivity extends FragmentActivity implements
+     }
+ 
+     private void initHomepageContainer() {
+-        // Force scroll capture to select the NestedScrollView, instead of the non-scrollable
+-        // RecyclerView which is contained inside it with no height constraint.
++        // The constrained RecyclerView owns scrolling and scroll capture. Do not exclude its
++        // descendants: doing so prevents long screenshots of the lightweight homepage.
+         final View scrollableContainer = findViewById(R.id.main_content_scrollable_container);
+         if (scrollableContainer != null) {
+             scrollableContainer.setScrollCaptureHint(
+-                    View.SCROLL_CAPTURE_HINT_EXCLUDE_DESCENDANTS);
++                    View.SCROLL_CAPTURE_HINT_AUTO);
+         }
+     }
+ 
+diff --git a/src/com/android/settings/homepage/TopLevelSettings.java b/src/com/android/settings/homepage/TopLevelSettings.java
+index c15e02415b744100795a0edb36223ac89cc05c70..91b4d2e7319741706b303dd6180ee255d3a527f5 100644
+--- a/src/com/android/settings/homepage/TopLevelSettings.java
++++ b/src/com/android/settings/homepage/TopLevelSettings.java
+@@ -260,8 +260,10 @@ public class TopLevelSettings extends DashboardFragment implements SplitLayoutLi
+     public void onStart() {
+         if (mFirstStarted) {
+             mFirstStarted = false;
+-            FeatureFactory.getFeatureFactory().getSearchFeatureProvider().sendPreIndexIntent(
+-                    getContext());
++            if (!getResources().getBoolean(R.bool.config_settings_lightweight_homepage)) {
++                FeatureFactory.getFeatureFactory().getSearchFeatureProvider().sendPreIndexIntent(
++                        getContext());
++            }
+         }
+         super.onStart();
+     }
+@@ -318,6 +320,8 @@ public class TopLevelSettings extends DashboardFragment implements SplitLayoutLi
+                 savedInstanceState);
+         recyclerView.setVerticalScrollBarEnabled(false);
+         recyclerView.setHorizontalScrollBarEnabled(false);
++        // Live summaries should not animate or re-create an entire group of rows.
++        recyclerView.setItemAnimator(null);
+ 
+         recyclerView.addOnAttachStateChangeListener(new View.OnAttachStateChangeListener() {
+             @Override
+@@ -342,7 +346,11 @@ public class TopLevelSettings extends DashboardFragment implements SplitLayoutLi
+                 paddingBottom = getResources().getDimensionPixelSize(
+                     R.dimen.dashboard_padding_bottom);
+             }
+-            recyclerView.setPadding(padding, 0, padding, paddingBottom);
++            final int contentPadding = getResources().getDimensionPixelSize(
++                    R.dimen.calm_home_content_padding);
++            final int horizontalPadding = Math.max(padding, contentPadding);
++            recyclerView.setPadding(horizontalPadding, 0, horizontalPadding,
++                    Math.max(paddingBottom, contentPadding));
+         }
+     }
+ 
+diff --git a/src/com/android/settings/location/TopLevelLocationPreferenceController.java b/src/com/android/settings/location/TopLevelLocationPreferenceController.java
+index 5c1043a43ebba1028e7fd22367017bf39caa5bc8..13e4dce6b0df2eb32e12d6d4a3717bf469821bf7 100644
+--- a/src/com/android/settings/location/TopLevelLocationPreferenceController.java
++++ b/src/com/android/settings/location/TopLevelLocationPreferenceController.java
+@@ -71,6 +71,9 @@ public class TopLevelLocationPreferenceController extends BasePreferenceControll
+ 
+     @Override
+     public void updateState(Preference preference) {
++        if (mContext.getResources().getBoolean(R.bool.config_settings_lightweight_homepage)) {
++            return;
++        }
+         super.updateState(preference);
+         mPreference = preference;
+         refreshSummary(preference);
+@@ -109,6 +112,9 @@ public class TopLevelLocationPreferenceController extends BasePreferenceControll
+ 
+     @Override
+     public void onStart() {
++        if (mContext.getResources().getBoolean(R.bool.config_settings_lightweight_homepage)) {
++            return;
++        }
+         if (mReceiver == null) {
+             mReceiver = new BroadcastReceiver() {
+                 @Override
+@@ -123,6 +129,9 @@ public class TopLevelLocationPreferenceController extends BasePreferenceControll
+ 
+     @Override
+     public void onStop() {
++        if (mContext.getResources().getBoolean(R.bool.config_settings_lightweight_homepage)) {
++            return;
++        }
+         mContext.unregisterReceiver(mReceiver);
+     }
+ 
+diff --git a/src/com/android/settings/search/SearchFeatureProvider.java b/src/com/android/settings/search/SearchFeatureProvider.java
+index 3079131659a7a2cfcd2671c407a28efb2e05cf90..cf3d250e10227a66a51d36c63e6de9f45d0b1c55 100644
+--- a/src/com/android/settings/search/SearchFeatureProvider.java
++++ b/src/com/android/settings/search/SearchFeatureProvider.java
+@@ -152,6 +152,8 @@ public interface SearchFeatureProvider {
+     @SuppressLint("RequiresWindowSdk")
+     private static void startSearchActivity(
+             Context context, FragmentActivity activity, int pageId, Intent intent) {
++        // Request indexing when search is actually used, rather than at every home launch.
++        FeatureFactory.getFeatureFactory().getSearchFeatureProvider().sendPreIndexIntent(context);
+         FeatureFactory.getFeatureFactory().getSlicesFeatureProvider()
+                 .indexSliceDataAsync(context);
+ 
+diff --git a/src/com/android/settings/widget/HomepagePreferenceLayoutHelper.java b/src/com/android/settings/widget/HomepagePreferenceLayoutHelper.java
+index b8cd028ebdbdd82ea55f733483ca80732257611a..38e04c4dd67bb1cd46098ae4a4a335c5d0cb7fe7 100644
+--- a/src/com/android/settings/widget/HomepagePreferenceLayoutHelper.java
++++ b/src/com/android/settings/widget/HomepagePreferenceLayoutHelper.java
+@@ -17,6 +17,10 @@
+ package com.android.settings.widget;
+ 
+ import android.view.View;
++import android.view.ViewStub;
++import android.content.res.ColorStateList;
++import android.graphics.Color;
++import android.widget.ImageView;
+ import android.widget.TextView;
+ 
+ import androidx.preference.Preference;
+@@ -24,7 +28,6 @@ import androidx.preference.PreferenceViewHolder;
+ 
+ import com.android.settings.R;
+ import com.android.settings.flags.Flags;
+-import com.android.settingslib.widget.SettingsThemeHelper;
+ 
+ /** Helper for homepage preference to manage layout. */
+ public class HomepagePreferenceLayoutHelper {
+@@ -32,6 +35,7 @@ public class HomepagePreferenceLayoutHelper {
+     private View mIcon;
+     private View mText;
+     private View mAlertFrame;
++    private ViewStub mAlertStub;
+     private View mAlertUnnumbered;
+     private View mAlertNumberedFrame;
+     private TextView mAlertNumberText;
+@@ -39,6 +43,13 @@ public class HomepagePreferenceLayoutHelper {
+     private int mIconPaddingStart = -1;
+     private int mTextPaddingStart = -1;
+     private int mAlertValue = -1;
++    private final Preference mPreference;
++    private static final ColorStateList ICON_WHITE = ColorStateList.valueOf(Color.WHITE);
++    private static final ColorStateList[] ICON_COLORS = {
++            ColorStateList.valueOf(0xff4675dc), ColorStateList.valueOf(0xff7370d9),
++            ColorStateList.valueOf(0xffdf637e), ColorStateList.valueOf(0xffb77b26),
++            ColorStateList.valueOf(0xff359a80), ColorStateList.valueOf(0xff697c98)
++    };
+ 
+     /** The interface for managing preference layouts on homepage */
+     public interface HomepagePreferenceLayout {
+@@ -47,10 +58,8 @@ public class HomepagePreferenceLayoutHelper {
+     }
+ 
+     public HomepagePreferenceLayoutHelper(Preference preference) {
+-        preference.setLayoutResource(
+-                SettingsThemeHelper.isExpressiveTheme(preference.getContext())
+-                        ? R.layout.homepage_preference_expressive
+-                        : R.layout.homepage_preference);
++        mPreference = preference;
++        preference.setLayoutResource(R.layout.calm_homepage_preference);
+     }
+ 
+     /** Sets whether the icon should be visible */
+@@ -83,6 +92,11 @@ public class HomepagePreferenceLayoutHelper {
+     public void setAlert(int value) {
+         if (Flags.homepageTileAlert()) {
+             mAlertValue = value;
++            if (value > 0 && mAlertStub != null) {
++                mAlertFrame = mAlertStub.inflate();
++                mAlertStub = null;
++                bindAlertViews(mAlertFrame);
++            }
+             if (mAlertFrame != null && mAlertUnnumbered != null
+                     && mAlertNumberedFrame != null && mAlertNumberText != null) {
+                 mAlertFrame.setVisibility((value > 0) ? View.VISIBLE : View.GONE);
+@@ -107,13 +121,40 @@ public class HomepagePreferenceLayoutHelper {
+     void onBindViewHolder(PreferenceViewHolder holder) {
+         mIcon = holder.findViewById(R.id.icon_frame);
+         mText = holder.findViewById(R.id.text_frame);
++        final String key = mPreference.getKey() == null ? "" : mPreference.getKey();
++        int color = key.contains("network") || key.contains("connected") ? 0
++                : key.contains("apps") || key.contains("system") ? 1
++                : key.contains("sound") || key.contains("notification") || key.contains("modes") ? 2
++                : key.contains("display") || key.contains("wallpaper") || key.contains("storage") ? 3
++                : key.contains("battery") || key.contains("security") || key.contains("privacy")
++                        || key.contains("safety") ? 4 : 5;
++        if (mIcon != null) {
++            mIcon.setBackgroundTintList(ICON_COLORS[color]);
++        }
++        ImageView icon = (ImageView) holder.findViewById(android.R.id.icon);
++        if (icon != null) {
++            icon.setImageTintList(ICON_WHITE);
++        }
++        // Keep descriptions in the preference/search model without laying out a second line
++        // for every navigation entry. Detailed state remains on the destination page.
++        View summary = holder.findViewById(android.R.id.summary);
++        if (summary != null) {
++            summary.setVisibility(View.GONE);
++        }
+         mAlertFrame = holder.findViewById(R.id.alert_frame);
+-        mAlertUnnumbered = holder.findViewById(R.id.alert_unnumbered);
+-        mAlertNumberedFrame = holder.findViewById(R.id.alert_numbered_frame);
+-        mAlertNumberText = (TextView) holder.findViewById(R.id.alert_number_fg);
++        // PreferenceViewHolder caches IDs, including a stub removed after inflation.
++        mAlertStub = mAlertFrame == null
++                ? (ViewStub) holder.findViewById(R.id.calm_alert_stub) : null;
++        bindAlertViews(mAlertFrame);
+         setIconVisible(mIconVisible);
+         setIconPaddingStart(mIconPaddingStart);
+         setTextPaddingStart(mTextPaddingStart);
+         setAlert(mAlertValue);
+     }
++
++    private void bindAlertViews(View frame) {
++        mAlertUnnumbered = frame == null ? null : frame.findViewById(R.id.alert_unnumbered);
++        mAlertNumberedFrame = frame == null ? null : frame.findViewById(R.id.alert_numbered_frame);
++        mAlertNumberText = frame == null ? null : frame.findViewById(R.id.alert_number_fg);
++    }
+ }
+diff --git a/tests/robotests/src/com/android/settings/homepage/SettingsHomepageActivityTest.java b/tests/robotests/src/com/android/settings/homepage/SettingsHomepageActivityTest.java
+index 192ecafc7f56869bdbd157fb38c6f63cf59b68e9..d7581ee2dcf4ff7f0c645830c1d88d91582f5550 100644
+--- a/tests/robotests/src/com/android/settings/homepage/SettingsHomepageActivityTest.java
++++ b/tests/robotests/src/com/android/settings/homepage/SettingsHomepageActivityTest.java
+@@ -115,12 +115,12 @@ public class SettingsHomepageActivityTest {
+     }
+ 
+     @Test
+-    public void launch_shouldHaveAnimationForIaFragment() {
++    public void launch_shouldNotAnimateHomepageLayoutChanges() {
+         final SettingsHomepageActivity activity = Robolectric.buildActivity(
+                 SettingsHomepageActivity.class).create().get();
+         final FrameLayout frameLayout = activity.findViewById(R.id.main_content);
+ 
+-        assertThat(frameLayout.getLayoutTransition()).isNotNull();
++        assertThat(frameLayout.getLayoutTransition()).isNull();
+     }
+ 
+     @Test
+diff --git a/res/color/calm_row_fill.xml b/res/color/calm_row_fill.xml
+new file mode 100644
+index 0000000000000000000000000000000000000000..c69673a051b9f989e38ce6fa6a6a63b706531fe6
+--- /dev/null
++++ b/res/color/calm_row_fill.xml
+@@ -0,0 +1,8 @@
++<?xml version="1.0" encoding="utf-8"?>
++<!-- Copyright (C) 2026 The Android Open Source Project
++     SPDX-License-Identifier: Apache-2.0 -->
++<selector xmlns:android="http://schemas.android.com/apk/res/android">
++    <item android:state_pressed="true" android:color="@color/calm_accent_soft" />
++    <item android:state_focused="true" android:color="@color/calm_accent_soft" />
++    <item android:color="@color/calm_surface" />
++</selector>
+diff --git a/res/drawable-v36/settingslib_round_background.xml b/res/drawable-v36/settingslib_round_background.xml
+new file mode 100644
+index 0000000000000000000000000000000000000000..b615b077afbda36bf5971666dc6ef0d6f85b9070
+--- /dev/null
++++ b/res/drawable-v36/settingslib_round_background.xml
+@@ -0,0 +1,46 @@
++<?xml version="1.0" encoding="utf-8"?>
++<!--
++  Copyright (C) 2024 The Android Open Source Project
++
++  Licensed under the Apache License, Version 2.0 (the "License");
++  you may not use this file except in compliance with the License.
++  You may obtain a copy of the License at
++
++       http://www.apache.org/licenses/LICENSE-2.0
++
++  Unless required by applicable law or agreed to in writing, software
++  distributed under the License is distributed on an "AS IS" BASIS,
++  WITHOUT WARRANTIES OR CONDITIONS OF ANY KIND, either express or implied.
++  See the License for the specific language governing permissions and
++  limitations under the License.
++  -->
++
++<ripple xmlns:android="http://schemas.android.com/apk/res/android"
++    android:color="@color/settingslib_preference_ripple_color"
++    android:paddingStart="32dp"
++    android:paddingEnd="32dp">
++    <item
++        android:start="?android:attr/listPreferredItemPaddingStart"
++        android:end="?android:attr/listPreferredItemPaddingEnd"
++        android:featureFlag="com.android.settingslib.flags.enable_focus_rings_read_only">
++        <com.google.android.material.focus.FocusRingDrawable>
++            <shape android:shape="rectangle">
++                <solid
++                    android:color="@color/settingslib_materialColorSurfaceBright" />
++                <corners
++                    android:radius="@dimen/settingslib_preference_corner_radius" />
++            </shape>
++        </com.google.android.material.focus.FocusRingDrawable>
++    </item>
++    <item
++        android:start="?android:attr/listPreferredItemPaddingStart"
++        android:end="?android:attr/listPreferredItemPaddingEnd"
++        android:featureFlag="!com.android.settingslib.flags.enable_focus_rings_read_only">
++        <shape android:shape="rectangle">
++            <solid
++                android:color="@color/settingslib_materialColorSurfaceBright" />
++            <corners
++                android:radius="@dimen/settingslib_preference_corner_radius" />
++        </shape>
++    </item>
++</ripple>
+diff --git a/res/drawable-v36/settingslib_round_background_bottom.xml b/res/drawable-v36/settingslib_round_background_bottom.xml
+new file mode 100644
+index 0000000000000000000000000000000000000000..5feeaf03aa65e3d927551e8b00648602378303bc
+--- /dev/null
++++ b/res/drawable-v36/settingslib_round_background_bottom.xml
+@@ -0,0 +1,52 @@
++<?xml version="1.0" encoding="utf-8"?>
++<!--
++  Copyright (C) 2024 The Android Open Source Project
++
++  Licensed under the Apache License, Version 2.0 (the "License");
++  you may not use this file except in compliance with the License.
++  You may obtain a copy of the License at
++
++       http://www.apache.org/licenses/LICENSE-2.0
++
++  Unless required by applicable law or agreed to in writing, software
++  distributed under the License is distributed on an "AS IS" BASIS,
++  WITHOUT WARRANTIES OR CONDITIONS OF ANY KIND, either express or implied.
++  See the License for the specific language governing permissions and
++  limitations under the License.
++  -->
++
++<ripple xmlns:android="http://schemas.android.com/apk/res/android"
++    android:color="@color/settingslib_preference_ripple_color"
++    android:paddingStart="32dp"
++    android:paddingEnd="32dp">
++    <item
++        android:start="?android:attr/listPreferredItemPaddingStart"
++        android:end="?android:attr/listPreferredItemPaddingEnd"
++        android:featureFlag="com.android.settingslib.flags.enable_focus_rings_read_only">
++        <com.google.android.material.focus.FocusRingDrawable>
++            <shape android:shape="rectangle">
++                <solid
++                    android:color="@color/settingslib_materialColorSurfaceBright" />
++                <corners
++                    android:topLeftRadius="0dp"
++                    android:bottomLeftRadius="@dimen/settingslib_preference_corner_radius"
++                    android:topRightRadius="0dp"
++                    android:bottomRightRadius="@dimen/settingslib_preference_corner_radius" />
++            </shape>
++        </com.google.android.material.focus.FocusRingDrawable>
++    </item>
++    <item
++        android:start="?android:attr/listPreferredItemPaddingStart"
++        android:end="?android:attr/listPreferredItemPaddingEnd"
++        android:featureFlag="!com.android.settingslib.flags.enable_focus_rings_read_only">
++        <shape android:shape="rectangle">
++            <solid
++                android:color="@color/settingslib_materialColorSurfaceBright" />
++            <corners
++                android:topLeftRadius="0dp"
++                android:bottomLeftRadius="@dimen/settingslib_preference_corner_radius"
++                android:topRightRadius="0dp"
++                android:bottomRightRadius="@dimen/settingslib_preference_corner_radius" />
++        </shape>
++    </item>
++</ripple>
+diff --git a/res/drawable-v36/settingslib_round_background_bottom_highlighted.xml b/res/drawable-v36/settingslib_round_background_bottom_highlighted.xml
+new file mode 100644
+index 0000000000000000000000000000000000000000..ca23efa2821cbb2a2b14dce1bad595edcb31f485
+--- /dev/null
++++ b/res/drawable-v36/settingslib_round_background_bottom_highlighted.xml
+@@ -0,0 +1,53 @@
++<?xml version="1.0" encoding="utf-8"?><!--
++  Copyright (C) 2024 The Android Open Source Project
++
++  Licensed under the Apache License, Version 2.0 (the "License");
++  you may not use this file except in compliance with the License.
++  You may obtain a copy of the License at
++
++       http://www.apache.org/licenses/LICENSE-2.0
++
++  Unless required by applicable law or agreed to in writing, software
++  distributed under the License is distributed on an "AS IS" BASIS,
++  WITHOUT WARRANTIES OR CONDITIONS OF ANY KIND, either express or implied.
++  See the License for the specific language governing permissions and
++  limitations under the License.
++  -->
++
++<ripple xmlns:android="http://schemas.android.com/apk/res/android"
++    android:color="@color/settingslib_preference_ripple_color"
++    android:paddingStart="32dp"
++    android:paddingEnd="32dp">
++    <item
++        android:end="?android:attr/listPreferredItemPaddingEnd"
++        android:start="?android:attr/listPreferredItemPaddingStart"
++        android:featureFlag="com.android.settingslib.flags.enable_focus_rings_read_only">
++        <com.google.android.material.focus.FocusRingDrawable>
++            <shape
++                android:shape="rectangle"
++                android:tint="?android:attr/colorAccent">
++                <corners
++                    android:bottomLeftRadius="@dimen/settingslib_preference_corner_radius"
++                    android:bottomRightRadius="@dimen/settingslib_preference_corner_radius"
++                    android:topLeftRadius="0dp"
++                    android:topRightRadius="0dp" />
++                <solid android:color="#42000000" />
++            </shape>
++        </com.google.android.material.focus.FocusRingDrawable>
++    </item>
++    <item
++        android:end="?android:attr/listPreferredItemPaddingEnd"
++        android:start="?android:attr/listPreferredItemPaddingStart"
++        android:featureFlag="!com.android.settingslib.flags.enable_focus_rings_read_only">
++        <shape
++            android:shape="rectangle"
++            android:tint="?android:attr/colorAccent">
++            <corners
++                android:bottomLeftRadius="@dimen/settingslib_preference_corner_radius"
++                android:bottomRightRadius="@dimen/settingslib_preference_corner_radius"
++                android:topLeftRadius="0dp"
++                android:topRightRadius="0dp" />
++            <solid android:color="#42000000" />
++        </shape>
++    </item>
++</ripple>
+diff --git a/res/drawable-v36/settingslib_round_background_bottom_selected.xml b/res/drawable-v36/settingslib_round_background_bottom_selected.xml
+new file mode 100644
+index 0000000000000000000000000000000000000000..6e95d2e18899d454a95a6a9608d5be5068fb3896
+--- /dev/null
++++ b/res/drawable-v36/settingslib_round_background_bottom_selected.xml
+@@ -0,0 +1,46 @@
++<?xml version="1.0" encoding="utf-8"?>
++<!--
++  Copyright (C) 2024 The Android Open Source Project
++
++  Licensed under the Apache License, Version 2.0 (the "License");
++  you may not use this file except in compliance with the License.
++  You may obtain a copy of the License at
++
++       http://www.apache.org/licenses/LICENSE-2.0
++
++  Unless required by applicable law or agreed to in writing, software
++  distributed under the License is distributed on an "AS IS" BASIS,
++  WITHOUT WARRANTIES OR CONDITIONS OF ANY KIND, either express or implied.
++  See the License for the specific language governing permissions and
++  limitations under the License.
++  -->
++
++<ripple xmlns:android="http://schemas.android.com/apk/res/android"
++    android:color="@color/settingslib_preference_ripple_color"
++    android:paddingStart="32dp"
++    android:paddingEnd="32dp">
++    <item
++        android:start="?android:attr/listPreferredItemPaddingStart"
++        android:end="?android:attr/listPreferredItemPaddingEnd"
++        android:featureFlag="com.android.settingslib.flags.enable_focus_rings_read_only">
++        <com.google.android.material.focus.FocusRingDrawable>
++            <shape android:shape="rectangle">
++                <solid
++                    android:color="@color/settingslib_materialColorSurfaceContainer" />
++                <corners
++                    android:radius="@dimen/settingslib_expressive_radius_extralarge1" />
++            </shape>
++        </com.google.android.material.focus.FocusRingDrawable>
++    </item>
++    <item
++        android:start="?android:attr/listPreferredItemPaddingStart"
++        android:end="?android:attr/listPreferredItemPaddingEnd"
++        android:featureFlag="!com.android.settingslib.flags.enable_focus_rings_read_only">
++        <shape android:shape="rectangle">
++            <solid
++                android:color="@color/settingslib_materialColorSurfaceContainer" />
++            <corners
++                android:radius="@dimen/settingslib_expressive_radius_extralarge1" />
++        </shape>
++    </item>
++</ripple>
+diff --git a/res/drawable-v36/settingslib_round_background_center.xml b/res/drawable-v36/settingslib_round_background_center.xml
+new file mode 100644
+index 0000000000000000000000000000000000000000..6c110277811d0b3b8bd1360dc47c304f28143e62
+--- /dev/null
++++ b/res/drawable-v36/settingslib_round_background_center.xml
+@@ -0,0 +1,46 @@
++<?xml version="1.0" encoding="utf-8"?>
++<!--
++  Copyright (C) 2024 The Android Open Source Project
++
++  Licensed under the Apache License, Version 2.0 (the "License");
++  you may not use this file except in compliance with the License.
++  You may obtain a copy of the License at
++
++       http://www.apache.org/licenses/LICENSE-2.0
++
++  Unless required by applicable law or agreed to in writing, software
++  distributed under the License is distributed on an "AS IS" BASIS,
++  WITHOUT WARRANTIES OR CONDITIONS OF ANY KIND, either express or implied.
++  See the License for the specific language governing permissions and
++  limitations under the License.
++  -->
++
++<ripple xmlns:android="http://schemas.android.com/apk/res/android"
++    android:color="@color/settingslib_preference_ripple_color"
++    android:paddingStart="32dp"
++    android:paddingEnd="32dp">
++    <item
++        android:start="?android:attr/listPreferredItemPaddingStart"
++        android:end="?android:attr/listPreferredItemPaddingEnd"
++        android:featureFlag="com.android.settingslib.flags.enable_focus_rings_read_only">
++        <com.google.android.material.focus.FocusRingDrawable>
++            <shape android:shape="rectangle">
++                <solid
++                    android:color="@color/settingslib_materialColorSurfaceBright" />
++                <corners
++                    android:radius="0dp" />
++            </shape>
++        </com.google.android.material.focus.FocusRingDrawable>
++    </item>
++    <item
++        android:start="?android:attr/listPreferredItemPaddingStart"
++        android:end="?android:attr/listPreferredItemPaddingEnd"
++        android:featureFlag="!com.android.settingslib.flags.enable_focus_rings_read_only">
++        <shape android:shape="rectangle">
++            <solid
++                android:color="@color/settingslib_materialColorSurfaceBright" />
++            <corners
++                android:radius="0dp" />
++        </shape>
++    </item>
++</ripple>
+diff --git a/res/drawable-v36/settingslib_round_background_center_highlighted.xml b/res/drawable-v36/settingslib_round_background_center_highlighted.xml
+new file mode 100644
+index 0000000000000000000000000000000000000000..a25293256761a966019a0ac3b80bc4b1ee8f377b
+--- /dev/null
++++ b/res/drawable-v36/settingslib_round_background_center_highlighted.xml
+@@ -0,0 +1,45 @@
++<?xml version="1.0" encoding="utf-8"?><!--
++  Copyright (C) 2024 The Android Open Source Project
++
++  Licensed under the Apache License, Version 2.0 (the "License");
++  you may not use this file except in compliance with the License.
++  You may obtain a copy of the License at
++
++       http://www.apache.org/licenses/LICENSE-2.0
++
++  Unless required by applicable law or agreed to in writing, software
++  distributed under the License is distributed on an "AS IS" BASIS,
++  WITHOUT WARRANTIES OR CONDITIONS OF ANY KIND, either express or implied.
++  See the License for the specific language governing permissions and
++  limitations under the License.
++  -->
++
++<ripple xmlns:android="http://schemas.android.com/apk/res/android"
++    android:color="@color/settingslib_preference_ripple_color"
++    android:paddingStart="32dp"
++    android:paddingEnd="32dp">
++    <item
++        android:end="?android:attr/listPreferredItemPaddingEnd"
++        android:start="?android:attr/listPreferredItemPaddingStart"
++        android:featureFlag="com.android.settingslib.flags.enable_focus_rings_read_only">
++        <com.google.android.material.focus.FocusRingDrawable>
++            <shape
++                android:shape="rectangle"
++                android:tint="?android:attr/colorAccent">
++                <corners android:radius="0dp" />
++                <solid android:color="#42000000" />
++            </shape>
++        </com.google.android.material.focus.FocusRingDrawable>
++    </item>
++    <item
++        android:end="?android:attr/listPreferredItemPaddingEnd"
++        android:start="?android:attr/listPreferredItemPaddingStart"
++        android:featureFlag="!com.android.settingslib.flags.enable_focus_rings_read_only">
++        <shape
++            android:shape="rectangle"
++            android:tint="?android:attr/colorAccent">
++            <corners android:radius="0dp" />
++            <solid android:color="#42000000" />
++        </shape>
++    </item>
++</ripple>
+diff --git a/res/drawable-v36/settingslib_round_background_center_selected.xml b/res/drawable-v36/settingslib_round_background_center_selected.xml
+new file mode 100644
+index 0000000000000000000000000000000000000000..6e95d2e18899d454a95a6a9608d5be5068fb3896
+--- /dev/null
++++ b/res/drawable-v36/settingslib_round_background_center_selected.xml
+@@ -0,0 +1,46 @@
++<?xml version="1.0" encoding="utf-8"?>
++<!--
++  Copyright (C) 2024 The Android Open Source Project
++
++  Licensed under the Apache License, Version 2.0 (the "License");
++  you may not use this file except in compliance with the License.
++  You may obtain a copy of the License at
++
++       http://www.apache.org/licenses/LICENSE-2.0
++
++  Unless required by applicable law or agreed to in writing, software
++  distributed under the License is distributed on an "AS IS" BASIS,
++  WITHOUT WARRANTIES OR CONDITIONS OF ANY KIND, either express or implied.
++  See the License for the specific language governing permissions and
++  limitations under the License.
++  -->
++
++<ripple xmlns:android="http://schemas.android.com/apk/res/android"
++    android:color="@color/settingslib_preference_ripple_color"
++    android:paddingStart="32dp"
++    android:paddingEnd="32dp">
++    <item
++        android:start="?android:attr/listPreferredItemPaddingStart"
++        android:end="?android:attr/listPreferredItemPaddingEnd"
++        android:featureFlag="com.android.settingslib.flags.enable_focus_rings_read_only">
++        <com.google.android.material.focus.FocusRingDrawable>
++            <shape android:shape="rectangle">
++                <solid
++                    android:color="@color/settingslib_materialColorSurfaceContainer" />
++                <corners
++                    android:radius="@dimen/settingslib_expressive_radius_extralarge1" />
++            </shape>
++        </com.google.android.material.focus.FocusRingDrawable>
++    </item>
++    <item
++        android:start="?android:attr/listPreferredItemPaddingStart"
++        android:end="?android:attr/listPreferredItemPaddingEnd"
++        android:featureFlag="!com.android.settingslib.flags.enable_focus_rings_read_only">
++        <shape android:shape="rectangle">
++            <solid
++                android:color="@color/settingslib_materialColorSurfaceContainer" />
++            <corners
++                android:radius="@dimen/settingslib_expressive_radius_extralarge1" />
++        </shape>
++    </item>
++</ripple>
+diff --git a/res/drawable-v36/settingslib_round_background_highlighted.xml b/res/drawable-v36/settingslib_round_background_highlighted.xml
+new file mode 100644
+index 0000000000000000000000000000000000000000..cd09e81fae5f802e6f197ada051d1039e93b6436
+--- /dev/null
++++ b/res/drawable-v36/settingslib_round_background_highlighted.xml
+@@ -0,0 +1,45 @@
++<?xml version="1.0" encoding="utf-8"?><!--
++  Copyright (C) 2024 The Android Open Source Project
++
++  Licensed under the Apache License, Version 2.0 (the "License");
++  you may not use this file except in compliance with the License.
++  You may obtain a copy of the License at
++
++       http://www.apache.org/licenses/LICENSE-2.0
++
++  Unless required by applicable law or agreed to in writing, software
++  distributed under the License is distributed on an "AS IS" BASIS,
++  WITHOUT WARRANTIES OR CONDITIONS OF ANY KIND, either express or implied.
++  See the License for the specific language governing permissions and
++  limitations under the License.
++  -->
++
++<ripple xmlns:android="http://schemas.android.com/apk/res/android"
++    android:color="@color/settingslib_preference_ripple_color"
++    android:paddingStart="32dp"
++    android:paddingEnd="32dp">
++    <item
++        android:end="?android:attr/listPreferredItemPaddingEnd"
++        android:start="?android:attr/listPreferredItemPaddingStart"
++        android:featureFlag="com.android.settingslib.flags.enable_focus_rings_read_only">
++        <com.google.android.material.focus.FocusRingDrawable>
++            <shape
++                android:shape="rectangle"
++                android:tint="?android:attr/colorAccent">
++                <corners android:radius="@dimen/settingslib_preference_corner_radius" />
++                <solid android:color="#42000000" />
++            </shape>
++        </com.google.android.material.focus.FocusRingDrawable>
++    </item>
++    <item
++        android:end="?android:attr/listPreferredItemPaddingEnd"
++        android:start="?android:attr/listPreferredItemPaddingStart"
++        android:featureFlag="!com.android.settingslib.flags.enable_focus_rings_read_only">
++        <shape
++            android:shape="rectangle"
++            android:tint="?android:attr/colorAccent">
++            <corners android:radius="@dimen/settingslib_preference_corner_radius" />
++            <solid android:color="#42000000" />
++        </shape>
++    </item>
++</ripple>
+diff --git a/res/drawable-v36/settingslib_round_background_selected.xml b/res/drawable-v36/settingslib_round_background_selected.xml
+new file mode 100644
+index 0000000000000000000000000000000000000000..6e95d2e18899d454a95a6a9608d5be5068fb3896
+--- /dev/null
++++ b/res/drawable-v36/settingslib_round_background_selected.xml
+@@ -0,0 +1,46 @@
++<?xml version="1.0" encoding="utf-8"?>
++<!--
++  Copyright (C) 2024 The Android Open Source Project
++
++  Licensed under the Apache License, Version 2.0 (the "License");
++  you may not use this file except in compliance with the License.
++  You may obtain a copy of the License at
++
++       http://www.apache.org/licenses/LICENSE-2.0
++
++  Unless required by applicable law or agreed to in writing, software
++  distributed under the License is distributed on an "AS IS" BASIS,
++  WITHOUT WARRANTIES OR CONDITIONS OF ANY KIND, either express or implied.
++  See the License for the specific language governing permissions and
++  limitations under the License.
++  -->
++
++<ripple xmlns:android="http://schemas.android.com/apk/res/android"
++    android:color="@color/settingslib_preference_ripple_color"
++    android:paddingStart="32dp"
++    android:paddingEnd="32dp">
++    <item
++        android:start="?android:attr/listPreferredItemPaddingStart"
++        android:end="?android:attr/listPreferredItemPaddingEnd"
++        android:featureFlag="com.android.settingslib.flags.enable_focus_rings_read_only">
++        <com.google.android.material.focus.FocusRingDrawable>
++            <shape android:shape="rectangle">
++                <solid
++                    android:color="@color/settingslib_materialColorSurfaceContainer" />
++                <corners
++                    android:radius="@dimen/settingslib_expressive_radius_extralarge1" />
++            </shape>
++        </com.google.android.material.focus.FocusRingDrawable>
++    </item>
++    <item
++        android:start="?android:attr/listPreferredItemPaddingStart"
++        android:end="?android:attr/listPreferredItemPaddingEnd"
++        android:featureFlag="!com.android.settingslib.flags.enable_focus_rings_read_only">
++        <shape android:shape="rectangle">
++            <solid
++                android:color="@color/settingslib_materialColorSurfaceContainer" />
++            <corners
++                android:radius="@dimen/settingslib_expressive_radius_extralarge1" />
++        </shape>
++    </item>
++</ripple>
+diff --git a/res/drawable-v36/settingslib_round_background_top.xml b/res/drawable-v36/settingslib_round_background_top.xml
+new file mode 100644
+index 0000000000000000000000000000000000000000..1e3bdc5c491f0b0c9378ab5e10b11ad268040c8a
+--- /dev/null
++++ b/res/drawable-v36/settingslib_round_background_top.xml
+@@ -0,0 +1,52 @@
++<?xml version="1.0" encoding="utf-8"?>
++<!--
++  Copyright (C) 2024 The Android Open Source Project
++
++  Licensed under the Apache License, Version 2.0 (the "License");
++  you may not use this file except in compliance with the License.
++  You may obtain a copy of the License at
++
++       http://www.apache.org/licenses/LICENSE-2.0
++
++  Unless required by applicable law or agreed to in writing, software
++  distributed under the License is distributed on an "AS IS" BASIS,
++  WITHOUT WARRANTIES OR CONDITIONS OF ANY KIND, either express or implied.
++  See the License for the specific language governing permissions and
++  limitations under the License.
++  -->
++
++<ripple xmlns:android="http://schemas.android.com/apk/res/android"
++    android:color="@color/settingslib_preference_ripple_color"
++    android:paddingStart="32dp"
++    android:paddingEnd="32dp">
++    <item
++        android:start="?android:attr/listPreferredItemPaddingStart"
++        android:end="?android:attr/listPreferredItemPaddingEnd"
++        android:featureFlag="com.android.settingslib.flags.enable_focus_rings_read_only">
++        <com.google.android.material.focus.FocusRingDrawable>
++            <shape android:shape="rectangle">
++                <solid
++                    android:color="@color/settingslib_materialColorSurfaceBright" />
++                <corners
++                    android:topLeftRadius="@dimen/settingslib_preference_corner_radius"
++                    android:bottomLeftRadius="0dp"
++                    android:topRightRadius="@dimen/settingslib_preference_corner_radius"
++                    android:bottomRightRadius="0dp" />
++            </shape>
++        </com.google.android.material.focus.FocusRingDrawable>
++    </item>
++    <item
++        android:start="?android:attr/listPreferredItemPaddingStart"
++        android:end="?android:attr/listPreferredItemPaddingEnd"
++        android:featureFlag="!com.android.settingslib.flags.enable_focus_rings_read_only">
++        <shape android:shape="rectangle">
++            <solid
++                android:color="@color/settingslib_materialColorSurfaceBright" />
++            <corners
++                android:topLeftRadius="@dimen/settingslib_preference_corner_radius"
++                android:bottomLeftRadius="0dp"
++                android:topRightRadius="@dimen/settingslib_preference_corner_radius"
++                android:bottomRightRadius="0dp" />
++        </shape>
++    </item>
++</ripple>
+diff --git a/res/drawable-v36/settingslib_round_background_top_highlighted.xml b/res/drawable-v36/settingslib_round_background_top_highlighted.xml
+new file mode 100644
+index 0000000000000000000000000000000000000000..2764bb45453ce341fd5ecf5511607268652e6c51
+--- /dev/null
++++ b/res/drawable-v36/settingslib_round_background_top_highlighted.xml
+@@ -0,0 +1,55 @@
++<?xml version="1.0" encoding="utf-8"?><!--
++  Copyright (C) 2024 The Android Open Source Project
++
++  Licensed under the Apache License, Version 2.0 (the "License");
++  you may not use this file except in compliance with the License.
++  You may obtain a copy of the License at
++
++       http://www.apache.org/licenses/LICENSE-2.0
++
++  Unless required by applicable law or agreed to in writing, software
++  distributed under the License is distributed on an "AS IS" BASIS,
++  WITHOUT WARRANTIES OR CONDITIONS OF ANY KIND, either express or implied.
++  See the License for the specific language governing permissions and
++  limitations under the License.
++  -->
++
++<ripple xmlns:android="http://schemas.android.com/apk/res/android"
++    android:color="@color/settingslib_preference_ripple_color"
++    android:paddingStart="32dp"
++    android:paddingEnd="32dp">
++    <item
++        android:color="?android:attr/colorAccent"
++        android:end="?android:attr/listPreferredItemPaddingEnd"
++        android:start="?android:attr/listPreferredItemPaddingStart"
++        android:featureFlag="com.android.settingslib.flags.enable_focus_rings_read_only">
++        <com.google.android.material.focus.FocusRingDrawable>
++            <shape
++                android:shape="rectangle"
++                android:tint="?android:attr/colorAccent">
++                <corners
++                    android:bottomLeftRadius="0dp"
++                    android:bottomRightRadius="0dp"
++                    android:topLeftRadius="@dimen/settingslib_preference_corner_radius"
++                    android:topRightRadius="@dimen/settingslib_preference_corner_radius" />
++                <solid android:color="#42000000" />
++            </shape>
++        </com.google.android.material.focus.FocusRingDrawable>
++    </item>
++    <item
++        android:color="?android:attr/colorAccent"
++        android:end="?android:attr/listPreferredItemPaddingEnd"
++        android:start="?android:attr/listPreferredItemPaddingStart"
++        android:featureFlag="!com.android.settingslib.flags.enable_focus_rings_read_only">
++        <shape
++            android:shape="rectangle"
++            android:tint="?android:attr/colorAccent">
++            <corners
++                android:bottomLeftRadius="0dp"
++                android:bottomRightRadius="0dp"
++                android:topLeftRadius="@dimen/settingslib_preference_corner_radius"
++                android:topRightRadius="@dimen/settingslib_preference_corner_radius" />
++            <solid android:color="#42000000" />
++        </shape>
++    </item>
++</ripple>
+diff --git a/res/drawable-v36/settingslib_round_background_top_selected.xml b/res/drawable-v36/settingslib_round_background_top_selected.xml
+new file mode 100644
+index 0000000000000000000000000000000000000000..6e95d2e18899d454a95a6a9608d5be5068fb3896
+--- /dev/null
++++ b/res/drawable-v36/settingslib_round_background_top_selected.xml
+@@ -0,0 +1,46 @@
++<?xml version="1.0" encoding="utf-8"?>
++<!--
++  Copyright (C) 2024 The Android Open Source Project
++
++  Licensed under the Apache License, Version 2.0 (the "License");
++  you may not use this file except in compliance with the License.
++  You may obtain a copy of the License at
++
++       http://www.apache.org/licenses/LICENSE-2.0
++
++  Unless required by applicable law or agreed to in writing, software
++  distributed under the License is distributed on an "AS IS" BASIS,
++  WITHOUT WARRANTIES OR CONDITIONS OF ANY KIND, either express or implied.
++  See the License for the specific language governing permissions and
++  limitations under the License.
++  -->
++
++<ripple xmlns:android="http://schemas.android.com/apk/res/android"
++    android:color="@color/settingslib_preference_ripple_color"
++    android:paddingStart="32dp"
++    android:paddingEnd="32dp">
++    <item
++        android:start="?android:attr/listPreferredItemPaddingStart"
++        android:end="?android:attr/listPreferredItemPaddingEnd"
++        android:featureFlag="com.android.settingslib.flags.enable_focus_rings_read_only">
++        <com.google.android.material.focus.FocusRingDrawable>
++            <shape android:shape="rectangle">
++                <solid
++                    android:color="@color/settingslib_materialColorSurfaceContainer" />
++                <corners
++                    android:radius="@dimen/settingslib_expressive_radius_extralarge1" />
++            </shape>
++        </com.google.android.material.focus.FocusRingDrawable>
++    </item>
++    <item
++        android:start="?android:attr/listPreferredItemPaddingStart"
++        android:end="?android:attr/listPreferredItemPaddingEnd"
++        android:featureFlag="!com.android.settingslib.flags.enable_focus_rings_read_only">
++        <shape android:shape="rectangle">
++            <solid
++                android:color="@color/settingslib_materialColorSurfaceContainer" />
++            <corners
++                android:radius="@dimen/settingslib_expressive_radius_extralarge1" />
++        </shape>
++    </item>
++</ripple>
+diff --git a/res/drawable/calm_card_bottom.xml b/res/drawable/calm_card_bottom.xml
+new file mode 100644
+index 0000000000000000000000000000000000000000..2830d9b54d7e57af639ffc754c3db584b484b30d
+--- /dev/null
++++ b/res/drawable/calm_card_bottom.xml
+@@ -0,0 +1,8 @@
++<?xml version="1.0" encoding="utf-8"?>
++<!-- Copyright (C) 2026 The Android Open Source Project
++     SPDX-License-Identifier: Apache-2.0 -->
++<shape xmlns:android="http://schemas.android.com/apk/res/android">
++    <solid android:color="@color/calm_row_fill" />
++    <corners android:topLeftRadius="0dp" android:topRightRadius="0dp"
++        android:bottomLeftRadius="15dp" android:bottomRightRadius="15dp" />
++</shape>
+diff --git a/res/drawable/calm_card_bottom_selected.xml b/res/drawable/calm_card_bottom_selected.xml
+new file mode 100644
+index 0000000000000000000000000000000000000000..f87a8f68cbcc4b8d12b191479f682d786cf039e1
+--- /dev/null
++++ b/res/drawable/calm_card_bottom_selected.xml
+@@ -0,0 +1,8 @@
++<?xml version="1.0" encoding="utf-8"?>
++<!-- Copyright (C) 2026 The Android Open Source Project
++     SPDX-License-Identifier: Apache-2.0 -->
++<shape xmlns:android="http://schemas.android.com/apk/res/android">
++    <solid android:color="@color/calm_accent_soft" />
++    <corners android:topLeftRadius="0dp" android:topRightRadius="0dp"
++        android:bottomLeftRadius="15dp" android:bottomRightRadius="15dp" />
++</shape>
+diff --git a/res/drawable/calm_card_middle.xml b/res/drawable/calm_card_middle.xml
+new file mode 100644
+index 0000000000000000000000000000000000000000..9595c69de4dde531344bc860d2a277ed65ce77ac
+--- /dev/null
++++ b/res/drawable/calm_card_middle.xml
+@@ -0,0 +1,8 @@
++<?xml version="1.0" encoding="utf-8"?>
++<!-- Copyright (C) 2026 The Android Open Source Project
++     SPDX-License-Identifier: Apache-2.0 -->
++<shape xmlns:android="http://schemas.android.com/apk/res/android">
++    <solid android:color="@color/calm_row_fill" />
++    <corners android:topLeftRadius="0dp" android:topRightRadius="0dp"
++        android:bottomLeftRadius="0dp" android:bottomRightRadius="0dp" />
++</shape>
+diff --git a/res/drawable/calm_card_middle_selected.xml b/res/drawable/calm_card_middle_selected.xml
+new file mode 100644
+index 0000000000000000000000000000000000000000..399153a7f5ded26e626346464f02b33bd5bc1be5
+--- /dev/null
++++ b/res/drawable/calm_card_middle_selected.xml
+@@ -0,0 +1,8 @@
++<?xml version="1.0" encoding="utf-8"?>
++<!-- Copyright (C) 2026 The Android Open Source Project
++     SPDX-License-Identifier: Apache-2.0 -->
++<shape xmlns:android="http://schemas.android.com/apk/res/android">
++    <solid android:color="@color/calm_accent_soft" />
++    <corners android:topLeftRadius="0dp" android:topRightRadius="0dp"
++        android:bottomLeftRadius="0dp" android:bottomRightRadius="0dp" />
++</shape>
+diff --git a/res/drawable/calm_card_single.xml b/res/drawable/calm_card_single.xml
+new file mode 100644
+index 0000000000000000000000000000000000000000..e10d87172201b5e44263c02b5c9d587d1582b6e0
+--- /dev/null
++++ b/res/drawable/calm_card_single.xml
+@@ -0,0 +1,8 @@
++<?xml version="1.0" encoding="utf-8"?>
++<!-- Copyright (C) 2026 The Android Open Source Project
++     SPDX-License-Identifier: Apache-2.0 -->
++<shape xmlns:android="http://schemas.android.com/apk/res/android">
++    <solid android:color="@color/calm_row_fill" />
++    <corners android:topLeftRadius="15dp" android:topRightRadius="15dp"
++        android:bottomLeftRadius="15dp" android:bottomRightRadius="15dp" />
++</shape>
+diff --git a/res/drawable/calm_card_single_selected.xml b/res/drawable/calm_card_single_selected.xml
+new file mode 100644
+index 0000000000000000000000000000000000000000..f7be1172db78d0871f661ba7653bff7dce3af308
+--- /dev/null
++++ b/res/drawable/calm_card_single_selected.xml
+@@ -0,0 +1,8 @@
++<?xml version="1.0" encoding="utf-8"?>
++<!-- Copyright (C) 2026 The Android Open Source Project
++     SPDX-License-Identifier: Apache-2.0 -->
++<shape xmlns:android="http://schemas.android.com/apk/res/android">
++    <solid android:color="@color/calm_accent_soft" />
++    <corners android:topLeftRadius="15dp" android:topRightRadius="15dp"
++        android:bottomLeftRadius="15dp" android:bottomRightRadius="15dp" />
++</shape>
+diff --git a/res/drawable/calm_card_top.xml b/res/drawable/calm_card_top.xml
+new file mode 100644
+index 0000000000000000000000000000000000000000..a0e4d143bd24649ee94c7f6c4676c8c931642d0c
+--- /dev/null
++++ b/res/drawable/calm_card_top.xml
+@@ -0,0 +1,8 @@
++<?xml version="1.0" encoding="utf-8"?>
++<!-- Copyright (C) 2026 The Android Open Source Project
++     SPDX-License-Identifier: Apache-2.0 -->
++<shape xmlns:android="http://schemas.android.com/apk/res/android">
++    <solid android:color="@color/calm_row_fill" />
++    <corners android:topLeftRadius="15dp" android:topRightRadius="15dp"
++        android:bottomLeftRadius="0dp" android:bottomRightRadius="0dp" />
++</shape>
+diff --git a/res/drawable/calm_card_top_selected.xml b/res/drawable/calm_card_top_selected.xml
+new file mode 100644
+index 0000000000000000000000000000000000000000..27228828e19861e0cb297f4c6a3f08c1af62dc00
+--- /dev/null
++++ b/res/drawable/calm_card_top_selected.xml
+@@ -0,0 +1,8 @@
++<?xml version="1.0" encoding="utf-8"?>
++<!-- Copyright (C) 2026 The Android Open Source Project
++     SPDX-License-Identifier: Apache-2.0 -->
++<shape xmlns:android="http://schemas.android.com/apk/res/android">
++    <solid android:color="@color/calm_accent_soft" />
++    <corners android:topLeftRadius="15dp" android:topRightRadius="15dp"
++        android:bottomLeftRadius="0dp" android:bottomRightRadius="0dp" />
++</shape>
+diff --git a/res/drawable/calm_chevron.xml b/res/drawable/calm_chevron.xml
+new file mode 100644
+index 0000000000000000000000000000000000000000..f2af7b7e1232a972e2fedbfb1e6d781e9857cecc
+--- /dev/null
++++ b/res/drawable/calm_chevron.xml
+@@ -0,0 +1,14 @@
++<?xml version="1.0" encoding="utf-8"?>
++<!-- Copyright (C) 2026 The Android Open Source Project
++     SPDX-License-Identifier: Apache-2.0 -->
++<vector xmlns:android="http://schemas.android.com/apk/res/android"
++    android:width="12dp" android:height="12dp"
++    android:viewportWidth="12" android:viewportHeight="12"
++    android:autoMirrored="true">
++    <path android:pathData="M4,2 L8,6 L4,10"
++        android:fillColor="@android:color/transparent"
++        android:strokeColor="@color/calm_text_secondary"
++        android:strokeWidth="1.5"
++        android:strokeLineCap="round"
++        android:strokeLineJoin="round" />
++</vector>
+diff --git a/res/drawable/calm_icon_background.xml b/res/drawable/calm_icon_background.xml
+new file mode 100644
+index 0000000000000000000000000000000000000000..6f02e5b0665fa16ae12ac7f1fa6a176f0b7647e4
+--- /dev/null
++++ b/res/drawable/calm_icon_background.xml
+@@ -0,0 +1,7 @@
++<?xml version="1.0" encoding="utf-8"?>
++<!-- Copyright (C) 2026 The Android Open Source Project
++     SPDX-License-Identifier: Apache-2.0 -->
++<shape xmlns:android="http://schemas.android.com/apk/res/android">
++    <solid android:color="@color/calm_accent_soft" />
++    <corners android:radius="9dp" />
++</shape>
+diff --git a/res/drawable/calm_search_background.xml b/res/drawable/calm_search_background.xml
+new file mode 100644
+index 0000000000000000000000000000000000000000..56f3c09ecc755ebb40daad0e62f450af3f54175f
+--- /dev/null
++++ b/res/drawable/calm_search_background.xml
+@@ -0,0 +1,7 @@
++<?xml version="1.0" encoding="utf-8"?>
++<!-- Copyright (C) 2026 The Android Open Source Project
++     SPDX-License-Identifier: Apache-2.0 -->
++<shape xmlns:android="http://schemas.android.com/apk/res/android">
++    <solid android:color="@color/calm_row_fill" />
++    <corners android:radius="14dp" />
++</shape>
+diff --git a/res/layout-v36/settingslib_expressive_preference.xml b/res/layout-v36/settingslib_expressive_preference.xml
+new file mode 100644
+index 0000000000000000000000000000000000000000..99904fbb5481624c66ca00e190b4446af3f5d2fc
+--- /dev/null
++++ b/res/layout-v36/settingslib_expressive_preference.xml
+@@ -0,0 +1,53 @@
++<?xml version="1.0" encoding="utf-8"?>
++<!--
++    Copyright (C) 2024 The Android Open Source Project
++
++    Licensed under the Apache License, Version 2.0 (the "License");
++    you may not use this file except in compliance with the License.
++    You may obtain a copy of the License at
++
++         http://www.apache.org/licenses/LICENSE-2.0
++
++    Unless required by applicable law or agreed to in writing, software
++    distributed under the License is distributed on an "AS IS" BASIS,
++    WITHOUT WARRANTIES OR CONDITIONS OF ANY KIND, either express or implied.
++    See the License for the specific language governing permissions and
++    limitations under the License.
++  -->
++
++<com.android.settingslib.widget.DrawableStateLinearLayout
++    xmlns:android="http://schemas.android.com/apk/res/android"
++    android:layout_width="match_parent"
++    android:layout_height="wrap_content"
++    android:orientation="vertical"
++    android:filterTouchesWhenObscured="false"
++    android:theme="?expressivePreferenceTheme"
++    style="?expressivePreferenceRootLayoutStyle">
++
++    <LinearLayout
++        android:layout_width="match_parent"
++        android:layout_height="wrap_content"
++        android:gravity="center_vertical"
++        android:minHeight="56dp"
++        android:baselineAligned="false"
++        android:orientation="horizontal"
++        android:clipToPadding="false">
++
++        <include layout="@layout/settingslib_expressive_preference_icon_frame"/>
++        <include layout="@layout/settingslib_expressive_preference_text_frame"/>
++
++        <!-- Preference should place its actual preference widget here. -->
++        <LinearLayout
++            android:id="@android:id/widget_frame"
++            android:layout_width="wrap_content"
++            android:layout_height="match_parent"
++            android:gravity="center"
++            android:minWidth="@dimen/settingslib_expressive_space_medium3"
++            android:paddingStart="0dp"
++            android:paddingEnd="0dp"
++            android:orientation="vertical"/>
++    </LinearLayout>
++
++    <include layout="@layout/settingslib_expressive_preference_footer"/>
++
++</com.android.settingslib.widget.DrawableStateLinearLayout>
+diff --git a/res/layout/calm_empty_category.xml b/res/layout/calm_empty_category.xml
+new file mode 100644
+index 0000000000000000000000000000000000000000..5ca1a84d64da90c07d12952eea9bf090a4a16e83
+--- /dev/null
++++ b/res/layout/calm_empty_category.xml
+@@ -0,0 +1,3 @@
++<?xml version="1.0" encoding="utf-8"?>
++<!-- Copyright (C) 2026 The Android Open Source Project; SPDX-License-Identifier: Apache-2.0 -->
++<Space xmlns:android="http://schemas.android.com/apk/res/android" android:layout_width="match_parent" android:layout_height="0dp" android:importantForAccessibility="no" />
+diff --git a/res/layout/calm_homepage_alert.xml b/res/layout/calm_homepage_alert.xml
+new file mode 100644
+index 0000000000000000000000000000000000000000..33743781d12d836add9f3aefae02c24821041066
+--- /dev/null
++++ b/res/layout/calm_homepage_alert.xml
+@@ -0,0 +1,31 @@
++<?xml version="1.0" encoding="utf-8"?>
++<!-- Copyright (C) 2026 The Android Open Source Project
++     SPDX-License-Identifier: Apache-2.0 -->
++<FrameLayout xmlns:android="http://schemas.android.com/apk/res/android"
++        android:id="@+id/alert_frame"
++        android:layout_width="24dp"
++        android:layout_height="24dp"
++        android:layout_marginEnd="8dp"
++        android:visibility="visible">
++        <ImageView
++            android:id="@+id/alert_unnumbered"
++            android:layout_width="8dp"
++            android:layout_height="8dp"
++            android:layout_gravity="center"
++            android:src="@drawable/circle"
++            android:tint="@color/calm_accent"
++            android:contentDescription="@null" />
++        <FrameLayout
++            android:id="@+id/alert_numbered_frame"
++            android:layout_width="match_parent"
++            android:layout_height="match_parent"
++            android:background="@drawable/calm_icon_background">
++            <TextView
++                android:id="@+id/alert_number_fg"
++                android:layout_width="wrap_content"
++                android:layout_height="wrap_content"
++                android:layout_gravity="center"
++                android:textSize="12sp"
++                android:textColor="@color/calm_accent" />
++        </FrameLayout>
++    </FrameLayout>
+diff --git a/res/layout/calm_homepage_category.xml b/res/layout/calm_homepage_category.xml
+new file mode 100644
+index 0000000000000000000000000000000000000000..de381bd10567b3211c4dc13a393a2793070bb746
+--- /dev/null
++++ b/res/layout/calm_homepage_category.xml
+@@ -0,0 +1,15 @@
++<?xml version="1.0" encoding="utf-8"?>
++<!-- Copyright (C) 2026 The Android Open Source Project
++     SPDX-License-Identifier: Apache-2.0 -->
++<TextView xmlns:android="http://schemas.android.com/apk/res/android"
++    android:id="@android:id/title"
++    android:layout_width="match_parent"
++    android:layout_height="wrap_content"
++    android:paddingStart="14dp"
++    android:paddingEnd="8dp"
++    android:paddingTop="14dp"
++    android:paddingBottom="8dp"
++    android:textSize="12sp"
++    android:fontFamily="sans-serif"
++    android:textColor="@color/calm_text_secondary"
++    android:accessibilityHeading="true" />
+diff --git a/res/layout/calm_homepage_preference.xml b/res/layout/calm_homepage_preference.xml
+new file mode 100644
+index 0000000000000000000000000000000000000000..389657bc2c784174da2ea745ccae5714c1bb95a0
+--- /dev/null
++++ b/res/layout/calm_homepage_preference.xml
+@@ -0,0 +1,80 @@
++<?xml version="1.0" encoding="utf-8"?>
++<!-- Copyright (C) 2026 The Android Open Source Project
++     SPDX-License-Identifier: Apache-2.0 -->
++<LinearLayout xmlns:android="http://schemas.android.com/apk/res/android"
++    android:layout_width="match_parent"
++    android:layout_height="wrap_content"
++    android:minHeight="52dp"
++    android:orientation="horizontal"
++    android:gravity="center_vertical"
++    android:paddingStart="16dp"
++    android:paddingEnd="16dp"
++    android:baselineAligned="false">
++
++    <FrameLayout
++        android:id="@+id/icon_frame"
++        android:layout_width="30dp"
++        android:layout_height="30dp"
++        android:background="@drawable/calm_icon_background"
++        android:importantForAccessibility="no">
++        <androidx.preference.internal.PreferenceImageView
++            android:id="@android:id/icon"
++            android:layout_width="19dp"
++            android:layout_height="19dp"
++            android:layout_gravity="center"
++            android:scaleType="centerInside"
++            android:tint="@android:color/white" />
++    </FrameLayout>
++
++    <LinearLayout
++        android:id="@+id/text_frame"
++        android:layout_width="0dp"
++        android:layout_height="wrap_content"
++        android:layout_weight="1"
++        android:orientation="vertical"
++        android:paddingStart="12dp"
++        android:paddingEnd="12dp"
++        android:paddingTop="12dp"
++        android:paddingBottom="12dp">
++        <TextView
++            android:id="@android:id/title"
++            android:layout_width="match_parent"
++            android:layout_height="wrap_content"
++            android:textSize="16sp"
++            android:fontFamily="sans-serif"
++            android:textColor="@color/calm_text"
++            android:includeFontPadding="false"
++            android:maxLines="2"
++            android:ellipsize="end" />
++        <TextView
++            android:id="@android:id/summary"
++            android:layout_width="match_parent"
++            android:layout_height="wrap_content"
++            android:layout_marginTop="4dp"
++            android:textSize="12sp"
++            android:textColor="@color/calm_text_secondary"
++            android:includeFontPadding="false"
++            android:maxLines="2"
++            android:ellipsize="end" />
++    </LinearLayout>
++
++    <!-- Inflate attention badges only for rows that actually have an alert. -->
++    <ViewStub
++        android:id="@+id/calm_alert_stub"
++        android:inflatedId="@+id/alert_frame"
++        android:layout="@layout/calm_homepage_alert"
++        android:layout_width="24dp"
++        android:layout_height="24dp"
++        android:layout_marginEnd="8dp" />
++
++    <FrameLayout
++        android:id="@android:id/widget_frame"
++        android:layout_width="wrap_content"
++        android:layout_height="wrap_content" />
++    <ImageView
++        android:layout_width="12dp"
++        android:layout_height="12dp"
++        android:src="@drawable/calm_chevron"
++        android:importantForAccessibility="no"
++        android:contentDescription="@null" />
++</LinearLayout>
+diff --git a/res/values-night-v36/calm_library_colors.xml b/res/values-night-v36/calm_library_colors.xml
+new file mode 100644
+index 0000000000000000000000000000000000000000..b5eade800ef53d42f20029c4b878c457a8a05c27
+--- /dev/null
++++ b/res/values-night-v36/calm_library_colors.xml
+@@ -0,0 +1,19 @@
++<?xml version="1.0" encoding="utf-8"?>
++<!-- Copyright (C) 2026 The Android Open Source Project; SPDX-License-Identifier: Apache-2.0 -->
++<resources>
++  <color name="settingslib_materialColorPrimary">@color/calm_accent</color>
++  <color name="settingslib_materialColorOnSurface">@color/calm_text</color>
++  <color name="settingslib_materialColorOnSurfaceVariant">@color/calm_text_secondary</color>
++  <color name="settingslib_text_color_primary">@color/calm_text</color>
++  <color name="settingslib_text_color_secondary">@color/calm_text_secondary</color>
++  <color name="settingslib_text_color_preference_category_title">@color/calm_text_secondary</color>
++  <color name="settingslib_materialColorSurface">@color/calm_background</color>
++  <color name="settingslib_colorSurface">@color/calm_background</color>
++  <color name="settingslib_materialColorSurfaceContainer">@color/calm_background</color>
++  <color name="settingslib_materialColorSurfaceContainerLow">@color/calm_surface</color>
++  <color name="settingslib_materialColorSurfaceContainerLowest">@color/calm_surface</color>
++  <color name="settingslib_materialColorSurfaceBright">@color/calm_surface</color>
++    <color name="settingslib_materialColorSecondary">@color/calm_accent</color>
++    <color name="settingslib_materialColorSecondaryContainer">@color/calm_accent_soft</color>
++    <color name="settingslib_materialColorOnSecondaryContainer">@color/calm_text</color>
++</resources>
+diff --git a/res/values-night/calm.xml b/res/values-night/calm.xml
+new file mode 100644
+index 0000000000000000000000000000000000000000..dffeb51242e023363451b9671219275b5f5c47ee
+--- /dev/null
++++ b/res/values-night/calm.xml
+@@ -0,0 +1,12 @@
++<?xml version="1.0" encoding="utf-8"?>
++<!-- Copyright (C) 2026 The Android Open Source Project
++     SPDX-License-Identifier: Apache-2.0 -->
++<resources>
++    <color name="calm_background">#0E0F13</color>
++    <color name="calm_surface">#1C1E25</color>
++    <color name="calm_text">#F3F4F8</color>
++    <color name="calm_text_secondary">#A6ADBB</color>
++    <color name="calm_accent">#9BAFFF</color>
++    <color name="calm_accent_soft">#2D3552</color>
++    <color name="calm_separator">#30333E</color>
++</resources>
+diff --git a/res/values-ru/calm.xml b/res/values-ru/calm.xml
+new file mode 100644
+index 0000000000000000000000000000000000000000..8eae6dd5f9058245ee0f6a2198c5df0b46d81701
+--- /dev/null
++++ b/res/values-ru/calm.xml
+@@ -0,0 +1,10 @@
++<?xml version="1.0" encoding="utf-8"?>
++<!-- Copyright (C) 2026 The Android Open Source Project
++     SPDX-License-Identifier: Apache-2.0 -->
++<resources>
++    <string name="calm_group_connections">Подключения</string>
++    <string name="calm_group_daily">На каждый день</string>
++    <string name="calm_group_device">Устройство</string>
++    <string name="calm_group_privacy">Личное и безопасность</string>
++    <string name="calm_group_support">Доступность и помощь</string>
++</resources>
+diff --git a/res/values-v36/calm_library_colors.xml b/res/values-v36/calm_library_colors.xml
+new file mode 100644
+index 0000000000000000000000000000000000000000..b5eade800ef53d42f20029c4b878c457a8a05c27
+--- /dev/null
++++ b/res/values-v36/calm_library_colors.xml
+@@ -0,0 +1,19 @@
++<?xml version="1.0" encoding="utf-8"?>
++<!-- Copyright (C) 2026 The Android Open Source Project; SPDX-License-Identifier: Apache-2.0 -->
++<resources>
++  <color name="settingslib_materialColorPrimary">@color/calm_accent</color>
++  <color name="settingslib_materialColorOnSurface">@color/calm_text</color>
++  <color name="settingslib_materialColorOnSurfaceVariant">@color/calm_text_secondary</color>
++  <color name="settingslib_text_color_primary">@color/calm_text</color>
++  <color name="settingslib_text_color_secondary">@color/calm_text_secondary</color>
++  <color name="settingslib_text_color_preference_category_title">@color/calm_text_secondary</color>
++  <color name="settingslib_materialColorSurface">@color/calm_background</color>
++  <color name="settingslib_colorSurface">@color/calm_background</color>
++  <color name="settingslib_materialColorSurfaceContainer">@color/calm_background</color>
++  <color name="settingslib_materialColorSurfaceContainerLow">@color/calm_surface</color>
++  <color name="settingslib_materialColorSurfaceContainerLowest">@color/calm_surface</color>
++  <color name="settingslib_materialColorSurfaceBright">@color/calm_surface</color>
++    <color name="settingslib_materialColorSecondary">@color/calm_accent</color>
++    <color name="settingslib_materialColorSecondaryContainer">@color/calm_accent_soft</color>
++    <color name="settingslib_materialColorOnSecondaryContainer">@color/calm_text</color>
++</resources>
+diff --git a/res/values-v36/calm_preference_styles.xml b/res/values-v36/calm_preference_styles.xml
+new file mode 100644
+index 0000000000000000000000000000000000000000..c6a6ed6dd4d25f25cf0e6e84574ec76a52bc2b09
+--- /dev/null
++++ b/res/values-v36/calm_preference_styles.xml
+@@ -0,0 +1,99 @@
++<?xml version="1.0" encoding="utf-8"?>
++<!-- SPDX-License-Identifier: Apache-2.0 -->
++<resources xmlns:android="http://schemas.android.com/apk/res/android">
++  <style name="ExpressivePreferenceRootLayoutStyle">
++    <item name="android:minHeight">56dp</item>
++    <item name="android:gravity">center_vertical</item>
++    <item name="android:paddingStart">?android:attr/listPreferredItemPaddingStart</item>
++    <item name="android:paddingEnd">?android:attr/listPreferredItemPaddingEnd</item>
++    <item name="android:background">@drawable/settingslib_round_background_stateful</item>
++    <item name="android:clipToPadding">false</item>
++    <item name="android:baselineAligned">false</item>
++    <item name="android:defaultFocusHighlightEnabled" android:featureFlag="com.android.settingslib.flags.enable_focus_rings_read_only">false</item>
++  </style>
++  <style name="ExpressivePreferenceTextFrameStyle">
++    <item name="android:layout_width">@dimen/settingslib_expressive_space_none</item>
++    <item name="android:layout_height">wrap_content</item>
++    <item name="android:layout_weight">1</item>
++    <item name="android:minHeight">32dp</item>
++    <item name="android:gravity">center_vertical</item>
++    <item name="android:paddingVertical">12dp</item>
++    <item name="android:paddingStart">@dimen/settingslib_expressive_space_none</item>
++    <item name="android:paddingEnd">12dp</item>
++  </style>
++  <style name="ExpressivePreferenceTextFrameTitleStyle">
++    <item name="android:layout_width">match_parent</item>
++    <item name="android:layout_height">wrap_content</item>
++    <item name="android:layout_gravity">start</item>
++    <item name="android:textAlignment">viewStart</item>
++    <item name="android:maxLines">3</item>
++    <item name="android:textAppearance">?android:attr/textAppearanceListItem</item>
++    <item name="android:ellipsize">end</item>
++    <item name="android:textSize">16sp</item>
++    <item name="android:fontFamily">sans-serif</item>
++    <item name="android:textColor">@color/calm_text</item>
++    <item name="android:includeFontPadding">false</item>
++  </style>
++  <style name="ExpressivePreferenceTextFrameSummaryStyle">
++    <item name="android:layout_width">match_parent</item>
++    <item name="android:layout_height">wrap_content</item>
++    <item name="android:layout_below">@android:id/title</item>
++    <item name="android:layout_alignStart">@android:id/title</item>
++    <item name="android:layout_gravity">start</item>
++    <item name="android:textAlignment">viewStart</item>
++    <item name="android:textAppearance">?android:attr/textAppearanceListItemSecondary</item>
++    <item name="android:textColor">@color/calm_text_secondary</item>
++    <item name="android:maxLines">10</item>
++    <item name="android:textSize">13sp</item>
++    <item name="android:includeFontPadding">false</item>
++    <item name="android:layout_marginTop">3dp</item>
++  </style>
++  <style name="ExpressiveTwoTargetDividerViewStyle">
++    <item name="android:layout_width">1dp</item>
++    <item name="android:layout_height">24dp</item>
++    <item name="android:background">?android:attr/listDivider</item>
++  </style>
++  <style name="ExpressivePreferenceCategoryRootLayoutStyle">
++    <item name="android:paddingLeft">?android:attr/listPreferredItemPaddingLeft</item>
++    <item name="android:paddingStart">?android:attr/listPreferredItemPaddingStart</item>
++    <item name="android:paddingRight">?android:attr/listPreferredItemPaddingRight</item>
++    <item name="android:paddingEnd">?android:attr/listPreferredItemPaddingEnd</item>
++    <item name="android:paddingTop">16dp</item>
++    <item name="android:background">?android:attr/selectableItemBackground</item>
++    <item name="android:baselineAligned">false</item>
++    <item name="android:gravity">center_vertical</item>
++  </style>
++  <style name="ExpressivePreferenceCategoryTitleStyle" parent="@style/PreferenceCategoryTitleTextStyle">
++    <item name="android:layout_width">match_parent</item>
++    <item name="android:layout_height">wrap_content</item>
++    <item name="android:layout_gravity">start</item>
++    <item name="android:textAlignment">viewStart</item>
++    <item name="android:textSize">12sp</item>
++    <item name="android:textColor">@color/calm_text_secondary</item>
++    <item name="android:fontFamily">sans-serif</item>
++  </style>
++  <style name="ExpressivePreferenceIconFrameStyle">
++    <item name="android:layout_width">32dp</item>
++    <item name="android:layout_height">32dp</item>
++    <item name="android:minWidth">32dp</item>
++    <item name="android:minHeight">32dp</item>
++    <item name="android:gravity">center</item>
++    <item name="android:layout_marginEnd">12dp</item>
++  </style>
++  <style name="ExpressivePreferenceIconStyle">
++    <item name="android:layout_width">24dp</item>
++    <item name="android:layout_height">24dp</item>
++    <item name="android:scaleType">centerInside</item>
++  </style>
++  <style name="SettingslibSwitchStyle.Expressive" parent="">
++    <item name="android:layout_width">wrap_content</item>
++    <item name="android:layout_height">wrap_content</item>
++    <item name="android:minWidth">@dimen/settingslib_expressive_space_medium4</item>
++    <item name="android:clickable">false</item>
++    <item name="android:focusable">false</item>
++    <item name="thumbIcon">@null</item>
++    <item name="thumbIconTint">@null</item>
++    <item name="thumbTint">@color/settingslib_expressive_color_switch_thumb</item>
++    <item name="trackTint">@color/settingslib_expressive_color_switch_track</item>
++  </style>
++</resources>
+diff --git a/res/values/calm.xml b/res/values/calm.xml
+new file mode 100644
+index 0000000000000000000000000000000000000000..00ce5ac470bf2c79aac76e6035669b3e304a05ac
+--- /dev/null
++++ b/res/values/calm.xml
+@@ -0,0 +1,20 @@
++<?xml version="1.0" encoding="utf-8"?>
++<!-- Copyright (C) 2026 The Android Open Source Project
++     SPDX-License-Identifier: Apache-2.0 -->
++<resources>
++    <bool name="config_settings_lightweight_homepage">true</bool>
++    <dimen name="calm_home_content_padding">16dp</dimen>
++    <color name="calm_background">#F2F3F7</color>
++    <color name="calm_surface">#FFFFFF</color>
++    <color name="calm_text">#20232B</color>
++    <color name="calm_text_secondary">#666C79</color>
++    <color name="calm_accent">#4669D8</color>
++    <color name="calm_accent_soft">#E9EDFB</color>
++    <string name="calm_group_connections">Connections</string>
++    <string name="calm_group_daily">Everyday</string>
++    <string name="calm_group_device">Your device</string>
++    <string name="calm_group_privacy">Privacy and safety</string>
++    <string name="calm_group_support">Accessibility and help</string>
++    <color name="calm_separator">#E6E8EE</color>
++    <bool name="settingslib_spa_compact_style">true</bool>
++</resources>
+diff --git a/src/com/android/settings/widget/SettingsRowDivider.java b/src/com/android/settings/widget/SettingsRowDivider.java
+new file mode 100644
+index 0000000000000000000000000000000000000000..cb1a96f8a288a743e9e73718a971959eed46d020
+--- /dev/null
++++ b/src/com/android/settings/widget/SettingsRowDivider.java
+@@ -0,0 +1,54 @@
++/* Copyright (C) 2026 The Android Open Source Project
++ * SPDX-License-Identifier: Apache-2.0 */
++package com.android.settings.widget;
++
++import android.content.Context;
++import android.graphics.Canvas;
++import android.graphics.Paint;
++import android.view.View;
++
++import androidx.preference.Preference;
++import androidx.preference.PreferenceCategory;
++import androidx.preference.PreferenceGroupAdapter;
++import androidx.recyclerview.widget.RecyclerView;
++
++import com.android.settings.R;
++
++/** One physical-pixel separator, drawn without adding a View to each row. */
++public final class SettingsRowDivider extends RecyclerView.ItemDecoration {
++    private final Paint mPaint = new Paint();
++    private final float mStart;
++    private final float mEnd;
++
++    public SettingsRowDivider(Context context, boolean homepage) {
++        float density = context.getResources().getDisplayMetrics().density;
++        mStart = (homepage ? 58 : 32) * density;
++        mEnd = 16 * density;
++        mPaint.setColor(context.getColor(R.color.calm_separator));
++        mPaint.setStrokeWidth(1);
++    }
++
++    @Override
++    public void onDrawOver(Canvas canvas, RecyclerView parent, RecyclerView.State state) {
++        if (!(parent.getAdapter() instanceof PreferenceGroupAdapter)) {
++            return;
++        }
++        PreferenceGroupAdapter adapter = (PreferenceGroupAdapter) parent.getAdapter();
++        for (int i = 0; i < parent.getChildCount(); i++) {
++            View child = parent.getChildAt(i);
++            int position = parent.getChildAdapterPosition(child);
++            if (position < 0 || position + 1 >= adapter.getItemCount()) {
++                continue;
++            }
++            Preference current = adapter.getItem(position);
++            Preference next = adapter.getItem(position + 1);
++            if (current == null || next == null || current instanceof PreferenceCategory
++                    || next instanceof PreferenceCategory || !current.isSelectable()
++                    || !next.isSelectable()) {
++                continue;
++            }
++            float y = child.getBottom() - 0.5f;
++            canvas.drawLine(child.getLeft() + mStart, y, child.getRight() - mEnd, y, mPaint);
++        }
++    }
++}

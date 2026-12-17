@@ -1,0 +1,10 @@
+{
+  "argv": [
+    "${AOSP_ROOT}/out/host/linux-x86/bin/avbtool",
+    "info_image",
+    "--image",
+    "${STAGE}/evidence/stock/vbmeta_system.img"
+  ],
+  "exit_code": 0,
+  "utc": "2026-12-17T09:06:10.127785+00:00"
+}

@@ -1,0 +1,2061 @@
+diff --git a/res/drawable/quantum_launchscreen_contacts.xml b/res/drawable/quantum_launchscreen_contacts.xml
+index 276b2da337056794170f795d3b9aba22716cd5c9..0a538f8e5afb15cd79f28ff8f5b71f111bf7cf44 100755
+--- a/res/drawable/quantum_launchscreen_contacts.xml
++++ b/res/drawable/quantum_launchscreen_contacts.xml
+@@ -1,27 +1,7 @@
+-<?xml version="1.0" encoding="UTF-8"?>
+-<!-- Copyright (C) 2017 The Android Open Source Project
+-
+-     Licensed under the Apache License, Version 2.0 (the "License");
+-     you may not use this file except in compliance with the License.
+-     You may obtain a copy of the License at
+-
+-          http://www.apache.org/licenses/LICENSE-2.0
+-
+-     Unless required by applicable law or agreed to in writing, software
+-     distributed under the License is distributed on an "AS IS" BASIS,
+-     WITHOUT WARRANTIES OR CONDITIONS OF ANY KIND, either express or implied.
+-     See the License for the specific language governing permissions and
+-     limitations under the License.
+--->
+-
+-<layer-list xmlns:android="http://schemas.android.com/apk/res/android"
+-    android:opacity="opaque">
+-  <item android:drawable="@android:color/white" />
+-  <item
+-      android:id="@+id/launchscreens_product_logo"
+-      android:bottom="@dimen/launchscreens_product_logo_bottom">
+-    <bitmap
+-        android:gravity="center"
+-        android:src="@drawable/product_logo_contacts_color_144" />
+-  </item>
+-</layer-list>
++<?xml version="1.0" encoding="utf-8"?>
++<!-- Copyright (C) 2026 The Android Open Source Project
++     SPDX-License-Identifier: Apache-2.0 -->
++<layer-list xmlns:android="http://schemas.android.com/apk/res/android">
++    <item android:drawable="@color/calm_background"/>
++    <item android:width="96dp" android:height="96dp" android:gravity="center" android:drawable="@drawable/calm_empty_contacts"/>
++</layer-list>
+\ No newline at end of file
+diff --git a/res/layout-land/contacts_unavailable_fragment_content.xml b/res/layout-land/contacts_unavailable_fragment_content.xml
+index 6c5c9611b7300e8c8ee9c7e6b51a381d6ef7602b..b7162683bc7220ae33c951fe2e65f61fd68400e3 100644
+--- a/res/layout-land/contacts_unavailable_fragment_content.xml
++++ b/res/layout-land/contacts_unavailable_fragment_content.xml
+@@ -22,11 +22,11 @@
+ 
+     <ImageView
+         android:id="@+id/empty_image"
+-        android:layout_width="@dimen/contacts_no_account_empty_image_width"
++        android:layout_width="96dp"
+         android:layout_height="wrap_content"
+         android:adjustViewBounds="true"
+         android:scaleType="centerInside"
+-        android:src="@drawable/contacts_no_account_empty" />
++        android:src="@drawable/calm_empty_contacts" />
+ 
+     <TextView
+         android:id="@+id/message"
+diff --git a/res/layout-land/people_activity_toolbar.xml b/res/layout-land/people_activity_toolbar.xml
+index 15f12f67189c5773114210e09f1d62b684f31a74..084ac716c9e73c3309771c75e0d05d62ab47007e 100644
+--- a/res/layout-land/people_activity_toolbar.xml
++++ b/res/layout-land/people_activity_toolbar.xml
+@@ -19,26 +19,50 @@
+      background is transparent.-->
+ <LinearLayout xmlns:android="http://schemas.android.com/apk/res/android"
+     android:id="@+id/toolbar_parent"
++    android:background="@color/calm_background"
++    android:focusable="true" android:focusableInTouchMode="true"
+     android:orientation="vertical"
+     android:layout_width="match_parent"
+-    android:background="#00000000"
+     android:elevation="@dimen/tab_elevation"
+     android:layout_height="wrap_content" >
+ 
+     <FrameLayout
+         android:id="@+id/toolbar_frame"
+         android:layout_width="match_parent"
+-        android:layout_height="?attr/actionBarSize"
++        android:layout_height="68dp"
+         android:background="?attr/colorPrimary">
+ 
+         <!-- the attribute padding removes the gap between this Toolbar and its parent FrameLayout on tablet -->
+         <androidx.appcompat.widget.Toolbar
+             android:layout_width="match_parent"
+-            android:layout_height="?attr/actionBarSize"
++            android:layout_height="68dp"
+             android:id="@+id/toolbar"
+             android:padding="0dp"
+             style="@style/ContactsToolbarStyle" />
+ 
++        <ImageButton android:id="@+id/calm_settings_button" android:layout_width="48dp"
++            android:layout_height="48dp" android:layout_gravity="end|center_vertical" android:layout_marginEnd="8dp"
++            android:src="@drawable/quantum_ic_settings_vd_theme_24" android:tint="@color/calm_secondary"
++            android:background="?android:attr/selectableItemBackgroundBorderless"
++            android:contentDescription="@string/menu_settings"/>
+     </FrameLayout>
+ 
++    <LinearLayout android:id="@+id/calm_search_entry"
++        android:layout_width="match_parent" android:layout_height="48dp"
++        android:layout_marginStart="16dp" android:layout_marginEnd="16dp" android:layout_marginBottom="16dp"
++        android:paddingStart="14dp" android:gravity="center_vertical" android:orientation="horizontal"
++        android:background="@drawable/calm_search">
++        <ImageView android:layout_width="20dp" android:layout_height="20dp"
++            android:src="@drawable/quantum_ic_search_vd_theme_24" android:tint="@color/calm_secondary"
++            android:importantForAccessibility="no"/>
++        <EditText android:id="@+id/calm_search_input" android:layout_width="0dp" android:layout_weight="1"
++            android:layout_height="match_parent" android:layout_marginStart="10dp" android:background="@null"
++            android:padding="0dp" android:hint="@string/hint_findContacts" android:textSize="16sp"
++            android:textColor="@color/calm_text" android:textColorHint="@color/calm_secondary"
++            android:singleLine="true" android:inputType="textFilter" android:imeOptions="actionSearch"/>
++        <ImageButton android:id="@+id/calm_search_clear" android:layout_width="48dp" android:layout_height="48dp"
++            android:src="@drawable/quantum_ic_close_vd_theme_24" android:tint="@color/calm_secondary"
++            android:background="?android:attr/selectableItemBackgroundBorderless" android:visibility="gone"
++            android:contentDescription="@string/calm_clear_search"/>
++    </LinearLayout>
+ </LinearLayout>
+\ No newline at end of file
+diff --git a/res/layout-v23/edit_spinner.xml b/res/layout-v23/edit_spinner.xml
+index 37015f716616b9381faf1fecffbf0c26af9d67e5..f26adc3c2a7a5f597b6b28e3f9a971e168c65757 100644
+--- a/res/layout-v23/edit_spinner.xml
++++ b/res/layout-v23/edit_spinner.xml
+@@ -20,9 +20,9 @@
+     xmlns:android="http://schemas.android.com/apk/res/android"
+     android:id="@+id/spinner"
+     android:layout_gravity="bottom|start"
+-    style="@android:style/Widget.Material.Spinner.Underlined"
++    android:background="@null" android:popupBackground="@drawable/calm_surface"
+     android:layout_width="wrap_content"
+     android:layout_height="@dimen/editor_min_line_item_height"
+     android:paddingBottom="0dp"
+     android:paddingTop="0dp"
+-    android:paddingEnd="@dimen/editor_spinner_right_padding_workaround"/>
+\ No newline at end of file
++    android:paddingEnd="8dp"/>
+\ No newline at end of file
+diff --git a/res/layout/contact_editor_activity.xml b/res/layout/contact_editor_activity.xml
+index 5843a58cddd8aff568636d4894cdf7252dae8c4c..5f49bcbbeb9a36d4ca9e828d52b3e800b22dfb04 100644
+--- a/res/layout/contact_editor_activity.xml
++++ b/res/layout/contact_editor_activity.xml
+@@ -28,7 +28,7 @@
+         android:layout_width="match_parent"
+         android:layout_height="?android:attr/actionBarSize"
+         android:background="?android:attr/colorPrimary"
+-        android:elevation="4dp"
++        android:elevation="0dp"
+         app:navigationContentDescription="@string/cancel_button_content_description"
+         app:navigationIcon="@drawable/quantum_ic_close_vd_theme_24"
+         app:title="@string/contact_editor_title_existing_contact" />
+diff --git a/res/layout/contact_editor_fields.xml b/res/layout/contact_editor_fields.xml
+index dd4e49982b5080608f41b222aebc18e4b85a3816..76f4f7b2a8131aa0f6b570974b5009171d66c7e2 100644
+--- a/res/layout/contact_editor_fields.xml
++++ b/res/layout/contact_editor_fields.xml
+@@ -19,6 +19,9 @@
+ 
+     <LinearLayout
+             android:id="@+id/kind_section_views"
++            android:layout_marginStart="16dp" android:layout_marginEnd="16dp"
++            android:paddingTop="8dp" android:paddingBottom="8dp"
++
+             android:layout_width="match_parent"
+             android:layout_height="wrap_content"
+             android:orientation="vertical" />
+@@ -73,4 +76,4 @@
+             android:orientation="vertical" />
+     </LinearLayout>
+ 
+-</merge>
+\ No newline at end of file
++</merge>
+diff --git a/res/layout/contact_editor_fragment.xml b/res/layout/contact_editor_fragment.xml
+index 694e1f625c9139c7d2f6bdde7f66b134da31f495..f2fdd2902392c1bad1d1b84e844cd7f0b5fe3298 100644
+--- a/res/layout/contact_editor_fragment.xml
++++ b/res/layout/contact_editor_fragment.xml
+@@ -31,6 +31,7 @@
+ 
+         <com.android.contacts.editor.RawContactEditorView
+             android:id="@+id/raw_contacts_editor_view"
++            android:paddingBottom="24dp"
+             android:layout_width="match_parent"
+             android:layout_height="wrap_content"
+             android:orientation="vertical"
+diff --git a/res/layout/contact_list_content.xml b/res/layout/contact_list_content.xml
+index 901e04c6618a79c53ed7d4f27177648ec8d0b504..d55266b0715d727839be632879ac2a3afa2fed93 100644
+--- a/res/layout/contact_list_content.xml
++++ b/res/layout/contact_list_content.xml
+@@ -45,7 +45,7 @@
+             android:paddingTop="16dp"
+             android:paddingBottom="16dp"
+             android:layout_weight="1"
+-            android:textColor="@android:color/black"
++            android:textColor="@color/calm_text"
+             android:textSize="16sp"/>
+ 
+         <ImageView
+@@ -82,13 +82,17 @@
+                 android:id="@android:id/list"
+                 android:layout_width="match_parent"
+                 android:layout_height="match_parent"
+-                android:layout_marginLeft="?attr/contact_browser_list_padding_left"
+-                android:layout_marginRight="?attr/contact_browser_list_padding_right"
+-                android:layout_marginStart="?attr/contact_browser_list_padding_left"
+-                android:layout_marginEnd="?attr/contact_browser_list_padding_right"
++                android:layout_marginLeft="16dp"
++                android:layout_marginRight="16dp"
++                android:layout_marginStart="16dp"
++                android:layout_marginEnd="16dp"
+                 android:paddingTop="?attr/list_item_padding_top"
+                 android:clipToPadding="false"
+                 android:fastScrollEnabled="true"
++                android:background="@color/calm_background"
++                android:clipToOutline="true"
++                android:divider="@null"
++                android:scrollbars="none"
+ 		android:visibility="gone"
+                 android:fadingEdge="none" />
+         </androidx.swiperefreshlayout.widget.SwipeRefreshLayout>
+diff --git a/res/layout/contacts_unavailable_fragment_content.xml b/res/layout/contacts_unavailable_fragment_content.xml
+index 859112dff42b1b4937422e94c22f4e2f8322f0aa..b56e9b5681eecfa2b6339215182d16794f99941f 100644
+--- a/res/layout/contacts_unavailable_fragment_content.xml
++++ b/res/layout/contacts_unavailable_fragment_content.xml
+@@ -22,11 +22,11 @@
+ 
+     <ImageView
+         android:id="@+id/empty_image"
+-        android:layout_width="@dimen/contacts_no_account_empty_image_width"
++        android:layout_width="96dp"
+         android:layout_height="wrap_content"
+         android:adjustViewBounds="true"
+         android:scaleType="centerInside"
+-        android:src="@drawable/contacts_no_account_empty" />
++        android:src="@drawable/calm_empty_contacts" />
+ 
+     <TextView
+         android:id="@+id/message"
+diff --git a/res/layout/edit_simple_spinner_item.xml b/res/layout/edit_simple_spinner_item.xml
+index 35b5ab495f4414ba26f26a0cae38925fa74c670c..49749fbdb93abbadac77f02d4401bdd249071d4f 100644
+--- a/res/layout/edit_simple_spinner_item.xml
++++ b/res/layout/edit_simple_spinner_item.xml
+@@ -22,7 +22,7 @@
+     android:id="@android:id/text1"
+     android:layout_width="match_parent"
+     android:layout_height="match_parent"
+-    android:background="?android:attr/editTextBackground"
++    android:background="@null" android:textColor="@color/calm_accent" android:textSize="14sp"
+     android:gravity="center_vertical"
+     android:paddingStart="0dp"
+     android:paddingEnd="0dp"
+diff --git a/res/layout/edit_spinner.xml b/res/layout/edit_spinner.xml
+index b1c879cdd9d43496b69bf9681b104223480e0a65..11d0648891bbcfa8b32fbc443049c00e2c6cc604 100644
+--- a/res/layout/edit_spinner.xml
++++ b/res/layout/edit_spinner.xml
+@@ -20,7 +20,7 @@
+     xmlns:android="http://schemas.android.com/apk/res/android"
+     android:id="@+id/spinner"
+     android:layout_gravity="bottom|start"
+-    style="@android:style/Widget.Material.Spinner.Underlined"
++    android:background="@null" android:popupBackground="@drawable/calm_surface"
+     android:layout_width="wrap_content"
+     android:layout_height="@dimen/editor_min_line_item_height"
+     android:paddingBottom="0dp"
+diff --git a/res/layout/editor_account_header.xml b/res/layout/editor_account_header.xml
+index 9a4ed803b4371690f1b2ef59f4cbb2d95f4de3cc..1faaa51c6d823329cf3db93ff58dbccee7ff6b65 100644
+--- a/res/layout/editor_account_header.xml
++++ b/res/layout/editor_account_header.xml
+@@ -18,6 +18,7 @@
+ <LinearLayout
+         xmlns:android="http://schemas.android.com/apk/res/android"
+         android:id="@+id/account_header_container"
++        android:visibility="gone"
+         android:layout_height="wrap_content"
+         android:layout_width="match_parent"
+         android:minHeight="@dimen/editor_min_line_item_height"
+diff --git a/res/layout/editor_save_button.xml b/res/layout/editor_save_button.xml
+index 024ddcba0dbfd44abd26ceacd0d69caefc811684..8d162e966d6f8482c203d0e44302138d0ca4cc79 100644
+--- a/res/layout/editor_save_button.xml
++++ b/res/layout/editor_save_button.xml
+@@ -18,7 +18,9 @@
+     android:id="@+id/editor_menu_save_button"
+     android:layout_width="wrap_content"
+     android:layout_height="wrap_content"
+-    android:text="@string/menu_save"
+-    android:textColor="@color/action_bar_button_text_color"
+-    android:textSize="14sp">
++    android:text="@string/calm_done"
++    android:textColor="@color/calm_accent"
++    android:textSize="16sp"
++    android:textAllCaps="false"
++    android:fontFamily="sans-serif-medium">
+ </Button>
+diff --git a/res/layout/empty_account_view.xml b/res/layout/empty_account_view.xml
+index 2de0212e25669b9d4c7defdb8b97ae0a5953bad8..ea05859d4eadbda0be43d84fdf5b894930bd1bce 100644
+--- a/res/layout/empty_account_view.xml
++++ b/res/layout/empty_account_view.xml
+@@ -14,7 +14,7 @@
+         android:layout_height="wrap_content"
+         android:scaleType="centerInside"
+         android:adjustViewBounds="true"
+-        android:src="@drawable/accounts_empty"/>
++        android:src="@drawable/calm_empty_contacts"/>
+ 
+     <TextView
+         android:id="@+id/empty_account_view_text"
+diff --git a/res/layout/empty_home_view.xml b/res/layout/empty_home_view.xml
+index 65ac1f20f84ac192602b0b72730be104b9332c95..1432a61d1433cb1f6a027e5c95415a6ad0d3eec1 100644
+--- a/res/layout/empty_home_view.xml
++++ b/res/layout/empty_home_view.xml
+@@ -14,7 +14,7 @@
+         android:layout_height="@dimen/empty_view_image_height"
+         android:scaleType="centerInside"
+         android:adjustViewBounds="true"
+-        android:src="@drawable/home_empty"/>
++        android:src="@drawable/calm_empty_contacts"/>
+ 
+     <TextView
+         android:id="@+id/empty_home_view_text"
+diff --git a/res/layout/floating_action_button.xml b/res/layout/floating_action_button.xml
+index a31512f19f7e3c65ea740aea63ec3057291a7a8f..db8cbd86a4528bf12a11cb96a94044c7ab61076d 100644
+--- a/res/layout/floating_action_button.xml
++++ b/res/layout/floating_action_button.xml
+@@ -26,15 +26,15 @@
+     android:layout_gravity="bottom|end"
+     android:layout_marginBottom="@dimen/floating_action_button_margin_bottom"
+     android:layout_marginEnd="@dimen/floating_action_button_margin_right"
+-    android:background="@drawable/fab_pink"
+-    android:elevation="@dimen/design_fab_elevation"
++    android:background="@drawable/calm_button"
++    android:elevation="0dp"
+     app:layout_dodgeInsetEdges="bottom" >
+ 
+     <ImageButton
+         android:id="@+id/floating_action_button"
+         android:layout_width="match_parent"
+         android:layout_height="match_parent"
+-        android:background="@drawable/floating_action_button"
++        android:background="@drawable/calm_button"
+         android:contentDescription="@string/action_menu_add_new_contact_button"
+         android:src="@drawable/quantum_ic_add_vd_theme_24"
+         android:tint="@color/floating_action_button_icon_color"/>
+diff --git a/res/layout/item_kind_section.xml b/res/layout/item_kind_section.xml
+index 9e434d5215e448b75f808c1bfff4f05cf63ed08f..c60c3dbd517fabb221bbf02ab886ac609d069e2a 100644
+--- a/res/layout/item_kind_section.xml
++++ b/res/layout/item_kind_section.xml
+@@ -21,10 +21,11 @@
+         xmlns:android="http://schemas.android.com/apk/res/android"
+         android:layout_width="match_parent"
+         android:layout_height="wrap_content"
+-        android:orientation="horizontal">
++        android:orientation="vertical" android:layout_marginBottom="12dp"
++        android:paddingStart="16dp" android:paddingEnd="8dp" android:background="@drawable/calm_surface">
+ 
+     <ImageView
+-            android:id="@+id/kind_icon"
++            android:id="@+id/kind_icon" android:visibility="gone"
+             style="@style/EditKindIconStyle" />
+ 
+     <LinearLayout
+diff --git a/res/layout/people_activity_toolbar.xml b/res/layout/people_activity_toolbar.xml
+index 4e8ea2f7e139305b78578826ca9544dc8ac6726b..dffe64badb160b78feb85d41b44f02d092598465 100644
+--- a/res/layout/people_activity_toolbar.xml
++++ b/res/layout/people_activity_toolbar.xml
+@@ -16,6 +16,8 @@
+ 
+ <LinearLayout xmlns:android="http://schemas.android.com/apk/res/android"
+     android:id="@+id/toolbar_parent"
++    android:background="@color/calm_background"
++    android:focusable="true" android:focusableInTouchMode="true"
+     android:orientation="vertical"
+     android:layout_width="match_parent"
+     android:elevation="@dimen/tab_elevation"
+@@ -24,16 +26,39 @@
+     <FrameLayout
+         android:id="@+id/toolbar_frame"
+         android:layout_width="match_parent"
+-        android:layout_height="?attr/actionBarSize"
++        android:layout_height="68dp"
+         android:background="?attr/colorPrimary">
+ 
+         <!-- the attribute padding removes the gap between this Toolbar and its parent FrameLayout on tablet -->
+         <androidx.appcompat.widget.Toolbar
+             android:layout_width="match_parent"
+-            android:layout_height="?attr/actionBarSize"
++            android:layout_height="68dp"
+             android:id="@+id/toolbar"
+             android:padding="0dp"
+             style="@style/ContactsToolbarStyle" />
+ 
++        <ImageButton android:id="@+id/calm_settings_button" android:layout_width="48dp"
++            android:layout_height="48dp" android:layout_gravity="end|center_vertical" android:layout_marginEnd="8dp"
++            android:src="@drawable/quantum_ic_settings_vd_theme_24" android:tint="@color/calm_secondary"
++            android:background="?android:attr/selectableItemBackgroundBorderless"
++            android:contentDescription="@string/menu_settings"/>
+     </FrameLayout>
++    <LinearLayout android:id="@+id/calm_search_entry"
++        android:layout_width="match_parent" android:layout_height="48dp"
++        android:layout_marginStart="16dp" android:layout_marginEnd="16dp" android:layout_marginBottom="16dp"
++        android:paddingStart="14dp" android:gravity="center_vertical" android:orientation="horizontal"
++        android:background="@drawable/calm_search">
++        <ImageView android:layout_width="20dp" android:layout_height="20dp"
++            android:src="@drawable/quantum_ic_search_vd_theme_24" android:tint="@color/calm_secondary"
++            android:importantForAccessibility="no"/>
++        <EditText android:id="@+id/calm_search_input" android:layout_width="0dp" android:layout_weight="1"
++            android:layout_height="match_parent" android:layout_marginStart="10dp" android:background="@null"
++            android:padding="0dp" android:hint="@string/hint_findContacts" android:textSize="16sp"
++            android:textColor="@color/calm_text" android:textColorHint="@color/calm_secondary"
++            android:singleLine="true" android:inputType="textFilter" android:imeOptions="actionSearch"/>
++        <ImageButton android:id="@+id/calm_search_clear" android:layout_width="48dp" android:layout_height="48dp"
++            android:src="@drawable/quantum_ic_close_vd_theme_24" android:tint="@color/calm_secondary"
++            android:background="?android:attr/selectableItemBackgroundBorderless" android:visibility="gone"
++            android:contentDescription="@string/calm_clear_search"/>
++    </LinearLayout>
+ </LinearLayout>
+\ No newline at end of file
+diff --git a/res/layout/photo_editor_view.xml b/res/layout/photo_editor_view.xml
+index b9f32a0a2108028623793c3f47cf362b77b40e10..5afe74c7dd9caac6b1a5841da61457366797cdcb 100644
+--- a/res/layout/photo_editor_view.xml
++++ b/res/layout/photo_editor_view.xml
+@@ -39,11 +39,11 @@
+             android:layout_width="24dp"
+             android:layout_height="24dp"
+             android:layout_alignParentBottom="true"
+-            android:layout_alignParentEnd="true"
+-            android:layout_marginBottom="16dp"
+-            android:layout_marginEnd="16dp"
++            android:layout_centerHorizontal="true"
++            android:layout_marginBottom="0dp"
++            android:layout_marginEnd="0dp"
+             android:background="?android:attr/selectableItemBackground"
+-            android:tint="@android:color/white"
++            android:tint="@color/calm_accent"
+             android:src="@drawable/quantum_ic_camera_alt_vd_theme_24" />
+ 
+     <View
+diff --git a/res/layout/quickcontact_title_and_phoneticname.xml b/res/layout/quickcontact_title_and_phoneticname.xml
+index 350c5e93c2b7fe642c1bd6dd274e591bbe574eef..f6562f288654d954ffd9a0056271c4a101e6533f 100644
+--- a/res/layout/quickcontact_title_and_phoneticname.xml
++++ b/res/layout/quickcontact_title_and_phoneticname.xml
+@@ -26,19 +26,19 @@
+         android:layout_width="wrap_content"
+         android:layout_height="wrap_content"
+         android:layout_gravity="top|start"
+-        android:textColor="@color/actionbar_text_color"
++        android:textColor="@android:color/white"
+         android:maxLines="@integer/quickcontact_title_lines"
+         android:textSize="@dimen/quickcontact_maximum_title_size"
+         android:textAlignment="viewStart"
+         android:ellipsize="end"
+         android:importantForAccessibility="no"
+-        android:id="@+id/large_title"/>
++        android:fontFamily="sans-serif-medium" android:id="@+id/large_title"/>
+ 
+     <TextView
+         android:layout_width="wrap_content"
+         android:layout_height="wrap_content"
+         android:layout_below="@+id/large_title"
+-        android:textColor="@color/actionbar_text_color"
++        android:textColor="@android:color/white"
+         android:maxLines="@integer/quickcontact_title_lines"
+         android:textSize="@dimen/quickcontact_maximum_phonetic_name_size"
+         android:textAlignment="viewStart"
+diff --git a/res/layout/text_fields_editor_view.xml b/res/layout/text_fields_editor_view.xml
+index 326977d303d2073f1877983304aced3b2cdedf2a..ff700e1fcdc74731dc18072737a63de1969db9a3 100644
+--- a/res/layout/text_fields_editor_view.xml
++++ b/res/layout/text_fields_editor_view.xml
+@@ -21,23 +21,12 @@
+     android:layout_height="wrap_content"
+     android:orientation="horizontal">
+ 
+-    <LinearLayout
+-        android:layout_width="0dp"
+-        android:layout_weight="1"
+-        android:layout_height="wrap_content"
+-        android:orientation="vertical">
+-
+-        <LinearLayout
+-            android:id="@+id/editors"
+-            android:layout_width="match_parent"
+-            android:layout_height="wrap_content"
+-            android:orientation="vertical" />
+-
+-        <include
+-            android:id="@+id/spinner"
+-            layout="@layout/edit_spinner"
+-            android:visibility="gone" />
+-
++    <LinearLayout android:layout_width="0dp" android:layout_weight="1"
++        android:layout_height="wrap_content" android:orientation="horizontal" android:gravity="center_vertical">
++        <include android:id="@+id/spinner" layout="@layout/edit_spinner"
++            android:layout_width="96dp" android:layout_height="wrap_content" android:visibility="gone"/>
++        <LinearLayout android:id="@+id/editors" android:layout_width="0dp" android:layout_weight="1"
++            android:layout_height="wrap_content" android:orientation="vertical"/>
+     </LinearLayout>
+ 
+     <include
+diff --git a/res/values/colors.xml b/res/values/colors.xml
+index aeba877162416e230a0ebc87fdb750b3f7116d33..742c7841a1ae5c89d1649414908d8687cdf03b11 100644
+--- a/res/values/colors.xml
++++ b/res/values/colors.xml
+@@ -17,34 +17,34 @@
+     <color name="ic_add_contact_shortcut_background">#F5F5F5</color>
+ 
+     <!-- 87% black -->
+-    <color name="quantum_black_text">#dd000000</color>
++    <color name="quantum_black_text">@color/calm_text</color>
+ 
+     <!-- 54% black -->
+-    <color name="quantum_black_secondary_text">#89000000</color>
++    <color name="quantum_black_secondary_text">@color/calm_secondary</color>
+ 
+     <!-- 38% black -->
+-    <color name="quantum_black_hint_text">#61000000</color>
++    <color name="quantum_black_hint_text">@color/calm_secondary</color>
+ 
+-    <color name="quickcontact_entry_sub_header_text_color">#737373</color>
+-    <color name="quickcontact_entry_header_text_color">#202020</color>
++    <color name="quickcontact_entry_sub_header_text_color">@color/calm_secondary</color>
++    <color name="quickcontact_entry_header_text_color">@color/calm_text</color>
+ 
+-    <color name="action_bar_background">#2a56c6</color>
++    <color name="action_bar_background">@color/calm_background</color>
+ 
+     <color name="nav_item_selected_background">#0f000000</color>
+ 
+-    <color name="action_bar_button_text_color">#FFFFFF</color>
++    <color name="action_bar_button_text_color">@color/calm_text</color>
+ 
+     <color name="actionbar_background_color">@color/primary_color</color>
+ 
+-    <color name="contextual_selection_bar_color">#f6f6f6</color>
++    <color name="contextual_selection_bar_color">@color/calm_background</color>
+     <!-- Color of the status bar above the contextual selection bar. -->
+-    <color name="contextual_selection_bar_status_bar_color">#bababa</color>
++    <color name="contextual_selection_bar_status_bar_color">@color/calm_background</color>
+ 
+-    <color name="primary_color_dark">#1c3aa9</color>
+-    <color name="primary_color">#2a56c6</color>
++    <color name="primary_color_dark">@color/calm_background</color>
++    <color name="primary_color">@color/calm_background</color>
+ 
+-    <color name="group_primary_color_dark">#546E7A</color>
+-    <color name="group_primary_color">#607D8B</color>
++    <color name="group_primary_color_dark">@color/calm_background</color>
++    <color name="group_primary_color">@color/calm_background</color>
+ 
+     <!-- Color of the selected tab underline -->
+     <color name="contacts_accent_color">#FFFFFF</color>
+@@ -52,40 +52,40 @@
+     <color name="floating_action_button_icon_color">@color/contacts_accent_color</color>
+ 
+     <!-- Horizontal separator line should be 12% dark in the light theme. -->
+-    <color name="divider_line_color_light">#e0e0e0</color>
++    <color name="divider_line_color_light">@color/calm_divider</color>
+ 
+     <!-- Color of the text on an ExpandingEntryCard button -->
+-    <color name="expanding_entry_card_button_text_color">@android:color/black</color>
++    <color name="expanding_entry_card_button_text_color">@color/calm_accent</color>
+ 
+     <!-- Background color for an ExpandingEntryCard -->
+-    <color name="expanding_entry_card_background_color">#ffffff</color>
++    <color name="expanding_entry_card_background_color">@color/calm_surface</color>
+ 
+     <!-- Color of the margin for cards -->
+-    <color name="card_margin_color">#f4f4f4</color>
++    <color name="card_margin_color">@color/calm_background</color>
+ 
+     <color name="call_arrow_green">#2aad6f</color>
+     <color name="call_arrow_red">#ff2e58</color>
+ 
+     <!-- Background color of pinned header items. -->
+-    <color name="list_item_pinned_header_color">@color/background_primary</color>
++    <color name="list_item_pinned_header_color">@color/calm_surface</color>
+ 
+     <!-- Color of the mime-type icons inside the editor. 50% black. -->
+-    <color name="editor_icon_color">#7f7f7f</color>
++    <color name="editor_icon_color">@color/calm_secondary</color>
+ 
+     <!-- Color of disabled text and unfocused hint text inside the contact editor. 25% black. -->
+-    <color name="editor_disabled_text_color">#40000000</color>
++    <color name="editor_disabled_text_color">@color/calm_disabled</color>
+ 
+     <!-- Color of text on disabled link contacts button, 25% black. -->
+-    <color name="disabled_button_text">#40000000</color>
++    <color name="disabled_button_text">@color/calm_disabled</color>
+ 
+     <!-- Color of background of disabled link contacts button, 15% black. -->
+     <color name="disabled_button_background">#26000000</color>
+ 
+     <!-- Color of text of people names in contact list when item is disabled. 30% black -->
+-    <color name="disabled_contact_list_name_text">#4D000000</color>
++    <color name="disabled_contact_list_name_text">@color/calm_disabled</color>
+ 
+     <!-- Color of background of all empty states. -->
+-    <color name="empty_state_background">#efefef</color>
++    <color name="empty_state_background">@color/calm_background</color>
+ 
+     <!-- Colors of swipeRefreshLayout's spinning circle. -->
+     <color name="swipe_refresh_color1">#0f9d58</color>
+@@ -97,27 +97,27 @@
+     <color name="ripple_material_dark">#a0ffffff</color>
+ 
+     <!-- Divider color for header separator -->
+-    <color name="primary_text_color">#363636</color>
++    <color name="primary_text_color">@color/calm_text</color>
+ 
+-    <color name="secondary_text_color">@color/dialtacts_secondary_text_color</color>
++    <color name="secondary_text_color">@color/calm_secondary</color>
+ 
+     <!-- Text color for section header. -->
+-    <color name="section_header_text_color">@color/dialtacts_theme_color</color>
++    <color name="section_header_text_color">@color/calm_accent</color>
+ 
+     <!-- Color of the theme of the People app -->
+-    <color name="people_app_theme_color">#363636</color>
++    <color name="people_app_theme_color">@color/calm_text</color>
+ 
+     <!-- Color of the theme of the Dialer app -->
+-    <color name="dialtacts_theme_color">#2a56c6</color>
++    <color name="dialtacts_theme_color">@color/calm_accent</color>
+ 
+     <!-- Color of image view placeholder. -->
+-    <color name="image_placeholder">#DDDDDD</color>
++    <color name="image_placeholder">@color/calm_soft</color>
+ 
+     <!-- Primary text color in the Phone app -->
+-    <color name="dialtacts_primary_text_color">#333333</color>
++    <color name="dialtacts_primary_text_color">@color/calm_text</color>
+ 
+     <!-- Secondary text color in the Phone app -->
+-    <color name="dialtacts_secondary_text_color">#737373</color>
++    <color name="dialtacts_secondary_text_color">@color/calm_secondary</color>
+ 
+     <color name="shortcut_overlay_text_background">#7f000000</color>
+ 
+@@ -132,20 +132,20 @@
+         These colors are also used by MaterialColorMapUtils to generate primary activity colors.
+     -->
+     <array name="letter_tile_colors">
+-        <item>#DB4437</item>
+-        <item>#E91E63</item>
+-        <item>#9C27B0</item>
+-        <item>#673AB7</item>
+-        <item>#3F51B5</item>
+-        <item>#4285F4</item>
+-        <item>#039BE5</item>
+-        <item>#0097A7</item>
+-        <item>#009688</item>
+-        <item>#0F9D58</item>
+-        <item>#689F38</item>
+-        <item>#EF6C00</item>
+-        <item>#FF5722</item>
+-        <item>#757575</item>
++        <item>#BA6275</item>
++        <item>#AD628C</item>
++        <item>#8C6FB2</item>
++        <item>#766DB0</item>
++        <item>#687EB9</item>
++        <item>#648CC0</item>
++        <item>#5C95B3</item>
++        <item>#5A979F</item>
++        <item>#57978C</item>
++        <item>#6A9979</item>
++        <item>#89996D</item>
++        <item>#B78D62</item>
++        <item>#B87B67</item>
++        <item>#858B99</item>
+     </array>
+ 
+     <!-- Darker versions of letter_tile_colors, two shades darker. These colors are used
+@@ -169,44 +169,44 @@
+ 
+     <!-- The default color used for tinting photos when no color can be extracted via Palette,
+             this is Blue Grey 500 -->
+-    <color name="quickcontact_default_photo_tint_color">#607D8B</color>
++    <color name="quickcontact_default_photo_tint_color">@color/calm_accent</color>
+     <!-- The default secondary color when no color can be extracted via Palette,
+             this is Blue Grey 700 -->
+     <color name="quickcontact_default_photo_tint_color_dark">#455A64</color>
+ 
+ 
+-    <color name="letter_tile_default_color">#cccccc</color>
++    <color name="letter_tile_default_color">@color/calm_soft</color>
+ 
+     <color name="letter_tile_font_color">#ffffff</color>
+ 
+     <!-- Color for icons in the actionbar -->
+-    <color name="actionbar_icon_color">#ffffff</color>
++    <color name="actionbar_icon_color">@color/calm_text</color>
+ 
+     <!-- Color of the title to the Frequently Contacted section -->
+-    <color name="frequently_contacted_title_color">@color/actionbar_background_color</color>
++    <color name="frequently_contacted_title_color">@color/calm_accent</color>
+ 
+     <!-- Color of action bar text. Ensure this stays in sync with packages/Telephony
+     phone_settings_actionbar_text_color-->
+-    <color name="actionbar_text_color">#ffffff</color>
++    <color name="actionbar_text_color">@color/calm_text</color>
+     <!-- 54% black for icons -->
+-    <color name="actionbar_icon_color_grey">#8C000000</color>
++    <color name="actionbar_icon_color_grey">@color/calm_secondary</color>
+     <!-- 87% black for actionbar text -->
+-    <color name="actionbar_text_color_black">#DF000000</color>
++    <color name="actionbar_text_color_black">@color/calm_text</color>
+     <!-- Solid grey for status bar overlay-->
+-    <color name="actionbar_color_grey_solid">#777777</color>
++    <color name="actionbar_color_grey_solid">@color/calm_secondary</color>
+ 
+     <!-- Text color of the search box text as entered by user  -->
+-    <color name="searchbox_text_color">#000000</color>
++    <color name="searchbox_text_color">@color/calm_text</color>
+     <!-- Background color of the search box -->
+-    <color name="searchbox_background_color">#ffffff</color>
++    <color name="searchbox_background_color">@color/calm_surface</color>
+ 
+-    <color name="searchbox_hint_text_color">#66000000</color>
++    <color name="searchbox_hint_text_color">@color/calm_secondary</color>
+ 
+-    <color name="search_shortcut_icon_color">@color/dialtacts_theme_color</color>
++    <color name="search_shortcut_icon_color">@color/calm_accent</color>
+ 
+     <!-- Color of the background of the contact detail and editor pages -->
+-    <color name="background_primary">#f9f9f9</color>
+-    <color name="contact_all_list_background_color">#FFFFFF</color>
++    <color name="background_primary">@color/calm_background</color>
++    <color name="contact_all_list_background_color">@color/calm_surface</color>
+ 
+     <!-- Text color used for character counter when the max limit has been exceeded -->
+     <color name="call_subject_limit_exceeded">#d1041c</color>
+@@ -215,14 +215,14 @@
+     <color name="call_subject_history_icon">#000000</color>
+ 
+     <!-- Divider line on the call subject dialog. -->
+-    <color name="call_subject_divider">#d8d8d8</color>
++    <color name="call_subject_divider">@color/calm_divider</color>
+ 
+     <!-- Text color for the SEND & CALL button on the call subject dialog. -->
+-    <color name="call_subject_button">#00c853</color>
++    <color name="call_subject_button">@color/calm_accent</color>
+ 
+     <!-- Background color for the call subject history view. -->
+-    <color name="call_subject_history_background">#ffffff</color>
+-    <color name="search_video_call_icon_tint">@color/searchbox_hint_text_color</color>
++    <color name="call_subject_history_background">@color/calm_surface</color>
++    <color name="search_video_call_icon_tint">@color/calm_secondary</color>
+ 
+     <!-- Text color for an action in a snackbar. -->
+     <color name="snackbar_action_text">#ffffff</color>
+@@ -230,30 +230,30 @@
+     <color name="snackbar_background">#333333</color>
+ 
+     <!-- Color of account/custom filters -->
+-    <color name="account_filter_text_color">@color/actionbar_text_color_black</color>
+-    <color name="custom_filter_divider">#dbdbdb</color>
++    <color name="account_filter_text_color">@color/calm_text</color>
++    <color name="custom_filter_divider">@color/calm_divider</color>
+ 
+-    <color name="material_star_pink">#f50057</color>
++    <color name="material_star_pink">@color/calm_accent</color>
+ 
+     <!-- Primary text color in Contacts app -->
+-    <color name="contacts_text_color">#333333</color>
++    <color name="contacts_text_color">@color/calm_text</color>
+ 
+     <!-- tint color for device account icons -->
+-    <color name="device_account_tint_color">#7f7f7f</color>
++    <color name="device_account_tint_color">@color/calm_secondary</color>
+ 
+     <!-- Background color for sync-off alert. -->
+-    <color name="alert_background">#e0e0e0</color>
++    <color name="alert_background">@color/calm_soft</color>
+ 
+     <!-- Divider color in navigation drawer -->
+-    <color name="drawer_divider_color">#E5E5E5</color>
++    <color name="drawer_divider_color">@color/calm_divider</color>
+ 
+     <!-- Background color for the navigation drawer -->
+-    <color name="navigation_drawer_background_color">#FAFAFA</color>
++    <color name="navigation_drawer_background_color">@color/calm_surface</color>
+ 
+     <!-- Background color for the current selected item in the navigation drawer -->
+-    <color name="drawer_selected_color">#E8E8E8</color>
++    <color name="drawer_selected_color">@color/calm_soft</color>
+ 
+     <!-- Highlight color used in places such as ripples -->
+-    <color name="control_highlight_color">#1A000000</color>
++    <color name="control_highlight_color">#184669D8</color>
+ 
+ </resources>
+diff --git a/res/values/dimens.xml b/res/values/dimens.xml
+index 6d100aca06df2fbd1caa41deba991bf2ec9d595c..418f3a02ad8125042f09c7e43abcbd541f4352c5 100644
+--- a/res/values/dimens.xml
++++ b/res/values/dimens.xml
+@@ -21,15 +21,15 @@
+     <dimen name="launchscreens_product_logo_bottom">64dp</dimen>
+ 
+     <!-- Initial height of transparent space above QuickContacts -->
+-    <dimen name="quickcontact_starting_empty_height">150dp</dimen>
++    <dimen name="quickcontact_starting_empty_height">32dp</dimen>
+     <!-- Initial size of QuickContact's title size -->
+-    <dimen name="quickcontact_maximum_title_size">32dp</dimen>
++    <dimen name="quickcontact_maximum_title_size">30sp</dimen>
+     <!-- Initial size of QuickContact's phonetic name size -->
+-    <dimen name="quickcontact_maximum_phonetic_name_size">28dp</dimen>
++    <dimen name="quickcontact_maximum_phonetic_name_size">18sp</dimen>
+     <!-- When QC is uncollapsed, the title has this much margin on its left and right. -->
+-    <dimen name="quickcontact_title_initial_margin">16dp</dimen>
++    <dimen name="quickcontact_title_initial_margin">24dp</dimen>
+     <!-- When QC is uncollapsed, the title has this much margin on its bottom -->
+-    <dimen name="quickcontact_title_initial_bottom_margin">8dp</dimen>
++    <dimen name="quickcontact_title_initial_bottom_margin">20dp</dimen>
+     <!-- The ratio of width:height for the contact's photo in landscape -->
+     <item name="quickcontact_landscape_photo_ratio" type="dimen" format="float">0.7</item>
+     <!-- How far QuickContacts can be dragged and released from the top of the window before we dismiss it. -->
+@@ -45,7 +45,7 @@
+     <dimen name="editor_account_left_margin">4dp</dimen>
+ 
+     <!-- Margin between name field and whatever fields are above it. -->
+-    <dimen name="editor_name_top_margin">8dp</dimen>
++    <dimen name="editor_name_top_margin">12dp</dimen>
+ 
+     <!-- Top margin for "Saving to" account header text field. -->
+     <dimen name="editor_account_header_top_margin">3dp</dimen>
+@@ -118,16 +118,16 @@
+     <dimen name="contact_filter_header_min_height">24dip</dimen>
+ 
+     <!-- Margins for ExpandingEntryCardView -->
+-    <dimen name="expanding_entry_card_marginStartEnd">8dp</dimen>
++    <dimen name="expanding_entry_card_marginStartEnd">16dp</dimen>
+     <dimen name="expanding_entry_card_marginBottom">12dp</dimen>
+ 
+     <!-- Top margin for the communication card, used to add space from header. -->
+     <dimen name="first_card_marginTop">12dp</dimen>
+ 
+     <!-- Elevation of an ExpandingEntryCard, for the sake of shadow casting -->
+-    <dimen name="expanding_entry_card_elevation">2dp</dimen>
++    <dimen name="expanding_entry_card_elevation">0dp</dimen>
+     <!-- Elevation of the QuickContact's Toolbar, for the sake of shadow casting -->
+-    <dimen name="quick_contact_toolbar_elevation">4.5dp</dimen>
++    <dimen name="quick_contact_toolbar_elevation">0dp</dimen>
+ 
+     <!-- Size of the title text for a ExpandingEntryCardView -->
+     <dimen name="expanding_entry_card_title_text_size">16sp</dimen>
+@@ -137,7 +137,7 @@
+     <dimen name="expanding_entry_card_null_title_top_extra_padding">2dp</dimen>
+ 
+     <!-- Height of the separator between entries in an ExpandingEntryCardView and contact editor. -->
+-    <dimen name="divider_line_height">1dp</dimen>
++    <dimen name="divider_line_height">0.5dp</dimen>
+ 
+     <!-- Dimensions for an entry in ExpandingEntryCardView -->
+     <dimen name="expanding_entry_card_item_padding_start">20dp</dimen>
+@@ -160,7 +160,7 @@
+     <dimen name="expanding_entry_card_item_icon_margin_right">12dp</dimen>
+     <dimen name="expanding_entry_card_item_header_only_margin_top">6dp</dimen>
+ 
+-    <dimen name="expanding_entry_card_card_corner_radius">2dp</dimen>
++    <dimen name="expanding_entry_card_card_corner_radius">18dp</dimen>
+     <dimen name="expanding_entry_card_header_margin_bottom">2dp</dimen>
+     <!-- The top margin when the sub header and text views are both gone -->
+     <dimen name="expanding_entry_card_item_header_only_margin_bottom">2dp</dimen>
+@@ -186,7 +186,7 @@
+ 
+     <dimen name="contact_browser_list_item_padding_top_or_bottom">7dp</dimen>
+ 
+-    <dimen name="contact_browser_list_item_height">56dp</dimen>
++    <dimen name="contact_browser_list_item_height">64dp</dimen>
+ 
+     <!-- Default activity margins, per the Android Material Design guidelines. -->
+     <dimen name="activity_horizontal_margin">16dp</dimen>
+@@ -287,7 +287,7 @@
+     <dimen name="contact_browser_list_header_icon_size_alt">20dp</dimen>
+     <dimen name="contact_browser_list_header_text_margin">10dp</dimen>
+     <!-- Width of a contact list item section header. -->
+-    <dimen name="contact_list_section_header_width">56dp</dimen>
++    <dimen name="contact_list_section_header_width">32dp</dimen>
+ 
+     <!-- Size of the shortcut icon. 0dip means: use the system default -->
+     <dimen name="shortcut_icon_size">0dip</dimen>
+@@ -302,30 +302,30 @@
+     <dimen name="detail_network_icon_size">40dp</dimen>
+ 
+     <!-- contact browser list margins -->
+-    <dimen name="contact_browser_list_item_text_size">16sp</dimen>
++    <dimen name="contact_browser_list_item_text_size">17sp</dimen>
+     <dimen name="contact_browser_list_item_photo_size">40dp</dimen>
+-    <dimen name="contact_browser_list_item_gap_between_image_and_text">15dp</dimen>
+-    <dimen name="contact_browser_list_item_gap_between_indexer_and_image">16dp</dimen>
++    <dimen name="contact_browser_list_item_gap_between_image_and_text">14dp</dimen>
++    <dimen name="contact_browser_list_item_gap_between_indexer_and_image">10dp</dimen>
+ 
+     <!-- Dimensions for contact letter tiles -->
+-    <item name="letter_to_tile_ratio" type="dimen">67%</item>
++    <item name="letter_to_tile_ratio" type="dimen">45%</item>
+ 
+     <!-- Height of the floating action button -->
+     <dimen name="floating_action_button_height">56dp</dimen>
+     <!-- Width of the floating action button -->
+     <dimen name="floating_action_button_width">56dp</dimen>
+     <!-- Z translation of the floating action button -->
+-    <dimen name="floating_action_button_translation_z">8dp</dimen>
++    <dimen name="floating_action_button_translation_z">0dp</dimen>
+     <!-- Padding to be applied to the bottom of lists to make space for the floating action
+          button -->
+     <dimen name="floating_action_button_list_bottom_padding">88dp</dimen>
+     <!-- Right margin of the floating action button -->
+-    <dimen name="floating_action_button_margin_right">16dp</dimen>
++    <dimen name="floating_action_button_margin_right">20dp</dimen>
+     <!-- Bottom margin of the floating action button -->
+-    <dimen name="floating_action_button_margin_bottom">16dp</dimen>
++    <dimen name="floating_action_button_margin_bottom">24dp</dimen>
+ 
+     <!-- Size of text in tabs. -->
+-    <dimen name="tab_elevation">2dp</dimen>
++    <dimen name="tab_elevation">0dp</dimen>
+ 
+     <!-- Size of the icon (voice search, back arrow) in the search box. -->
+     <dimen name="search_box_icon_size">56dp</dimen>
+diff --git a/res/values/styles.xml b/res/values/styles.xml
+index 08381da948755761cfe39b489a031a3f4d3082b3..b18c8a5766bdb06c2d49548ce56445652ada35a8 100644
+--- a/res/values/styles.xml
++++ b/res/values/styles.xml
+@@ -40,6 +40,15 @@
+     </style>
+ 
+     <style name="PeopleTheme" parent="@android:style/Theme.Material.Light.DarkActionBar">
++        <item name="android:fontFamily">sans-serif</item>
++        <item name="android:colorBackground">@color/calm_background</item>
++        <item name="android:colorForeground">@color/calm_text</item>
++        <item name="android:textColorHint">@color/calm_secondary</item>
++        <item name="android:colorControlNormal">@color/calm_secondary</item>
++        <item name="android:colorControlActivated">@color/calm_accent</item>
++        <item name="android:navigationBarColor">@color/calm_background</item>
++        <item name="android:windowLightStatusBar">true</item>
++        <item name="android:editTextStyle">@style/CalmEditText</item>
+         <item name="android:actionBarStyle">@style/ContactsActionBarStyle</item>
+         <!-- Style for the overflow button in the actionbar. -->
+         <item name="android:actionOverflowButtonStyle">@style/ContactsActionBarOverflowQP</item>
+@@ -51,7 +60,7 @@
+         <item name="android:windowBackground">@color/background_primary</item>
+         <item name="android:colorPrimaryDark">@color/primary_color_dark</item>
+         <item name="android:colorPrimary">@color/primary_color</item>
+-        <item name="android:colorAccent">@color/primary_color</item>
++        <item name="android:colorAccent">@color/calm_accent</item>
+         <item name="android:alertDialogTheme">@style/ContactsAlertDialogTheme</item>
+         <item name="list_item_height">@dimen/contact_browser_list_item_height</item>
+         <item name="list_section_header_height">24dip</item>
+@@ -103,6 +112,19 @@
+     </style>
+ 
+     <style name="PeopleThemeAppCompat" parent="Theme.AppCompat.Light.DarkActionBar">
++        <item name="colorControlNormal">@color/calm_secondary</item>
++        <item name="colorControlActivated">@color/calm_accent</item>
++        <item name="colorButtonNormal">@color/calm_surface</item>
++        <item name="android:actionMenuTextColor">@color/calm_accent</item>
++        <item name="android:fontFamily">sans-serif</item>
++        <item name="android:colorBackground">@color/calm_background</item>
++        <item name="android:colorForeground">@color/calm_text</item>
++        <item name="android:textColorHint">@color/calm_secondary</item>
++        <item name="android:colorControlNormal">@color/calm_secondary</item>
++        <item name="android:colorControlActivated">@color/calm_accent</item>
++        <item name="android:navigationBarColor">@color/calm_background</item>
++        <item name="android:windowLightStatusBar">true</item>
++        <item name="android:editTextStyle">@style/CalmEditText</item>
+         <!-- Styles that require AppCompat compatibility, remember to update both sets -->
+         <item name="android:actionBarStyle">@style/ContactsActionBarStyleAppCompat</item>
+         <item name="actionBarStyle">@style/ContactsActionBarStyleAppCompat</item>
+@@ -122,8 +144,8 @@
+         <item name="colorPrimaryDark">@color/primary_color_dark</item>
+         <item name="android:colorPrimary">@color/primary_color</item>
+         <item name="colorPrimary">@color/primary_color</item>
+-        <item name="android:colorAccent">@color/primary_color</item>
+-        <item name="colorAccent">@color/primary_color</item>
++        <item name="android:colorAccent">@color/calm_accent</item>
++        <item name="colorAccent">@color/calm_accent</item>
+         <item name="android:alertDialogTheme">@style/ContactsAlertDialogThemeAppCompat</item>
+         <item name="alertDialogTheme">@style/ContactsAlertDialogThemeAppCompat</item>
+         <item name="list_item_height">@dimen/contact_browser_list_item_height</item>
+@@ -168,11 +190,11 @@
+     </style>
+ 
+     <style name="PopupMenuStyle" parent="@android:style/Widget.PopupMenu">
+-        <item name="android:popupBackground">@android:color/white</item>
++        <item name="android:popupBackground">@drawable/calm_surface</item>
+     </style>
+ 
+     <style name="PopupMenuStyleAppCompat" parent="Widget.AppCompat.PopupMenu">
+-        <item name="android:popupBackground">@android:color/white</item>
++        <item name="android:popupBackground">@drawable/calm_surface</item>
+     </style>
+ 
+     <style name="ContactsActionButtonStyle" parent="Widget.AppCompat.ActionButton">
+@@ -242,12 +264,14 @@
+     <!-- Text in the action bar at the top of the screen -->
+     <style name="ContactsActionBarTitleText"
+         parent="@android:style/TextAppearance.Material.Widget.ActionBar.Title">
+-        <item name="android:textSize">20dp</item>
++        <item name="android:textSize">20sp</item>
++        <item name="android:fontFamily">sans-serif-medium</item>
+         <item name="android:textColor">@color/actionbar_text_color</item>
+     </style>
+ 
+     <style name="ContactsActionBarTitleTextAppCompat" parent="TextAppearance.Widget.AppCompat.Toolbar.Title">
+-        <item name="android:textSize">20dp</item>
++        <item name="android:textSize">20sp</item>
++        <item name="android:fontFamily">sans-serif-medium</item>
+         <item name="android:textColor">@color/actionbar_text_color</item>
+     </style>
+ 
+@@ -321,20 +345,28 @@
+     <style name="EditKindTextAppearanceStyle" parent="@android:style/TextAppearance.Small">
+         <item name="android:textSize">14sp</item>
+         <item name="android:textStyle">bold</item>
+-        <item name="android:textAllCaps">true</item>
+-        <item name="android:textColor">#363636</item>
++        <item name="android:textAllCaps">false</item>
++        <item name="android:textColor">@color/calm_text</item>
+         <item name="android:fontFamily">sans-serif</item>
+     </style>
+ 
+     <!-- Inherit from Theme.Material.Light.Dialog instead of Theme.Material.Light.Dialog.Alert
+         since the Alert dialog is private. They are identical anyway. -->
+     <style name="ContactsAlertDialogTheme" parent="@android:style/Theme.Material.Light.Dialog">
+-        <item name="android:colorAccent">@color/primary_color</item>
++        <item name="android:windowBackground">@drawable/calm_surface</item>
++        <item name="android:colorBackground">@color/calm_surface</item>
++        <item name="android:textColorPrimary">@color/calm_text</item>
++        <item name="android:textColorSecondary">@color/calm_secondary</item>
++        <item name="android:colorAccent">@color/calm_accent</item>
+     </style>
+ 
+     <style name="ContactsAlertDialogThemeAppCompat" parent="Theme.AppCompat.Light.Dialog.MinWidth">
+-        <item name="android:colorAccent">@color/primary_color</item>
+-        <item name="colorAccent">@color/primary_color</item>
++        <item name="android:windowBackground">@drawable/calm_surface</item>
++        <item name="android:colorBackground">@color/calm_surface</item>
++        <item name="android:textColorPrimary">@color/calm_text</item>
++        <item name="android:textColorSecondary">@color/calm_secondary</item>
++        <item name="android:colorAccent">@color/calm_accent</item>
++        <item name="colorAccent">@color/calm_accent</item>
+     </style>
+ 
+     <style name="EditKindIconStyle">
+@@ -367,7 +399,7 @@
+ 
+     <style name="AccountTypeNameStyle">
+         <item name="android:textSize">10sp</item>
+-        <item name="android:textColor">#363636</item>
++        <item name="android:textColor">@color/calm_text</item>
+         <item name="android:fontFamily">sans-serif</item>
+     </style>
+ 
+@@ -378,30 +410,30 @@
+     <!-- Text style for empty states (no account view, empty label). -->
+     <style name="EmptyStateTextStyle">
+         <item name="android:textSize">18sp</item>
+-        <item name="android:textColor">#000000</item>
+-        <item name="android:alpha">0.54</item>
++        <item name="android:textColor">@color/calm_text</item>
++        <item name="android:alpha">1</item>
+         <item name="android:fontFamily">sans-serif</item>
+     </style>
+ 
+     <!-- Button style for main contacts no account empty view. -->
+     <style name="NoAccountViewButtonStyle" parent="@style/Widget.AppCompat.Button.Borderless">
+         <item name="android:textSize">14sp</item>
+-        <item name="android:textColor">@color/primary_color</item>
++        <item name="android:textColor">@color/calm_accent</item>
+         <item name="android:fontFamily">sans-serif-medium</item>
+-        <item name="android:textAllCaps">true</item>
++        <item name="android:textAllCaps">false</item>
+     </style>
+ 
+     <!-- Add contacts button style for empty states. -->
+     <style name="AddContactsButtonStyle" parent="@style/Widget.AppCompat.Button.Borderless">
+         <item name="android:textSize">16sp</item>
+-        <item name="android:textColor">@color/primary_color</item>
++        <item name="android:textColor">@color/calm_accent</item>
+         <item name="android:fontFamily">sans-serif-medium</item>
+-        <item name="android:textAllCaps">true</item>
++        <item name="android:textAllCaps">false</item>
+     </style>
+ 
+     <style name="SectionHeaderStyle" parent="@android:style/TextAppearance.Large">
+         <item name="android:textSize">16sp</item>
+-        <item name="android:textAllCaps">true</item>
++        <item name="android:textAllCaps">false</item>
+         <item name="android:textColor">@color/section_header_text_color</item>
+         <item name="android:textStyle">bold</item>
+     </style>
+@@ -430,12 +462,12 @@ background and text color. See also android:style/Widget.Holo.TextView.ListSepar
+         <item name="android:paddingBottom">4dip</item>
+         <item name="android:ellipsize">end</item>
+         <item name="android:singleLine">true</item>
+-        <item name="android:textAllCaps">true</item>
++        <item name="android:textAllCaps">false</item>
+     </style>
+ 
+     <style name="TextAppearanceMedium" parent="@android:style/TextAppearance.Medium">
+         <item name="android:textSize">16sp</item>
+-        <item name="android:textColor">#000000</item>
++        <item name="android:textColor">@color/calm_text</item>
+     </style>
+ 
+     <style name="TextAppearanceSmall" parent="@android:style/TextAppearance.Small">
+@@ -560,7 +592,7 @@ background and text color. See also android:style/Widget.Holo.TextView.ListSepar
+     </style>
+ 
+     <style name="DrawerItemTextActiveStyle">
+-        <item name="android:textColor">@color/primary_color</item>
++        <item name="android:textColor">@color/calm_accent</item>
+         <item name="android:textStyle">bold</item>
+     </style>
+ 
+@@ -585,4 +617,15 @@ background and text color. See also android:style/Widget.Holo.TextView.ListSepar
+         <item name="android:paddingStart">@dimen/drawer_side_padding</item>
+         <item name="android:paddingEnd">@dimen/drawer_label_header_end_padding</item>
+     </style>
++    <style name="CalmHomeTitle" parent="ContactsActionBarTitleTextAppCompat">
++        <item name="android:textSize">30sp</item>
++        <item name="android:fontFamily">sans-serif-medium</item>
++    </style>
++    <style name="CalmEditText" parent="@android:style/Widget.Material.EditText">
++        <item name="android:textColor">@color/calm_text</item>
++        <item name="android:textColorHint">@color/calm_secondary</item>
++        <item name="android:textSize">16sp</item>
++        <item name="android:minHeight">48dp</item>
++        <item name="android:backgroundTint">@color/calm_accent</item>
++    </style>
+ </resources>
+diff --git a/src/com/android/contacts/AppCompatContactsActivity.java b/src/com/android/contacts/AppCompatContactsActivity.java
+index 27fbec957b01f25d5c54527fb98fb646b9a6abeb..a83c09d8467462852048e98b1a66114874f9cbdf 100644
+--- a/src/com/android/contacts/AppCompatContactsActivity.java
++++ b/src/com/android/contacts/AppCompatContactsActivity.java
+@@ -79,6 +79,7 @@ public abstract class AppCompatContactsActivity extends AppCompatTransactionSafe
+     protected void onCreate(Bundle savedInstanceState) {
+         ContactSaveService.registerListener(this);
+         super.onCreate(savedInstanceState);
++        com.android.contacts.util.CalmStyle.apply(this);
+     }
+ 
+     @Override
+diff --git a/src/com/android/contacts/ContactsActivity.java b/src/com/android/contacts/ContactsActivity.java
+index 87c0d625c3a5bff4eac5688d52439636322a2a78..acd75865d9c2222d3f4d7dc2c4d6db758b4e788e 100644
+--- a/src/com/android/contacts/ContactsActivity.java
++++ b/src/com/android/contacts/ContactsActivity.java
+@@ -78,6 +78,7 @@ public abstract class ContactsActivity extends TransactionSafeActivity
+     protected void onCreate(Bundle savedInstanceState) {
+         ContactSaveService.registerListener(this);
+         super.onCreate(savedInstanceState);
++        com.android.contacts.util.CalmStyle.apply(this);
+     }
+ 
+     @Override
+diff --git a/src/com/android/contacts/activities/ActionBarAdapter.java b/src/com/android/contacts/activities/ActionBarAdapter.java
+index e6f29a4ab6a9044c44c8053a71e3b86c6cdc06b7..00e0baf72aa54dde9e540f6fcc8ffff2097b18f2 100644
+--- a/src/com/android/contacts/activities/ActionBarAdapter.java
++++ b/src/com/android/contacts/activities/ActionBarAdapter.java
+@@ -76,6 +76,7 @@ public class ActionBarAdapter implements OnCloseListener {
+     private static final String EXTRA_KEY_QUERY = "navBar.query";
+     private static final String EXTRA_KEY_SELECTED_MODE = "navBar.selectionMode";
+ 
++    private View mHomeSearch;
+     private boolean mSelectionMode;
+     private boolean mSearchMode;
+     private String mQueryString;
+@@ -143,14 +144,23 @@ public class ActionBarAdapter implements OnCloseListener {
+         final LayoutInflater inflater = (LayoutInflater) mToolbar.getContext().getSystemService(
+                 Context.LAYOUT_INFLATER_SERVICE);
+ 
++        mHomeSearch = mActivity.findViewById(R.id.calm_search_entry);
++
+         // Setup search bar
+         mSearchContainer = inflater.inflate(R.layout.search_bar_expanded, mToolbar,
+                 /* attachToRoot = */ false);
+         mSearchContainer.setVisibility(View.VISIBLE);
+-        mToolbar.addView(mSearchContainer);
++        if (mHomeSearch == null) mToolbar.addView(mSearchContainer);
+         mSearchContainer.setBackgroundColor(mActivity.getResources().getColor(
+                 R.color.searchbox_background_color));
+-        mSearchView = (EditText) mSearchContainer.findViewById(R.id.search_view);
++        mSearchView = (EditText) (mHomeSearch == null
++                ? mSearchContainer.findViewById(R.id.search_view)
++                : mHomeSearch.findViewById(R.id.calm_search_input));
++        if (mHomeSearch != null) {
++            mSearchView.setOnFocusChangeListener((v, focused) -> {
++                if (focused && !mSearchMode) setSearchMode(true);
++            });
++        }
+         mSearchView.setHint(mActivity.getString(mSearchHintResId));
+         mSearchView.addTextChangedListener(new SearchTextWatcher());
+         final ImageButton searchBackButton = (ImageButton) mSearchContainer
+@@ -166,7 +176,9 @@ public class ActionBarAdapter implements OnCloseListener {
+         });
+         searchBackButton.getDrawable().setAutoMirrored(true);
+ 
+-        mClearSearchView = mSearchContainer.findViewById(R.id.search_close_button);
++        mClearSearchView = mHomeSearch == null
++                ? mSearchContainer.findViewById(R.id.search_close_button)
++                : mHomeSearch.findViewById(R.id.calm_search_clear);
+         mClearSearchView.setOnClickListener(
+                 new OnClickListener() {
+             @Override
+@@ -271,7 +283,15 @@ public class ActionBarAdapter implements OnCloseListener {
+                 setFocusOnSearchView();
+             } else {
+                 // Disable search view, so that it doesn't keep the IME visible.
+-                mSearchView.setEnabled(false);
++                if (mHomeSearch == null) {
++                    mSearchView.setEnabled(false);
++                } else {
++                    mSearchView.clearFocus();
++                    final android.view.inputmethod.InputMethodManager ime =
++                            (android.view.inputmethod.InputMethodManager) mActivity.getSystemService(
++                                    Context.INPUT_METHOD_SERVICE);
++                    ime.hideSoftInputFromWindow(mSearchView.getWindowToken(), 0);
++                }
+             }
+             setQueryString(null);
+         } else if (flag) {
+@@ -335,7 +355,8 @@ public class ActionBarAdapter implements OnCloseListener {
+             newFlags |= ActionBar.DISPLAY_SHOW_TITLE;
+             mToolbar.setContentInsetsRelative(mMaxToolbarContentInsetStart,
+                     mToolbar.getContentInsetEnd());
+-            mToolbar.setNavigationIcon(R.drawable.quantum_ic_menu_vd_theme_24);
++            mToolbar.setNavigationIcon(mHomeSearch == null
++                    ? R.drawable.quantum_ic_menu_vd_theme_24 : 0);
+         } else {
+             mToolbar.setNavigationIcon(null);
+         }
+@@ -371,6 +392,34 @@ public class ActionBarAdapter implements OnCloseListener {
+                 = (mSearchContainer.getParent() == null) == mSearchMode;
+         final boolean isTabHeightChanging = isSearchModeChanging || isSelectionModeChanging;
+ 
++        if (mHomeSearch != null) {
++            mHomeSearch.setVisibility(mSelectionMode ? View.GONE : View.VISIBLE);
++            mActivity.findViewById(R.id.calm_settings_button).setVisibility(
++                    mSelectionMode ? View.GONE : View.VISIBLE);
++            if (mSelectionMode) {
++                mToolbar.removeView(mSearchContainer);
++                if (mSelectionContainer.getParent() == null) addSelectionContainer();
++                updateDisplayOptions(false);
++                return;
++            }
++            if (!mSelectionMode) {
++                mToolBarFrame.removeView(mSelectionContainer);
++                FrameLayout.LayoutParams params = (FrameLayout.LayoutParams) mToolbar.getLayoutParams();
++                params.width = LayoutParams.MATCH_PARENT;
++                mToolbar.setLayoutParams(params);
++                mActionBar.setDisplayOptions(ActionBar.DISPLAY_SHOW_TITLE,
++                        ActionBar.DISPLAY_SHOW_TITLE | ActionBar.DISPLAY_SHOW_HOME | ActionBar.DISPLAY_HOME_AS_UP);
++                mToolbar.setContentInsetsRelative((int) (20 * mActivity.getResources().getDisplayMetrics().density),
++                        (int) (56 * mActivity.getResources().getDisplayMetrics().density));
++                mToolbar.setNavigationIcon(null);
++                if (mListener != null) {
++                    mListener.onAction(mSearchMode ? Action.START_SEARCH_MODE
++                            : Action.STOP_SEARCH_AND_SELECTION_MODE);
++                }
++                return;
++            }
++        }
++
+         // Update toolbar and status bar color.
+         mToolBarFrame.setBackgroundColor(MaterialColorMapUtils.getToolBarColor(mActivity));
+         updateStatusBarColor(isSelectionModeChanging && !isSearchModeChanging);
+@@ -538,7 +587,7 @@ public class ActionBarAdapter implements OnCloseListener {
+ 
+     private void addSearchContainer() {
+         mToolbar.removeView(mSearchContainer);
+-        mToolbar.addView(mSearchContainer);
++        if (mHomeSearch == null) mToolbar.addView(mSearchContainer);
+         mSearchContainer.setAlpha(1);
+     }
+ 
+diff --git a/src/com/android/contacts/activities/AttachPhotoActivity.java b/src/com/android/contacts/activities/AttachPhotoActivity.java
+index cb62bce2260cfe2afd9e3655949d7e4eca05ddde..215bdb107932af22478d5f25d1d916307fa364c5 100644
+--- a/src/com/android/contacts/activities/AttachPhotoActivity.java
++++ b/src/com/android/contacts/activities/AttachPhotoActivity.java
+@@ -372,19 +372,7 @@ public class AttachPhotoActivity extends ContactsActivity {
+         final List<AccountInfo> accountInfos = Futures.getUnchecked(mAccountsFuture);
+ 
+         final List<AccountWithDataSet> accounts = AccountInfo.extractAccounts(accountInfos);
+-        if (editorUtils.shouldShowAccountChangedNotification(accounts)) {
+-            Intent intent =
+-                    new Intent(Settings.ACTION_SET_DEFAULT_ACCOUNT)
+-                            .addFlags(
+-                                    Intent.FLAG_ACTIVITY_CLEAR_TOP
+-                                            | Intent.FLAG_ACTIVITY_SINGLE_TOP);
+-            startActivityForResult(intent, REQUEST_PICK_DEFAULT_ACCOUNT_FOR_NEW_CONTACT);
+-        } else {
+-            // Otherwise, there should be a default account. Then either create a null contact
+-            // (if default account is null) or create a contact with the specified account.
+-            final AccountWithDataSet targetAccount = editorUtils.getOnlyOrDefaultAccount(accounts);
+-            createNewRawContact(targetAccount);
+-        }
++        createNewRawContact(editorUtils.getPreferredAccountOrLocal(accounts));
+     }
+ 
+     /** Create a new writeable raw contact to store mCroppedPhotoUri. */
+diff --git a/src/com/android/contacts/activities/ContactEditorActivity.java b/src/com/android/contacts/activities/ContactEditorActivity.java
+index 9f334bc504cb4e976a132523453e7437386d7d23..2da9779a676e440bc0aed869a1d7e75485896e6c 100644
+--- a/src/com/android/contacts/activities/ContactEditorActivity.java
++++ b/src/com/android/contacts/activities/ContactEditorActivity.java
+@@ -318,12 +318,13 @@ public class ContactEditorActivity extends AppCompatContactsActivity
+         mToolbar = (Toolbar) findViewById(R.id.toolbar);
+         MoreContactUtils.setupEdgeToEdge(this, new EdgeToEdgeInsetHandler(mToolbar));
+         setSupportActionBar(mToolbar);
++        setupCalmEditorToolbar();
+         if (Intent.ACTION_EDIT.equals(action)) {
+             mActionBarTitleResId = R.string.contact_editor_title_existing_contact;
+         } else {
+             mActionBarTitleResId = R.string.contact_editor_title_new_contact;
+         }
+-        mToolbar.setTitle(mActionBarTitleResId);
++        mToolbar.setTitle("");
+         // Set activity title for Talkback
+         setTitle(mActionBarTitleResId);
+ 
+@@ -336,7 +337,7 @@ public class ContactEditorActivity extends AppCompatContactsActivity
+             mActionBarTitleResId = savedState.getInt(STATE_ACTION_BAR_TITLE);
+             mPhotoUri = Uri.parse(savedState.getString(STATE_PHOTO_URI));
+ 
+-            mToolbar.setTitle(mActionBarTitleResId);
++            mToolbar.setTitle("");
+         }
+ 
+         // Set listeners
+@@ -460,4 +461,22 @@ public class ContactEditorActivity extends AppCompatContactsActivity
+     private ContactEditorFragment getEditorFragment() {
+         return (ContactEditorFragment) mFragment;
+     }
++    private void setupCalmEditorToolbar() {
++        getSupportActionBar().setDisplayShowTitleEnabled(false);
++        getSupportActionBar().setDisplayHomeAsUpEnabled(false);
++        mToolbar.setNavigationIcon(null);
++        final android.widget.TextView cancel = new android.widget.TextView(this);
++        cancel.setText(android.R.string.cancel);
++        cancel.setTextSize(17);
++        cancel.setTextColor(getColor(R.color.calm_accent));
++        cancel.setGravity(android.view.Gravity.CENTER);
++        cancel.setPadding((int) (16 * getResources().getDisplayMetrics().density), 0,
++                (int) (16 * getResources().getDisplayMetrics().density), 0);
++        cancel.setBackgroundResource(android.R.drawable.list_selector_background);
++        cancel.setOnClickListener(v -> onBackPressed());
++        mToolbar.addView(cancel, new Toolbar.LayoutParams(Toolbar.LayoutParams.WRAP_CONTENT,
++                Toolbar.LayoutParams.MATCH_PARENT, android.view.Gravity.START));
++    }
++
++
+ }
+diff --git a/src/com/android/contacts/activities/PeopleActivity.java b/src/com/android/contacts/activities/PeopleActivity.java
+index b3278bc184382426b8f4d1414c1f47db3ff45e38..157ffcf4925759aabdbbb7c113114681e1cf0057 100644
+--- a/src/com/android/contacts/activities/PeopleActivity.java
++++ b/src/com/android/contacts/activities/PeopleActivity.java
+@@ -371,7 +371,10 @@ public class PeopleActivity extends AppCompatContactsActivity implements
+ 
+         // Set up the action bar.
+         mToolbar = getView(R.id.toolbar);
++        mToolbar.setTitleTextAppearance(this, R.style.CalmHomeTitle);
+         setSupportActionBar(mToolbar);
++        findViewById(R.id.calm_settings_button).setOnClickListener(v -> startActivity(
++                new Intent(this, com.android.contacts.preference.ContactsPreferenceActivity.class)));
+ 
+         // Add shadow under toolbar.
+         ViewUtil.addRectangularOutlineProvider(findViewById(R.id.toolbar_parent), getResources());
+@@ -1086,19 +1089,10 @@ public class PeopleActivity extends AppCompatContactsActivity implements
+     }
+ 
+     public void setDrawerLockMode(boolean enabled) {
+-        // Prevent drawer from being opened by sliding from the start of screen.
+-        mDrawerLayout.setDrawerLockMode(enabled ? DrawerLayout.LOCK_MODE_UNLOCKED
+-                : DrawerLayout.LOCK_MODE_LOCKED_CLOSED);
+-
+-        // Order of these statements matter.
+-        // Display back button and disable drawer indicator.
+-        if (enabled) {
+-            getSupportActionBar().setDisplayHomeAsUpEnabled(false);
+-            mToggle.setDrawerIndicatorEnabled(true);
+-        } else {
+-            mToggle.setDrawerIndicatorEnabled(false);
+-            getSupportActionBar().setDisplayHomeAsUpEnabled(true);
+-        }
++        mDrawerLayout.setDrawerLockMode(DrawerLayout.LOCK_MODE_LOCKED_CLOSED);
++        mToggle.setDrawerIndicatorEnabled(false);
++        getSupportActionBar().setDisplayHomeAsUpEnabled(false);
++        mToolbar.setNavigationIcon(null);
+     }
+ 
+     public Toolbar getToolbar() {
+@@ -1109,6 +1103,7 @@ public class PeopleActivity extends AppCompatContactsActivity implements
+     protected void onPostCreate(Bundle savedInstanceState) {
+         super.onPostCreate(savedInstanceState);
+         mToggle.syncState();
++        mToolbar.setNavigationIcon(null);
+     }
+ 
+     @Override
+diff --git a/src/com/android/contacts/editor/ContactEditorFragment.java b/src/com/android/contacts/editor/ContactEditorFragment.java
+index a0562e95da6586e732b7d077b9f03311e41f59ec..8d6f7c855a86e22a2b9c9f8e9afe1b5a037e25b0 100755
+--- a/src/com/android/contacts/editor/ContactEditorFragment.java
++++ b/src/com/android/contacts/editor/ContactEditorFragment.java
+@@ -1077,22 +1077,7 @@ public class ContactEditorFragment extends Fragment
+         }
+ 
+         final List<AccountWithDataSet> accounts = AccountInfo.extractAccounts(mWritableAccounts);
+-        // If there is no default account or the accounts have changed such that we need to
+-        // prompt the user again, then launch the account prompt.
+-        if (mEditorUtils.shouldShowAccountChangedNotification(accounts)) {
+-            final Intent intent = new Intent(Settings.ACTION_SET_DEFAULT_ACCOUNT);
+-            // Prevent a second instance from being started on rotates
+-            intent.setFlags(Intent.FLAG_ACTIVITY_CLEAR_TOP | Intent.FLAG_ACTIVITY_SINGLE_TOP);
+-            if (intent.resolveActivity(mContext.getPackageManager()) != null) {
+-                mStatus = Status.SUB_ACTIVITY;
+-                startActivityForResult(intent, REQUEST_CODE_ACCOUNTS_CHANGED);
+-                return;
+-            }
+-        }
+-
+-        // Otherwise, there should be a default account. Then either create a local contact
+-        // (if default account is null) or create a contact with the specified account.
+-        final AccountWithDataSet defaultAccount = mEditorUtils.getOnlyOrDefaultAccount(accounts);
++        final AccountWithDataSet defaultAccount = mEditorUtils.getPreferredAccountOrLocal(accounts);
+         createContact(defaultAccount);
+     }
+ 
+diff --git a/src/com/android/contacts/editor/ContactEditorUtils.java b/src/com/android/contacts/editor/ContactEditorUtils.java
+index 232c1e40bfb67d29be0b590c88fe820b9a0f8d3c..6ebd5b8a1d2e6f77943a894b6bd2ce4bd38d3127 100644
+--- a/src/com/android/contacts/editor/ContactEditorUtils.java
++++ b/src/com/android/contacts/editor/ContactEditorUtils.java
+@@ -106,6 +106,12 @@ public class ContactEditorUtils {
+         return mContactsPrefs.getDefaultAccount();
+     }
+ 
++    /** Account selection belongs to Settings; an unset/removed preference falls back to local. */
++    public AccountWithDataSet getPreferredAccountOrLocal(List<AccountWithDataSet> accounts) {
++        final AccountWithDataSet preferred = mContactsPrefs.getDefaultAccount();
++        return preferred != null && accounts.contains(preferred) ? preferred : null;
++    }
++
+     public boolean shouldShowAccountChangedNotification(List<AccountWithDataSet> writableAccounts) {
+         return mContactsPrefs.shouldShowAccountChangedNotification(writableAccounts);
+     }
+diff --git a/src/com/android/contacts/editor/KindSectionView.java b/src/com/android/contacts/editor/KindSectionView.java
+index 28eeaf268e60bb564a516f0c185f2509cf5b9537..0597ace91fb123aa63748b8e824faa4cfc121a0a 100644
+--- a/src/com/android/contacts/editor/KindSectionView.java
++++ b/src/com/android/contacts/editor/KindSectionView.java
+@@ -174,6 +174,7 @@ public class KindSectionView extends LinearLayout {
+ 
+     private LayoutInflater mLayoutInflater;
+     private ViewGroup mEditors;
++    private android.widget.TextView mCalmAdd;
+     private ImageView mIcon;
+ 
+     public KindSectionView(Context context) {
+@@ -187,6 +188,7 @@ public class KindSectionView extends LinearLayout {
+     @Override
+     public void setEnabled(boolean enabled) {
+         super.setEnabled(enabled);
++        if (mCalmAdd != null) mCalmAdd.setEnabled(enabled);
+         if (mEditors != null) {
+             int childCount = mEditors.getChildCount();
+             for (int i = 0; i < childCount; i++) {
+@@ -198,14 +200,36 @@ public class KindSectionView extends LinearLayout {
+     @Override
+     protected void onFinishInflate() {
+         super.onFinishInflate();
+-        setDrawingCacheEnabled(true);
+-        setAlwaysDrawnWithCacheEnabled(true);
++        setDrawingCacheEnabled(false);
++        setAlwaysDrawnWithCacheEnabled(false);
+ 
+         mLayoutInflater = (LayoutInflater) getContext().getSystemService(
+                 Context.LAYOUT_INFLATER_SERVICE);
+ 
+         mEditors = (ViewGroup) findViewById(R.id.kind_editors);
+         mIcon = (ImageView) findViewById(R.id.kind_icon);
++        mCalmAdd = new android.widget.TextView(getContext());
++        mCalmAdd.setTextSize(15);
++        mCalmAdd.setTextColor(getContext().getColor(R.color.calm_accent));
++        mCalmAdd.setGravity(android.view.Gravity.CENTER_VERTICAL);
++        mCalmAdd.setMinHeight((int) (48 * getResources().getDisplayMetrics().density));
++        mCalmAdd.setVisibility(GONE);
++        mCalmAdd.setOnClickListener(v -> {
++            if (mKindSectionData == null) return;
++            final DataKind kind = mKindSectionData.getDataKind();
++            final RawContactDelta delta = mKindSectionData.getRawContactDelta();
++            if (!RawContactModifier.canInsert(delta, kind)) return;
++            if (!getEmptyEditors().isEmpty()) {
++                getEmptyEditors().get(0).requestFocus();
++                return;
++            }
++            final ValuesDelta values = RawContactModifier.insertChild(delta, kind);
++            final View row = addNonNameEditorView(delta, kind, values, new NonNameEditorListener());
++            showView(row, false);
++            row.requestFocus();
++            updateCalmAdd();
++        });
++        addView(mCalmAdd, new LinearLayout.LayoutParams(LayoutParams.MATCH_PARENT, LayoutParams.WRAP_CONTENT));
+     }
+ 
+     public void setIsUserProfile(boolean isUserProfile) {
+@@ -544,7 +568,25 @@ public class KindSectionView extends LinearLayout {
+         }
+     }
+ 
++    private boolean isCalmSimpleKind() {
++        final String mime = mKindSectionData.getMimeType();
++        return android.provider.ContactsContract.CommonDataKinds.Phone.CONTENT_ITEM_TYPE.equals(mime)
++                || android.provider.ContactsContract.CommonDataKinds.Email.CONTENT_ITEM_TYPE.equals(mime);
++    }
++
++    private void updateCalmAdd() {
++        if (mCalmAdd == null || mKindSectionData == null) return;
++        final boolean phone = android.provider.ContactsContract.CommonDataKinds.Phone.CONTENT_ITEM_TYPE
++                .equals(mKindSectionData.getMimeType());
++        mCalmAdd.setText(phone ? R.string.calm_add_phone : R.string.calm_add_email);
++        mCalmAdd.setVisibility(isCalmSimpleKind() && mEditors.getChildCount() > 0
++                && getEmptyEditors().isEmpty()
++                && RawContactModifier.canInsert(mKindSectionData.getRawContactDelta(),
++                        mKindSectionData.getDataKind()) ? VISIBLE : GONE);
++    }
++
+     private void updateEmptyNonNameEditors(boolean shouldAnimate) {
++        updateCalmAdd();
+         // Prune excess empty editors
+         final List<View> emptyEditors = getEmptyEditors();
+         if (emptyEditors.size() > 1) {
+@@ -577,6 +619,7 @@ public class KindSectionView extends LinearLayout {
+         }
+         // Add a new empty editor
+         if (mShowOneEmptyEditor) {
++            if (isCalmSimpleKind() && mEditors.getChildCount() > 0) return;
+             final String mimeType = mKindSectionData.getMimeType();
+             if (Nickname.CONTENT_ITEM_TYPE.equals(mimeType) && mEditors.getChildCount() > 0) {
+                 return;
+@@ -587,6 +630,7 @@ public class KindSectionView extends LinearLayout {
+             final View view = addNonNameEditorView(rawContactDelta, dataKind, values,
+                     editorListener);
+             showView(view, shouldAnimate);
++            updateCalmAdd();
+         }
+     }
+ 
+diff --git a/src/com/android/contacts/editor/PhotoEditorView.java b/src/com/android/contacts/editor/PhotoEditorView.java
+index 09a15b09d8d7482443181dcbcab272dc6d229b80..3c47fe3ad0e45182c7ab48aa827f411e8be05ef3 100644
+--- a/src/com/android/contacts/editor/PhotoEditorView.java
++++ b/src/com/android/contacts/editor/PhotoEditorView.java
+@@ -156,7 +156,8 @@ public class PhotoEditorView extends RelativeLayout implements View.OnClickListe
+                 } else {
+                     // Make the photo slightly shorter that it is wide
+                     photoWidth = getWidth();
+-                    photoHeight = (int) (photoWidth / mPortraitPhotoRatio);
++                    photoHeight = Math.min((int) (photoWidth / mPortraitPhotoRatio),
++                            (int) (128 * getResources().getDisplayMetrics().density));
+                 }
+                 final ViewGroup.LayoutParams layoutParams = getLayoutParams();
+                 layoutParams.height = photoHeight;
+diff --git a/src/com/android/contacts/editor/TextFieldsEditorView.java b/src/com/android/contacts/editor/TextFieldsEditorView.java
+index d7f9545bfecc146e4a355cee1dfccd03ac42d8ce..f393d1b88c17d1a20641691778d4b6001d02f7fb 100644
+--- a/src/com/android/contacts/editor/TextFieldsEditorView.java
++++ b/src/com/android/contacts/editor/TextFieldsEditorView.java
+@@ -305,7 +305,11 @@ public class TextFieldsEditorView extends LabeledEditorView {
+                     LayoutParams.WRAP_CONTENT));
+             fieldView.setTextSize(TypedValue.COMPLEX_UNIT_PX,
+                     getResources().getDimension(R.dimen.editor_form_text_size));
+-            fieldView.setHintTextColor(mHintTextColorUnfocused);
++            fieldView.setHintTextColor(getContext().getColor(R.color.calm_secondary));
++            fieldView.setTextColor(getContext().getColor(R.color.calm_text));
++            fieldView.setBackground(null);
++            final int inset = (int) (12 * getResources().getDisplayMetrics().density);
++            fieldView.setPadding(0, inset, inset, inset);
+             mFieldEditTexts[index] = fieldView;
+             fieldView.setId(vig.getId(state, kind, entry, index));
+             if (field.titleRes > 0) {
+diff --git a/src/com/android/contacts/list/ContactListItemView.java b/src/com/android/contacts/list/ContactListItemView.java
+index aafe5b188d960cd7919a673ada266d0eb19d5df8..8dda1033ab2a4587a3028c96ee497dcd4421ae11 100644
+--- a/src/com/android/contacts/list/ContactListItemView.java
++++ b/src/com/android/contacts/list/ContactListItemView.java
+@@ -180,6 +180,7 @@ public class ContactListItemView extends ViewGroup
+     private boolean mQuickContactEnabled = true;
+     private QuickContactBadge mQuickContact;
+     private ImageView mPhotoView;
++    private final android.graphics.Paint mCalmDivider = new android.graphics.Paint();
+     private TextView mNameTextView;
+     private TextView mPhoneticNameTextView;
+     private TextView mLabelView;
+@@ -273,6 +274,8 @@ public class ContactListItemView extends ViewGroup
+ 
+     public ContactListItemView(Context context, AttributeSet attrs) {
+         super(context, attrs);
++        mCalmDivider.setColor(context.getColor(R.color.calm_divider));
++        setBackgroundResource(R.drawable.calm_contact_row);
+ 
+         TypedArray a;
+ 
+@@ -972,6 +975,12 @@ public class ContactListItemView extends ViewGroup
+         }
+ 
+         super.dispatchDraw(canvas);
++        if (mNameTextView != null && mNameTextView.getVisibility() == VISIBLE) {
++            final boolean rtl = getLayoutDirection() == LAYOUT_DIRECTION_RTL;
++            final float inset = 16 * getResources().getDisplayMetrics().density;
++            canvas.drawRect(rtl ? inset : mNameTextView.getLeft(), getHeight() - 1,
++                    rtl ? mNameTextView.getRight() : getWidth() - inset, getHeight(), mCalmDivider);
++        }
+     }
+ 
+     /**
+@@ -1155,6 +1164,7 @@ public class ContactListItemView extends ViewGroup
+         if (mNameTextView == null) {
+             mNameTextView = new TextView(getContext());
+             mNameTextView.setSingleLine(true);
++            mNameTextView.setTypeface(android.graphics.Typeface.create("sans-serif-medium", 0));
+             mNameTextView.setEllipsize(getTextEllipsis());
+             mNameTextView.setTextColor(ResourcesCompat.getColorStateList(getResources(),
+                     R.color.contact_list_name_text_color, getContext().getTheme()));
+diff --git a/src/com/android/contacts/list/DefaultContactBrowseListFragment.java b/src/com/android/contacts/list/DefaultContactBrowseListFragment.java
+index 6c13cacba27433d663b096b5dbeddd15b81b1860..4525b3ba36552334b04ca9f9cc1b53995b482595 100644
+--- a/src/com/android/contacts/list/DefaultContactBrowseListFragment.java
++++ b/src/com/android/contacts/list/DefaultContactBrowseListFragment.java
+@@ -1076,7 +1076,8 @@ public class DefaultContactBrowseListFragment extends ContactBrowseListFragment
+ 
+         final boolean isSearchOrSelectionMode =
+                 mActionBarAdapter.isSearchMode() || mActionBarAdapter.isSelectionMode();
+-        makeMenuItemVisible(menu, R.id.menu_search, !isSearchOrSelectionMode);
++        makeMenuItemVisible(menu, R.id.menu_search, !isSearchOrSelectionMode
++                && getActivity().findViewById(R.id.calm_search_entry) == null);
+ 
+         final boolean showSelectedContactOptions =
+                 mActionBarAdapter.isSelectionMode() && getSelectedContactIds().size() != 0;
+diff --git a/src/com/android/contacts/quickcontact/ExpandingEntryCardView.java b/src/com/android/contacts/quickcontact/ExpandingEntryCardView.java
+index d462a0ee04a0cdf8128745abb8703cfb1b54b242..c9388806a68fb53f1781a11b86c9d3f4d3ce8015 100644
+--- a/src/com/android/contacts/quickcontact/ExpandingEntryCardView.java
++++ b/src/com/android/contacts/quickcontact/ExpandingEntryCardView.java
+@@ -294,6 +294,10 @@ public class ExpandingEntryCardView extends CardView {
+ 
+     public ExpandingEntryCardView(Context context, AttributeSet attrs) {
+         super(context, attrs);
++        setCardBackgroundColor(context.getColor(R.color.calm_surface));
++        setCardElevation(0);
++        setUseCompatPadding(false);
++        setPreventCornerOverlap(false);
+         LayoutInflater inflater = LayoutInflater.from(context);
+         View expandingEntryCardView = inflater.inflate(R.layout.expanding_entry_card_view, this);
+         mEntriesViewGroup = (LinearLayout)
+diff --git a/src/com/android/contacts/quickcontact/QuickContactActivity.java b/src/com/android/contacts/quickcontact/QuickContactActivity.java
+index 1d0d99d533380ef09dd27700ddeef6bba6ca9054..f20e03bd0f4363d12e1c017a996234156d27da2c 100644
+--- a/src/com/android/contacts/quickcontact/QuickContactActivity.java
++++ b/src/com/android/contacts/quickcontact/QuickContactActivity.java
+@@ -743,7 +743,13 @@ public class QuickContactActivity extends ContactsActivity {
+         MoreContactUtils.setupEdgeToEdge(
+                 this, new EdgeToEdgeInsetHandler(findViewById(R.id.toolbar_parent)));
+         setActionBar(toolbar);
++        if (toolbar.getOverflowIcon() != null) {
++            toolbar.getOverflowIcon().mutate().setTint(android.graphics.Color.WHITE);
++        }
+         getActionBar().setTitle(null);
++        final Drawable back = getDrawable(R.drawable.quantum_ic_arrow_back_vd_theme_24).mutate();
++        back.setTint(android.graphics.Color.WHITE);
++        getActionBar().setHomeAsUpIndicator(back);
+         // Put a TextView with a known resource id into the ActionBar. This allows us to easily
+         // find the correct TextView location & size later.
+         toolbar.addView(getLayoutInflater().inflate(R.layout.quickcontact_title_placeholder, null));
+@@ -1015,7 +1021,7 @@ public class QuickContactActivity extends ContactsActivity {
+ 
+         mPhotoView.setIsBusiness(mContactData.isDisplayNameFromOrganization());
+         mPhotoSetter.setupContactPhoto(data, mPhotoView);
+-        extractAndApplyTintFromPhotoViewAsynchronously();
++        applyContactColors();
+         final String displayName = ContactDisplayUtils.getDisplayName(this, data).toString();
+         setHeaderNameText(
+                 displayName, mContactData.getDisplayNameSource() == DisplayNameSources.PHONE);
+@@ -2215,73 +2221,22 @@ public class QuickContactActivity extends ContactsActivity {
+         return String.valueOf(bestResolve.loadLabel(context.getPackageManager()));
+     }
+ 
+-    /**
+-     * Asynchronously extract the most vibrant color from the PhotoView. Once extracted, apply this
+-     * tint to {@link MultiShrinkScroller}. This operation takes about 20-30ms on a Nexus 5.
+-     */
+-    private void extractAndApplyTintFromPhotoViewAsynchronously() {
++    /** Apply a consistent accent without decoding a photo or scheduling palette analysis. */
++    private void applyContactColors() {
+         if (mScroller == null) {
+             return;
+         }
+-        final Drawable imageViewDrawable = mPhotoView.getDrawable();
+-        new AsyncTask<Void, Void, MaterialPalette>() {
+-            @Override
+-            protected MaterialPalette doInBackground(Void... params) {
+-
+-                if (imageViewDrawable instanceof BitmapDrawable
+-                        && mContactData != null
+-                        && mContactData.getThumbnailPhotoBinaryData() != null
+-                        && mContactData.getThumbnailPhotoBinaryData().length > 0) {
+-                    // Perform the color analysis on the thumbnail instead of the full sized
+-                    // image, so that our results will be as similar as possible to the Bugle
+-                    // app.
+-                    final Bitmap bitmap =
+-                            BitmapFactory.decodeByteArray(
+-                                    mContactData.getThumbnailPhotoBinaryData(),
+-                                    0,
+-                                    mContactData.getThumbnailPhotoBinaryData().length);
+-                    try {
+-                        final int primaryColor = colorFromBitmap(bitmap);
+-                        if (primaryColor != 0) {
+-                            return mMaterialColorMapUtils.calculatePrimaryAndSecondaryColor(
+-                                    primaryColor);
+-                        }
+-                    } finally {
+-                        bitmap.recycle();
+-                    }
+-                }
+-                if (imageViewDrawable instanceof LetterTileDrawable) {
+-                    final int primaryColor = ((LetterTileDrawable) imageViewDrawable).getColor();
+-                    return mMaterialColorMapUtils.calculatePrimaryAndSecondaryColor(primaryColor);
+-                }
+-                return MaterialColorMapUtils.getDefaultPrimaryAndSecondaryColors(getResources());
+-            }
+-
+-            @Override
+-            protected void onPostExecute(MaterialPalette palette) {
+-                super.onPostExecute(palette);
+-                if (mHasComputedThemeColor) {
+-                    // If we had previously computed a theme color from the contact photo,
+-                    // then do not update the theme color. Changing the theme color several
+-                    // seconds after QC has started, as a result of an updated/upgraded photo,
+-                    // is a jarring experience. On the other hand, changing the theme color after
+-                    // a rotation or onNewIntent() is perfectly fine.
+-                    return;
+-                }
+-                // Check that the Photo has not changed. If it has changed, the new tint
+-                // color needs to be extracted
+-                if (imageViewDrawable == mPhotoView.getDrawable()) {
+-                    mHasComputedThemeColor = true;
+-                    setThemeColor(palette);
+-                }
+-            }
+-        }.execute();
++        if (!mHasComputedThemeColor) {
++            mHasComputedThemeColor = true;
++            setThemeColor(new MaterialPalette(getColor(R.color.calm_accent),
++                    getColor(R.color.calm_background)));
++        }
+     }
+ 
+     private void setThemeColor(MaterialPalette palette) {
+         // If the color is invalid, use the predefined default
+         mColorFilterColor = palette.mPrimaryColor;
+-        mScroller.setHeaderTintColor(mColorFilterColor);
++        mScroller.setHeaderTintColor(getColor(R.color.calm_hero));
+         mStatusBarColor = palette.mSecondaryColor;
+         updateStatusBarColor();
+ 
+@@ -2674,7 +2629,12 @@ public class QuickContactActivity extends ContactsActivity {
+             final MenuItem helpMenu = menu.findItem(R.id.menu_help);
+             helpMenu.setVisible(HelpUtils.isHelpAndFeedbackAvailable());
+ 
+-            return true;
++            for (int i = 0; i < menu.size(); i++) {
++            if (menu.getItem(i).getIcon() != null) {
++                menu.getItem(i).getIcon().mutate().setTint(android.graphics.Color.WHITE);
++            }
++        }
++        return true;
+         }
+         return false;
+     }
+diff --git a/src/com/android/contacts/widget/MultiShrinkScroller.java b/src/com/android/contacts/widget/MultiShrinkScroller.java
+index 3a9ba3fc83a68d1c8ada0e22c4c742934ee1f0a4..2bd59135a7ce692fac289cde57e27075ddb7b479 100644
+--- a/src/com/android/contacts/widget/MultiShrinkScroller.java
++++ b/src/com/android/contacts/widget/MultiShrinkScroller.java
+@@ -342,12 +342,12 @@ public class MultiShrinkScroller extends FrameLayout {
+             public void run() {
+                 if (!mIsTwoPanel) {
+                     // We never want the height of the photo view to exceed its width.
+-                    mMaximumHeaderHeight = mPhotoViewContainer.getWidth();
+-                    mIntermediateHeaderHeight = (int) (mMaximumHeaderHeight
+-                            * INTERMEDIATE_HEADER_HEIGHT_RATIO);
++                    mMaximumHeaderHeight = Math.min(mPhotoViewContainer.getWidth(),
++                            (int) (240 * getResources().getDisplayMetrics().density));
++                    mIntermediateHeaderHeight = mMaximumHeaderHeight;
+                 }
+                 mMaximumPortraitHeaderHeight = mIsTwoPanel ? getHeight()
+-                        : mPhotoViewContainer.getWidth();
++                        : mMaximumHeaderHeight;
+                 setHeaderHeight(getMaximumScrollableHeaderHeight());
+                 if (shouldUpdateNameViewHeight) {
+                     mMaximumHeaderTextSize = mTitleAndPhoneticNameView.getHeight();
+diff --git a/src/com/android/contacts/widget/QuickContactImageView.java b/src/com/android/contacts/widget/QuickContactImageView.java
+index 2943912c47f10739de8bc0eb54daf23490a2101f..ad66dc4d406c6392de40668e343d4589f487bb2f 100644
+--- a/src/com/android/contacts/widget/QuickContactImageView.java
++++ b/src/com/android/contacts/widget/QuickContactImageView.java
+@@ -41,7 +41,8 @@ public class QuickContactImageView extends ImageView {
+     public void setTint(int color) {
+         if (mBitmapDrawable == null || mBitmapDrawable.getBitmap() == null
+                 || mBitmapDrawable.getBitmap().hasAlpha()) {
+-            setBackgroundColor(color);
++            setBackgroundColor(getParent() instanceof com.android.contacts.editor.PhotoEditorView
++                    ? getContext().getColor(R.color.calm_background) : color);
+         } else {
+             setBackground(null);
+         }
+@@ -61,25 +62,25 @@ public class QuickContactImageView extends ImageView {
+     public void setImageDrawable(Drawable drawable) {
+         // There is no way to avoid all this casting. Blending modes aren't equally
+         // supported for all drawable types.
+-        final BitmapDrawable bitmapDrawable;
++        final Drawable displayDrawable;
+         if (drawable == null || drawable instanceof BitmapDrawable) {
+-            bitmapDrawable = (BitmapDrawable) drawable;
++            displayDrawable = drawable;
++            setScaleType(ScaleType.CENTER_CROP);
+         } else if (drawable instanceof LetterTileDrawable) {
+-            if (!mIsBusiness) {
+-                bitmapDrawable = (BitmapDrawable) getResources().getDrawable(
+-                        R.drawable.person_white_540dp);
+-            } else {
+-                bitmapDrawable = (BitmapDrawable) getResources().getDrawable(
+-                        R.drawable.generic_business_white_540dp);
+-            }
++            displayDrawable = getContext().getDrawable(
++                    getParent() instanceof com.android.contacts.editor.PhotoEditorView
++                            ? R.drawable.calm_editor_avatar : mIsBusiness
++                                    ? R.drawable.calm_business_avatar : R.drawable.calm_person_avatar);
++            setScaleType(ScaleType.CENTER_INSIDE);
+         } else {
+             throw new IllegalArgumentException("Does not support this type of drawable");
+         }
+ 
+         mOriginalDrawable = drawable;
+-        mBitmapDrawable = bitmapDrawable;
++        mBitmapDrawable = displayDrawable instanceof BitmapDrawable
++                ? (BitmapDrawable) displayDrawable : null;
+         setTint(mTintColor);
+-        super.setImageDrawable(bitmapDrawable);
++        super.setImageDrawable(displayDrawable);
+     }
+ 
+     @Override
+diff --git a/res/drawable/calm_business_avatar.xml b/res/drawable/calm_business_avatar.xml
+new file mode 100644
+index 0000000000000000000000000000000000000000..fb05d119db1eb2453e531ce97412392ca03221e6
+--- /dev/null
++++ b/res/drawable/calm_business_avatar.xml
+@@ -0,0 +1,8 @@
++<?xml version="1.0" encoding="utf-8"?>
++<!-- Copyright (C) 2026 The Android Open Source Project
++     SPDX-License-Identifier: Apache-2.0 -->
++<vector xmlns:android="http://schemas.android.com/apk/res/android"
++    android:width="96dp" android:height="96dp" android:viewportWidth="96" android:viewportHeight="96">
++    <path android:fillColor="#1FFFFFFF" android:pathData="M48,0a48,48 0,1 0,0 96a48,48 0,1 0,0 -96"/>
++    <path android:fillColor="#FFFFFF" android:fillType="evenOdd" android:pathData="M29,27h38v44H29ZM37,35v7h7v-7ZM52,35v7h7v-7ZM37,49v7h7v-7ZM52,49v7h7v-7ZM44,61v10h8V61Z"/>
++</vector>
+diff --git a/res/drawable/calm_button.xml b/res/drawable/calm_button.xml
+new file mode 100644
+index 0000000000000000000000000000000000000000..536d23bb2cc4ee40f6d2a8ceb5222e3ad6cc2c75
+--- /dev/null
++++ b/res/drawable/calm_button.xml
+@@ -0,0 +1,4 @@
++<?xml version="1.0" encoding="utf-8"?>
++<!-- Copyright (C) 2026 The Android Open Source Project
++     SPDX-License-Identifier: Apache-2.0 -->
++<ripple xmlns:android="http://schemas.android.com/apk/res/android" android:color="#33FFFFFF"><item><shape><solid android:color="@color/calm_accent"/><corners android:radius="16dp"/></shape></item></ripple>
+diff --git a/res/drawable/calm_contact_row.xml b/res/drawable/calm_contact_row.xml
+new file mode 100644
+index 0000000000000000000000000000000000000000..55432d47118fe5b67980b813edd74418884124ce
+--- /dev/null
++++ b/res/drawable/calm_contact_row.xml
+@@ -0,0 +1,4 @@
++<?xml version="1.0" encoding="utf-8"?>
++<!-- Copyright (C) 2026 The Android Open Source Project
++     SPDX-License-Identifier: Apache-2.0 -->
++<inset xmlns:android="http://schemas.android.com/apk/res/android" android:insetLeft="12dp" android:insetRight="12dp" android:insetTop="2dp" android:insetBottom="2dp" android:drawable="@drawable/calm_surface"/>
+\ No newline at end of file
+diff --git a/res/drawable/calm_contacts_launcher.xml b/res/drawable/calm_contacts_launcher.xml
+new file mode 100644
+index 0000000000000000000000000000000000000000..c760388b5a467e0549144613248a95a49c0fd573
+--- /dev/null
++++ b/res/drawable/calm_contacts_launcher.xml
+@@ -0,0 +1,9 @@
++<?xml version="1.0" encoding="utf-8"?>
++<!-- Copyright (C) 2026 The Android Open Source Project
++     SPDX-License-Identifier: Apache-2.0 -->
++<vector xmlns:android="http://schemas.android.com/apk/res/android"
++    android:width="108dp" android:height="108dp" android:viewportWidth="108" android:viewportHeight="108">
++    <path android:fillColor="#FFFFFF" android:pathData="M36,28h33a9,9 0,0 1,9 9v35a9,9 0,0 1,-9 9H36a9,9 0,0 1,-9 -9V37a9,9 0,0 1,9 -9Z"/>
++    <path android:fillColor="#557E9F" android:pathData="M52,38a8,8 0,1 0,0 16a8,8 0,1 0,0 -16M38,68c0,-8 6,-11 14,-11s14,3 14,11v2H38Z"/>
++    <path android:fillColor="#B9D2E5" android:pathData="M73,41h8v4h-8ZM73,52h8v4h-8ZM73,63h8v4h-8Z"/>
++</vector>
+\ No newline at end of file
+diff --git a/res/drawable/calm_editor_avatar.xml b/res/drawable/calm_editor_avatar.xml
+new file mode 100644
+index 0000000000000000000000000000000000000000..e2c0d683dc99aabd63ebce8d488dd1d8864764fc
+--- /dev/null
++++ b/res/drawable/calm_editor_avatar.xml
+@@ -0,0 +1,7 @@
++<?xml version="1.0" encoding="utf-8"?>
++<!-- Copyright (C) 2026 The Android Open Source Project
++     SPDX-License-Identifier: Apache-2.0 -->
++<vector xmlns:android="http://schemas.android.com/apk/res/android" android:width="80dp" android:height="80dp" android:viewportWidth="96" android:viewportHeight="96">
++    <path android:fillColor="@color/calm_soft" android:pathData="M48,0a48,48 0,1 0,0 96a48,48 0,1 0,0 -96"/>
++    <path android:fillColor="@color/calm_accent" android:pathData="M48,25a11,11 0,1 0,0 22a11,11 0,1 0,0 -22M28,67c0,-10 8,-15 20,-15s20,5 20,15v3H28Z"/>
++</vector>
+\ No newline at end of file
+diff --git a/res/drawable/calm_empty_contacts.xml b/res/drawable/calm_empty_contacts.xml
+new file mode 100644
+index 0000000000000000000000000000000000000000..adb0f68219bf1bed7ae20ce16cb5f95af96b59f7
+--- /dev/null
++++ b/res/drawable/calm_empty_contacts.xml
+@@ -0,0 +1,7 @@
++<?xml version="1.0" encoding="utf-8"?>
++<!-- Copyright (C) 2026 The Android Open Source Project
++     SPDX-License-Identifier: Apache-2.0 -->
++<vector xmlns:android="http://schemas.android.com/apk/res/android" android:width="96dp" android:height="96dp" android:viewportWidth="96" android:viewportHeight="96">
++    <path android:fillColor="@color/calm_soft" android:pathData="M24,8h48a16,16 0,0 1,16 16v48a16,16 0,0 1,-16 16H24A16,16 0,0 1,8 72V24A16,16 0,0 1,24 8Z"/>
++    <path android:fillColor="@color/calm_accent" android:pathData="M48,25a12,12 0,1 0,0 24a12,12 0,1 0,0 -24M27,68c0,-10 9,-15 21,-15s21,5 21,15v3H27Z"/>
++</vector>
+diff --git a/res/drawable/calm_person_avatar.xml b/res/drawable/calm_person_avatar.xml
+new file mode 100644
+index 0000000000000000000000000000000000000000..7157a6797d52bfbee8764d5fc5aa8abe1ceb46d3
+--- /dev/null
++++ b/res/drawable/calm_person_avatar.xml
+@@ -0,0 +1,8 @@
++<?xml version="1.0" encoding="utf-8"?>
++<!-- Copyright (C) 2026 The Android Open Source Project
++     SPDX-License-Identifier: Apache-2.0 -->
++<vector xmlns:android="http://schemas.android.com/apk/res/android"
++    android:width="96dp" android:height="96dp" android:viewportWidth="96" android:viewportHeight="96">
++    <path android:fillColor="#1FFFFFFF" android:pathData="M48,0a48,48 0,1 0,0 96a48,48 0,1 0,0 -96"/>
++    <path android:fillColor="#FFFFFF" android:fillType="evenOdd" android:pathData="M48,25a11,11 0,1 0,0 22a11,11 0,1 0,0 -22M28,67c0,-10 8,-15 20,-15s20,5 20,15v3H28Z"/>
++</vector>
+diff --git a/res/drawable/calm_search.xml b/res/drawable/calm_search.xml
+new file mode 100644
+index 0000000000000000000000000000000000000000..ec17de1433168454c15e8ef080128513aeb6553f
+--- /dev/null
++++ b/res/drawable/calm_search.xml
+@@ -0,0 +1,4 @@
++<?xml version="1.0" encoding="utf-8"?>
++<!-- Copyright (C) 2026 The Android Open Source Project
++     SPDX-License-Identifier: Apache-2.0 -->
++<ripple xmlns:android="http://schemas.android.com/apk/res/android" android:color="@color/control_highlight_color"><item><shape><solid android:color="@color/calm_surface"/><corners android:radius="14dp"/></shape></item></ripple>
+diff --git a/res/drawable/calm_surface.xml b/res/drawable/calm_surface.xml
+new file mode 100644
+index 0000000000000000000000000000000000000000..ec8de009810cabcaa357d5106d821eae813bb058
+--- /dev/null
++++ b/res/drawable/calm_surface.xml
+@@ -0,0 +1,4 @@
++<?xml version="1.0" encoding="utf-8"?>
++<!-- Copyright (C) 2026 The Android Open Source Project
++     SPDX-License-Identifier: Apache-2.0 -->
++<shape xmlns:android="http://schemas.android.com/apk/res/android"><solid android:color="@color/calm_surface"/><corners android:radius="18dp"/></shape>
+diff --git a/res/mipmap-anydpi-v26/ic_contacts_launcher.xml b/res/mipmap-anydpi-v26/ic_contacts_launcher.xml
+new file mode 100644
+index 0000000000000000000000000000000000000000..307d0f3b777171beda493b0b1e2ceefb372b6f7f
+--- /dev/null
++++ b/res/mipmap-anydpi-v26/ic_contacts_launcher.xml
+@@ -0,0 +1,7 @@
++<?xml version="1.0" encoding="utf-8"?>
++<!-- Copyright (C) 2026 The Android Open Source Project
++     SPDX-License-Identifier: Apache-2.0 -->
++<adaptive-icon xmlns:android="http://schemas.android.com/apk/res/android">
++    <background android:drawable="@color/calm_contacts_launcher_background"/>
++    <foreground android:drawable="@drawable/calm_contacts_launcher"/>
++</adaptive-icon>
+diff --git a/res/values-night/calm.xml b/res/values-night/calm.xml
+new file mode 100644
+index 0000000000000000000000000000000000000000..79e6f051e25e5cb11b8a00880c5e6106c077af21
+--- /dev/null
++++ b/res/values-night/calm.xml
+@@ -0,0 +1,14 @@
++<?xml version="1.0" encoding="utf-8"?>
++<!-- Copyright (C) 2026 The Android Open Source Project
++     SPDX-License-Identifier: Apache-2.0 -->
++<resources>
++    <color name="calm_background">#0E0F13</color>
++    <color name="calm_surface">#1C1E25</color>
++    <color name="calm_text">#F3F4F8</color>
++    <color name="calm_secondary">#A6ADBB</color>
++    <color name="calm_accent">#9BAFFF</color>
++    <color name="calm_soft">#2D3552</color>
++    <color name="calm_divider">#30333E</color>
++    <color name="calm_hero">#2D3552</color>
++    <color name="calm_disabled">#777E8D</color>
++</resources>
+diff --git a/res/values-ru/calm_strings.xml b/res/values-ru/calm_strings.xml
+new file mode 100644
+index 0000000000000000000000000000000000000000..66fa468ec03b0e32c11fe3120caf90fe452e3130
+--- /dev/null
++++ b/res/values-ru/calm_strings.xml
+@@ -0,0 +1,9 @@
++<?xml version="1.0" encoding="utf-8"?>
++<!-- Copyright (C) 2026 The Android Open Source Project
++     SPDX-License-Identifier: Apache-2.0 -->
++<resources>
++    <string name="calm_done">Готово</string>
++    <string name="calm_clear_search">Очистить поиск</string>
++    <string name="calm_add_phone">＋ Добавить номер</string>
++    <string name="calm_add_email">＋ Добавить почту</string>
++</resources>
+diff --git a/res/values/calm.xml b/res/values/calm.xml
+new file mode 100644
+index 0000000000000000000000000000000000000000..45c929d3a3bd92449d5db7e961431b2ed7cf9ffe
+--- /dev/null
++++ b/res/values/calm.xml
+@@ -0,0 +1,15 @@
++<?xml version="1.0" encoding="utf-8"?>
++<!-- Copyright (C) 2026 The Android Open Source Project
++     SPDX-License-Identifier: Apache-2.0 -->
++<resources>
++    <color name="calm_contacts_launcher_background">#557E9F</color>
++    <color name="calm_background">#F2F3F7</color>
++    <color name="calm_surface">#FFFFFF</color>
++    <color name="calm_text">#20232B</color>
++    <color name="calm_secondary">#666C79</color>
++    <color name="calm_accent">#4669D8</color>
++    <color name="calm_soft">#E9EDFB</color>
++    <color name="calm_divider">#E6E8EE</color>
++    <color name="calm_hero">#4058AA</color>
++    <color name="calm_disabled">#888E9B</color>
++</resources>
+diff --git a/res/values/calm_strings.xml b/res/values/calm_strings.xml
+new file mode 100644
+index 0000000000000000000000000000000000000000..7d0e1450195686ed27aa50e30313bcbd45263353
+--- /dev/null
++++ b/res/values/calm_strings.xml
+@@ -0,0 +1,9 @@
++<?xml version="1.0" encoding="utf-8"?>
++<!-- Copyright (C) 2026 The Android Open Source Project
++     SPDX-License-Identifier: Apache-2.0 -->
++<resources>
++    <string name="calm_done">Done</string>
++    <string name="calm_clear_search">Clear search</string>
++    <string name="calm_add_phone">＋ Add phone</string>
++    <string name="calm_add_email">＋ Add email</string>
++</resources>
+diff --git a/src/com/android/contacts/util/CalmStyle.java b/src/com/android/contacts/util/CalmStyle.java
+new file mode 100644
+index 0000000000000000000000000000000000000000..e2d48617d00cbf1dce1a4915a5d0817076edd13e
+--- /dev/null
++++ b/src/com/android/contacts/util/CalmStyle.java
+@@ -0,0 +1,22 @@
++/* Copyright (C) 2026 The Android Open Source Project
++ * SPDX-License-Identifier: Apache-2.0 */
++package com.android.contacts.util;
++
++import android.app.Activity;
++import android.content.res.Configuration;
++import android.view.View;
++import com.android.contacts.R;
++
++public final class CalmStyle {
++    private CalmStyle() {}
++    public static void apply(Activity activity) {
++        final boolean dark = (activity.getResources().getConfiguration().uiMode
++                & Configuration.UI_MODE_NIGHT_MASK) == Configuration.UI_MODE_NIGHT_YES;
++        final View decor = activity.getWindow().getDecorView();
++        int flags = decor.getSystemUiVisibility();
++        final int lightBars = View.SYSTEM_UI_FLAG_LIGHT_STATUS_BAR
++                | View.SYSTEM_UI_FLAG_LIGHT_NAVIGATION_BAR;
++        decor.setSystemUiVisibility(dark ? flags & ~lightBars : flags | lightBars);
++        activity.getWindow().setNavigationBarColor(activity.getColor(R.color.calm_background));
++    }
++}

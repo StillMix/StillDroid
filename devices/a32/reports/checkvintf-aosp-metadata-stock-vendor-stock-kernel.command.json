@@ -1,0 +1,31 @@
+{
+  "argv": [
+    "${AOSP_ROOT}/out/host/linux-x86/bin/checkvintf",
+    "--check-compat",
+    "--kernel",
+    "${STAGE}/evidence/stock/kernel.release:${STAGE}/evidence/stock/kernel.config",
+    "--dirmap",
+    "/system:${STAGE}/evidence/rootfs/system",
+    "--dirmap",
+    "/system_ext:${STAGE}/evidence/rootfs/system_ext",
+    "--dirmap",
+    "/product:${STAGE}/evidence/rootfs/product",
+    "--dirmap",
+    "/vendor:${STAGE}/evidence/rootfs/vendor",
+    "--dirmap",
+    "/odm:${STAGE}/evidence/rootfs/odm",
+    "--dirmap",
+    "/apex:${STAGE}/evidence/rootfs/apex",
+    "--property",
+    "ro.product.first_api_level=30",
+    "--property",
+    "ro.vendor.build.version.sdk=31",
+    "--property",
+    "ro.vndk.version=31"
+  ],
+  "exit_code": 65,
+  "utc": "2026-12-17T09:06:35.151400+00:00",
+  "kernel_checks_disabled": false,
+  "scope": "metadata diagnostic, NOT full a32 target validation",
+  "tool_sha256": "d20cce8bb1e640bc365be8054ac13019f4305dbf73a76803738434ad0d2953ce"
+}

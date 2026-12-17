@@ -1,0 +1,148 @@
+diff --git a/packages/SettingsLib/Spa/spa/src/com/android/settingslib/spa/framework/theme/SettingsDimension.kt b/packages/SettingsLib/Spa/spa/src/com/android/settingslib/spa/framework/theme/SettingsDimension.kt
+index a8a8cfc1e6473eb9264855ae45bbb0e017f925cb..b0a3a12c061855c366eb09c94f2ee3a0ac13a026 100644
+--- a/packages/SettingsLib/Spa/spa/src/com/android/settingslib/spa/framework/theme/SettingsDimension.kt
++++ b/packages/SettingsLib/Spa/spa/src/com/android/settingslib/spa/framework/theme/SettingsDimension.kt
+@@ -26,12 +26,13 @@ object SettingsDimension {
+     val paddingExtraLarge = 24.dp
+ 
+     val itemIconSize = 24.dp
+-    val itemIconContainerSizeSmall = 40.dp
+-    val itemIconContainerSize = 72.dp
++    val itemIconContainerSizeSmall = if (isSpaCompactEnabled) 32.dp else 40.dp
++    val itemIconContainerSize = if (isSpaCompactEnabled) 48.dp else 72.dp
+     val itemPaddingStart = if (isSpaExpressiveEnabled) paddingLarge else paddingExtraLarge
+     val itemPaddingEnd = paddingLarge
+     val itemPaddingVertical =
+-        if (isSpaExpressiveEnabled) SettingsSpace.extraSmall6 else paddingLarge
++        if (isSpaCompactEnabled) 12.dp
++        else if (isSpaExpressiveEnabled) SettingsSpace.extraSmall6 else paddingLarge
+     val itemPadding = PaddingValues(
+         start = itemPaddingStart,
+         top = itemPaddingVertical,
+@@ -84,5 +85,5 @@ object SettingsDimension {
+     val illustrationPadding = paddingLarge
+     val illustrationCornerRadius = 28.dp
+ 
+-    val preferenceMinHeight = 72.dp
++    val preferenceMinHeight = if (isSpaCompactEnabled) 56.dp else 72.dp
+ }
+diff --git a/packages/SettingsLib/Spa/spa/src/com/android/settingslib/spa/framework/theme/SettingsTheme.kt b/packages/SettingsLib/Spa/spa/src/com/android/settingslib/spa/framework/theme/SettingsTheme.kt
+index 9ce44d5e6851fc6c36000ea6ef58782c881d2d52..932de7f22975f22876d0c5fdf205c62fb48b2d1f 100644
+--- a/packages/SettingsLib/Spa/spa/src/com/android/settingslib/spa/framework/theme/SettingsTheme.kt
++++ b/packages/SettingsLib/Spa/spa/src/com/android/settingslib/spa/framework/theme/SettingsTheme.kt
+@@ -23,7 +23,13 @@ import androidx.compose.material3.MaterialTheme
+ import androidx.compose.material3.RippleDefaults
+ import androidx.compose.runtime.Composable
+ import androidx.compose.runtime.CompositionLocalProvider
++import androidx.compose.runtime.remember
++import androidx.compose.ui.graphics.Color
++import androidx.compose.ui.text.font.FontFamily
++import androidx.compose.ui.text.font.FontWeight
++import androidx.compose.ui.unit.sp
+ import com.android.settingslib.flags.Flags
++import com.android.settingslib.spa.R
+ import com.android.settingslib.spa.framework.common.SpaEnvironmentFactory
+ 
+ /**
+@@ -32,10 +38,49 @@ import com.android.settingslib.spa.framework.common.SpaEnvironmentFactory
+ @Composable
+ fun SettingsTheme(content: @Composable () -> Unit) {
+     val isDarkTheme = isSystemInDarkTheme()
++    val baseColors = materialColorScheme(isDarkTheme)
++    val baseTypography = rememberSettingsTypography()
++    val compact = isSpaCompactEnabled
++    val colors = remember(baseColors, isDarkTheme, compact) {
++        if (!compact) baseColors else {
++            val background = Color(if (isDarkTheme) 0xFF0E0F13 else 0xFFF2F3F7)
++            val surface = Color(if (isDarkTheme) 0xFF1C1E25 else 0xFFFFFFFF)
++            val text = Color(if (isDarkTheme) 0xFFF3F4F8 else 0xFF20232B)
++            val secondaryText = Color(if (isDarkTheme) 0xFFA6ADBB else 0xFF666C79)
++            val accent = Color(if (isDarkTheme) 0xFF9BAFFF else 0xFF4669D8)
++            val soft = Color(if (isDarkTheme) 0xFF2D3552 else 0xFFE9EDFB)
++            baseColors.copy(
++                primary = accent, primaryContainer = soft, onPrimaryContainer = text,
++                secondary = accent, secondaryContainer = soft, onSecondaryContainer = text,
++                background = background, onBackground = text,
++                surface = background, surfaceDim = background, surfaceBright = surface,
++                surfaceContainer = background, surfaceContainerLow = surface,
++                surfaceContainerLowest = surface, surfaceContainerHigh = surface,
++                surfaceContainerHighest = surface, onSurface = text,
++                onSurfaceVariant = secondaryText,
++                outline = secondaryText,
++                outlineVariant = Color(if (isDarkTheme) 0xFF30333E else 0xFFE6E8EE),
++            )
++        }
++    }
++    val typography = remember(baseTypography, compact) {
++        if (!compact) baseTypography else baseTypography.copy(
++            bodyLarge = baseTypography.bodyLarge.copy(fontFamily = FontFamily.SansSerif,
++                fontSize = 16.sp, lineHeight = 23.sp),
++            bodyMedium = baseTypography.bodyMedium.copy(fontFamily = FontFamily.SansSerif,
++                fontSize = 13.sp, lineHeight = 19.sp),
++            titleLarge = baseTypography.titleLarge.copy(fontFamily = FontFamily.SansSerif,
++                fontSize = 22.sp, lineHeight = 28.sp, fontWeight = FontWeight.Medium),
++            titleMedium = baseTypography.titleMedium.copy(fontFamily = FontFamily.SansSerif,
++                fontSize = 16.sp, lineHeight = 23.sp, fontWeight = FontWeight.Normal),
++            headlineLarge = baseTypography.headlineLarge.copy(fontFamily = FontFamily.SansSerif,
++                fontSize = 28.sp, lineHeight = 35.sp),
++        )
++    }
+ 
+     MaterialTheme(
+-        colorScheme = materialColorScheme(isDarkTheme),
+-        typography = rememberSettingsTypography(),
++        colorScheme = colors,
++        typography = typography,
+     ) {
+         val providers = buildList {
+             add(LocalContentColor provides MaterialTheme.colorScheme.onSurface)
+@@ -53,3 +98,7 @@ fun SettingsTheme(content: @Composable () -> Unit) {
+ val isSpaExpressiveEnabled by lazy {
+     SpaEnvironmentFactory.optionalInstance?.isSpaExpressiveEnabled ?: true
+ }
++
++internal val isSpaCompactEnabled: Boolean
++    get() = SpaEnvironmentFactory.optionalInstance?.appContext?.resources
++        ?.getBoolean(R.bool.settingslib_spa_compact_style) ?: false
+diff --git a/packages/SettingsLib/Spa/spa/src/com/android/settingslib/spa/widget/ui/Switch.kt b/packages/SettingsLib/Spa/spa/src/com/android/settingslib/spa/widget/ui/Switch.kt
+index 6590fad106fb10c71f59468da626efbcac55475d..5ee0cdae737a24cc37e90e7b771102702c69ca6f 100644
+--- a/packages/SettingsLib/Spa/spa/src/com/android/settingslib/spa/widget/ui/Switch.kt
++++ b/packages/SettingsLib/Spa/spa/src/com/android/settingslib/spa/widget/ui/Switch.kt
+@@ -30,6 +30,7 @@ import androidx.compose.runtime.remember
+ import androidx.compose.ui.Modifier
+ import com.android.settingslib.spa.framework.compose.contentDescription
+ import com.android.settingslib.spa.framework.theme.isSpaExpressiveEnabled
++import com.android.settingslib.spa.framework.theme.isSpaCompactEnabled
+ import com.android.settingslib.spa.framework.util.wrapOnSwitchWithLog
+ 
+ @Composable
+@@ -48,7 +49,7 @@ internal fun SettingsSwitch(
+             enabled = changeable(),
+             interactionSource = interactionSource,
+             thumbContent =
+-                if (isSpaExpressiveEnabled) {
++                if (isSpaExpressiveEnabled && !isSpaCompactEnabled) {
+                     if (checked) {
+                         {
+                             Icon(
+@@ -75,7 +76,7 @@ internal fun SettingsSwitch(
+             enabled = false,
+             interactionSource = interactionSource,
+             thumbContent =
+-            if (isSpaExpressiveEnabled) {
++            if (isSpaExpressiveEnabled && !isSpaCompactEnabled) {
+                 {
+                     Icon(
+                         imageVector = Icons.Filled.Close,
+diff --git a/packages/SettingsLib/Spa/spa/res/values/config.xml b/packages/SettingsLib/Spa/spa/res/values/config.xml
+new file mode 100644
+index 0000000000000000000000000000000000000000..7e4b6724b7369827c91f776f0d02f8dfcfd5eceb
+--- /dev/null
++++ b/packages/SettingsLib/Spa/spa/res/values/config.xml
+@@ -0,0 +1,6 @@
++<?xml version="1.0" encoding="utf-8"?>
++<!-- Copyright (C) 2026 The Android Open Source Project; SPDX-License-Identifier: Apache-2.0 -->
++<resources>
++    <!-- Applications may opt into compact Settings styling without affecting other consumers. -->
++    <bool name="settingslib_spa_compact_style">false</bool>
++</resources>

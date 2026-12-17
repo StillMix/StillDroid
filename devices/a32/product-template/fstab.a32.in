@@ -1,0 +1,6 @@
+# BLOCKED TEMPLATE: no active mount entries.
+# Factory reference: evidence/rootfs/vendor/etc/fstab.mt6769t.
+# /data is f2fs and factory FBE uses aes-256-xts:aes-256-cts:v2,
+# inlinecrypt and keydirectory=/metadata/vold/metadata_encryption.
+# This is not a validated AOSP17 fstab. Do not copy the donor's unencrypted
+# /data entry, remove avb flags, or add formattable EFS/NVRAM entries.

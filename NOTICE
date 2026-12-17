@@ -1,0 +1,5 @@
+StillDroid project metadata and original tooling: Apache-2.0.
+AOSP patches preserve the copyright and license of each modified file.
+Referenced Linux kernel sources retain GPL-2.0 and are not relicensed here.
+Referenced third-party BSP code retains its upstream licenses.
+No Samsung proprietary binaries, factory firmware, private signing keys, or Google apps are distributed.

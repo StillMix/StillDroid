@@ -1,0 +1,1107 @@
+<?xml version='1.0' encoding='utf-8'?>
+<manifest>
+  <remote name="aosp" fetch=".." review="https://android-review.googlesource.com/" />
+  <default revision="android17-qpr2-release" remote="aosp" sync-j="4" />
+  <contactinfo bugurl="go/repo-bug" />
+  <project path="build/make" name="platform/build" groups="pdk,sysui-studio" revision="db2af4273fbe327f4d082f92e42193fbbedc3d1b">
+    <linkfile src="CleanSpec.mk" dest="build/CleanSpec.mk" />
+    <linkfile src="buildspec.mk.default" dest="build/buildspec.mk.default" />
+    <linkfile src="core" dest="build/core" />
+    <linkfile src="envsetup.sh" dest="build/envsetup.sh" />
+    <linkfile src="target" dest="build/target" />
+    <linkfile src="tools" dest="build/tools" />
+  </project>
+  <project path="build/blueprint" name="platform/build/blueprint" groups="pdk,tradefed" revision="28f71a0a1ed9a49ae3d8a769f62c6dd8851d1013" />
+  <project path="build/pesto" name="platform/build/pesto" groups="pdk" revision="d853447257086aec2c8ade7056ec69e4ac706e14" />
+  <project path="build/release" name="platform/build/release" groups="pdk,tradefed,sysui-studio" revision="1dd4bb079b8d31788dded6bb16758b868944e225" />
+  <project path="build/soong" name="platform/build/soong" groups="pdk,tradefed,sysui-studio" revision="dd2b84ae971545ef09410d658e19cc83722e4c9a">
+    <linkfile src="root.bp" dest="Android.bp" />
+    <linkfile src="bootstrap.bash" dest="bootstrap.bash" />
+  </project>
+  <project path="art" name="platform/art" groups="pdk" revision="17abc0efe3aaf5bf18abc9de2c3c9d01f7af84d2" />
+  <project path="bionic" name="platform/bionic" groups="pdk" revision="1e1721d77f0129d8c097bc7a745c65cece499ae1" />
+  <project path="bootable/deprecated-ota" name="platform/bootable/deprecated-ota" groups="pdk-cw,pdk-arsp-ag-sot,pdk-arsp-common" revision="35f407e73a5f17b549ace659f2a78cfeb79eb1db" />
+  <project path="bootable/recovery" name="platform/bootable/recovery" groups="pdk" revision="e22a98009c3411d2abb521998a75b09aeb223ba1" />
+  <project path="bootable/libbootloader" name="platform/bootable/libbootloader" groups="vts,pdk" revision="757ee15b5c50d547e9ade747ac36c9bd94deea84" />
+  <project path="bootable/prebuilts" name="platform/bootable/prebuilts" groups="vts,pdk" revision="3ac09d93084fd4bb01da6311f2a664ec8cc9d1f5" />
+  <project path="cts" name="platform/cts" groups="cts,pdk-cw-fs,pdk-fs" revision="fd677cece0bb6dbfb0d4e662ad7af28180706830" />
+  <project path="dalvik" name="platform/dalvik" groups="pdk-cw-fs,pdk-fs" revision="e969119388a10ae863d60a581e1af2505e70b239" />
+  <project path="developers/build" name="platform/developers/build" groups="developers,pdk" revision="673b8fc907e0e4a3f356a434b6e632f5a2ad7ec5" />
+  <project path="developers/samples/android" name="platform/developers/samples/android" groups="developers" revision="a00c10b20f4d2ceaca5b153b6b275563f128afbd" />
+  <project path="development" name="platform/development" groups="developers,pdk-cw-fs,pdk-fs,sysui-studio" revision="372f46291684057a0740d9fb55c9490da27a2cd2" />
+  <project path="device/amlogic/yukawa" name="device/amlogic/yukawa" groups="device,yukawa,pdk" revision="e9ea916ac0a56da743022520a01f7b11386dd91f" />
+  <project path="device/amlogic/yukawa-kernel" name="device/amlogic/yukawa-kernel" groups="device,yukawa,pdk" clone-depth="2" revision="ff822d1ec33dc9a8225d34a1c576f8af26fdb0fd" />
+  <project path="device/common" name="device/common" groups="pdk-cw-fs,pdk" revision="9e48dd8859c3eb6b911bcc9d1ce48a4278bd03f5" />
+  <project path="device/generic/arm64" name="device/generic/arm64" groups="pdk" revision="71380158d818de918338e34a9cb72316fe3cfa4e" />
+  <project path="device/generic/armv7-a-neon" name="device/generic/armv7-a-neon" groups="pdk" revision="7820c7396373b5f28b7aae74a28c0be36d905ce5" />
+  <project path="device/generic/art" name="device/generic/art" groups="pdk" revision="d9c26558defdcdf2907c2abde9a9320dd404a7a9" />
+  <project path="device/generic/car" name="device/generic/car" groups="pdk" revision="b1f3513347e0f3e0982800072757cba84fc6e622" />
+  <project path="device/generic/common" name="device/generic/common" groups="pdk" revision="8d7ebc0d56c1a11888cebcfcbd4181e208465922" />
+  <project path="device/generic/goldfish" name="device/generic/goldfish" groups="pdk" revision="6d6774dfaa9afa24226c088e2a454e864b253c28" />
+  <project path="device/generic/trusty" name="device/generic/trusty" groups="pdk" revision="81edbcd144361ee6241ba880a08a938e62a50a02" />
+  <project path="device/generic/x86" name="device/generic/x86" groups="pdk" revision="4394cdf90094161d5caf4f7237c883ab2862c2f2" />
+  <project path="device/generic/x86_64" name="device/generic/x86_64" groups="pdk" revision="43ed01aceb08b2ab661b4fb50b9a5fe145012d4b" />
+  <project path="device/google/atv" name="device/google/atv" groups="device,broadcom_pdk,generic_fs,pdk" revision="f7b861c5fe67355287ffd4134ded0b2f6e1c3d55" />
+  <project path="device/google/contexthub" name="device/google/contexthub" groups="device,pdk" revision="12ab57106caaa4f8849401a5fed6bdb6d751ee0a" />
+  <project path="device/google/common/etm" name="device/google/common/etm" groups="device" clone-depth="1" revision="5a54c45c0784fb2f6e890f4193e295394818e78a" />
+  <project path="device/google/cuttlefish" name="device/google/cuttlefish" groups="device,pdk" revision="2258630a0f683a875b0d84c387e9c4cddd69c406" />
+  <project path="device/google/cuttlefish_prebuilts" name="device/google/cuttlefish_prebuilts" groups="device,pdk" clone-depth="1" revision="20b21be88b5631b7fc8d76c64bfa4c1a068ef0e9" />
+  <project path="device/google/cuttlefish_vmm" name="device/google/cuttlefish_vmm" groups="device,pdk" clone-depth="1" revision="c105e6d78ba9e3eca5ca487180c26f63725293de" />
+  <project path="device/google/sdv" name="device/google/sdv" groups="swcar,pdk" clone-depth="1" revision="9e9003801e031a59b560581e49018659a5242876" />
+  <project path="device/google/sdv_display_safety" name="device/google/sdv_display_safety" groups="swcar,pdk" clone-depth="1" revision="abef59a75b4b72a8ece360c0aedf59f4fb8a3a57" />
+  <project path="device/google_car" name="device/google_car" groups="pdk" revision="0ab4e067ec9ba3e6602cf8448a7912383857a0d4" />
+  <project path="device/linaro/dragonboard" name="device/linaro/dragonboard" groups="device,dragonboard,pdk" revision="45426d879d87ae94b3079b584a291e86c761a616" />
+  <project path="device/linaro/dragonboard-kernel" name="device/linaro/dragonboard-kernel" groups="device,dragonboard,pdk" clone-depth="1" revision="2a3a1035fb8cad5b33379766a8b5a21e35349882" />
+  <project path="device/linaro/hikey" name="device/linaro/hikey" groups="device,hikey,pdk" revision="5ad65c65ddace8c02b156c9cf70e71db7c609cff" />
+  <project path="device/linaro/hikey-kernel" name="device/linaro/hikey-kernel" groups="device,hikey,pdk" clone-depth="1" revision="f836f3465d48dbb69412e22d5cb1ac3f69808971" />
+  <project path="device/sample" name="device/sample" groups="pdk" revision="b0ec3566e78bd0d60125ed280787ce95a498829e" />
+  <project path="external/aac" name="platform/external/aac" groups="pdk" revision="4625099ef802cb696d217d8462259bc2a0215766" />
+  <project path="external/abseil-cpp" name="platform/external/abseil-cpp" groups="pdk" revision="288cea3b45e64002847f1b375d5cf85378319985" />
+  <project path="external/accessibility-test-framework" name="platform/external/accessibility-test-framework" groups="pdk" revision="2d0994f0c15f1657d7ae3f341e209e0b1107a05d" />
+  <project path="external/accompanist" name="platform/external/accompanist" groups="pdk" revision="93cdc3514a9c128389d3fa61dc5a85fe6d395707" />
+  <project path="external/acpica" name="platform/external/acpica" groups="pdk" revision="2e5da4312c906282616109c3875b9c69199a0fe7" />
+  <project path="external/AFLplusplus" name="platform/external/AFLplusplus" groups="pdk" revision="d6429e0b060d7efc4e5494291e8171edb93779bb" />
+  <project path="external/android-browser-helper" name="platform/external/android-browser-helper" groups="pdk" revision="9c8866d6fded8ebde1c72932bd4063905271be83" />
+  <project path="external/android-key-attestation" name="platform/external/android-key-attestation" groups="pdk" revision="429f3aab40c88a5d5d30e856b474e3050b2e1346" />
+  <project path="external/androidplot" name="platform/external/androidplot" groups="pdk" revision="51e28a6d6aa1c8a9015dceb57834a3beb7a7fdd0" />
+  <project path="external/angle" name="platform/external/angle" groups="pdk" revision="86233b35a0b7839147f65550c5f532bf3472b3e3" />
+  <project path="external/animal-sniffer" name="platform/external/animal-sniffer" groups="pdk" revision="59bee157c06f9ab19289ac99b29641414a6b3c77" />
+  <project path="external/anonymous-counting-tokens" name="platform/external/anonymous-counting-tokens" groups="pdk" revision="3579bbb782f7142cb626fb1b2c2897fc44d126c0" />
+  <project path="external/antlr" name="platform/external/antlr" groups="pdk" revision="c96d78b6aac17024fdef492e94987ef2b67b3417" />
+  <project path="external/apache-commons-bcel" name="platform/external/apache-commons-bcel" groups="pdk" revision="0fa0c3e39ba9dc5a8f865357395c28672d618792" />
+  <project path="external/apache-commons-compress" name="platform/external/apache-commons-compress" groups="pdk" revision="07c03dbdc32e7f7f79bc8772119225d37fdf076d" />
+  <project path="external/apache-commons-exec" name="platform/external/apache-commons-exec" groups="pdk" revision="85329dba71ac224249cd1786cee5caeb81a7a9c4" />
+  <project path="external/apache-commons-io" name="platform/external/apache-commons-io" groups="pdk" revision="b93a8e051e2dd5c6e19f64f10c0e4fab5b85290b" />
+  <project path="external/apache-commons-lang" name="platform/external/apache-commons-lang" groups="pdk" revision="2253cfc260d152ad84a8b3a567b5cf91acf2122b" />
+  <project path="external/apache-commons-math" name="platform/external/apache-commons-math" groups="pdk" revision="089cfb2723f0559e28d0473b6204f0e0733761f1" />
+  <project path="external/apache-harmony" name="platform/external/apache-harmony" groups="pdk" revision="d903d5a7bd6cc76612d7a729d0cf835fcd22442e" />
+  <project path="external/apache-http" name="platform/external/apache-http" groups="pdk" revision="6f54d80ecb122daef7f3445539c4fe1902c8236c" />
+  <project path="external/apache-velocity-engine" name="platform/external/apache-velocity-engine" groups="pdk" revision="81a10899890a8351a6a0ea46f6692b03a2a08632" />
+  <project path="external/apache-xml" name="platform/external/apache-xml" groups="pdk" revision="3bcff5468ff6de2b18e2f91ab6bb42b5630e5d37" />
+  <project path="external/arm-neon-tests" name="platform/external/arm-neon-tests" groups="vendor,pdk-arsp-ag-sot,pdk-arsp-common" revision="e42c63253229c527a211d7c2cf2a97796f296fbe" />
+  <project path="external/arm-optimized-routines" name="platform/external/arm-optimized-routines" groups="pdk" revision="f74bcf9b66322dc602a63ef10906d77959871b6e" />
+  <project path="external/arm-trusted-firmware" name="platform/external/arm-trusted-firmware" groups="pdk" revision="a8a2836cba48787be386d7062dca1ad56d1f0e11" />
+  <project path="external/auto" name="platform/external/auto" groups="pdk" revision="da7ce4e130b0451e8ab96c3cae0ce167838519b4" />
+  <project path="external/avb" name="platform/external/avb" groups="pdk" revision="d0168f0691745c7e74c1c2ac6d644feb2f23a63c" />
+  <project path="external/aws-crt-java" name="platform/external/aws-crt-java" groups="pdk,tradefed" revision="698e47128b6b1dc8cc6fa42cb4a15e560e8f7be7" />
+  <project path="external/aws-eventstream-java" name="platform/external/aws-eventstream-java" groups="pdk,tradefed" revision="2a4630380b7339ab48a27e240f8f8c39761f7993" />
+  <project path="external/aws-sdk-java-v2" name="platform/external/aws-sdk-java-v2" groups="pdk,tradefed" revision="17864cf36b8f2d1cb6d6c18f522cc614f086ebae" />
+  <project path="external/bazelbuild-remote-apis" name="platform/external/bazelbuild-remote-apis" groups="pdk,tradefed" revision="dd21df2f7c701a04e4d8699dd15cad5fe1b7c008" />
+  <project path="external/bc" name="platform/external/bc" groups="pdk" revision="7a6eed2a8158d9fcd046c524c58c8dd47dc70133" />
+  <project path="external/bcc" name="platform/external/bcc" groups="pdk" revision="4ac99a0f114853e751dd851bfda22cd587009c9e" />
+  <project path="external/blktrace" name="platform/external/blktrace" groups="pdk" revision="4172785427289db0804f06dd13176b52bd35451a" />
+  <project path="external/boringssl" name="platform/external/boringssl" groups="pdk" revision="6f172f68409721f9e895a6c48d19f021690abbb7" />
+  <project path="external/bouncycastle" name="platform/external/bouncycastle" groups="pdk" revision="19ac5668df022a3746c20b77c96ace08a5dd4c4d" />
+  <project path="external/bpftool" name="platform/external/bpftool" groups="pdk" revision="dba45f2b25ddb746b6823b2f874b51babd554fea" />
+  <project path="external/brotli" name="platform/external/brotli" groups="pdk" revision="feaffbcd00d93a32f6369bd3710a12299c252887" />
+  <project path="external/bsdiff" name="platform/external/bsdiff" groups="pdk" revision="2b11596e1ea8cba31b8754f0936fbaf5b30169b7" />
+  <project path="external/bzip2" name="platform/external/bzip2" groups="pdk" revision="e2e858f212353a82420cb49a43e9e2317900a932" />
+  <project path="external/cairo" name="platform/external/cairo" groups="pdk" revision="b0d293f877d160186a72720b0f54179669502850" />
+  <project path="external/caliper" name="platform/external/caliper" groups="pdk" revision="d7bb09dccd464969498584337b0e68a9347b4d40" />
+  <project path="external/capstone" name="platform/external/capstone" groups="pdk" revision="4f92fc8a2d2194ba85a8a5f0bd7dafca644d3c41" />
+  <project path="external/cblas" name="platform/external/cblas" groups="pdk" revision="15c79d2eeb7903cf4f730df9871968c055319bd8" />
+  <project path="external/cbor-java" name="platform/external/cbor-java" groups="pdk" revision="8506aafc4f076bfd3c96173cf717fceb18c12a32" />
+  <project path="external/chromium-trace" name="platform/external/chromium-trace" groups="pdk" revision="108ba83473a1d40627306632a4629d4d13747cf3" />
+  <project path="external/chromium-webview" name="platform/external/chromium-webview" groups="pdk" clone-depth="1" revision="d623e7b66d22b878a13763e88c9b154bab22438f" />
+  <project path="external/chromiumos-config" name="platform/external/chromiumos-config" groups="pdk" clone-depth="1" revision="7461b8f879254eec59f6e761c16265a4472eb42c" />
+  <project path="external/clang" name="platform/external/clang" groups="pdk" revision="8949230d75fdae463ba55bfe1f93c61ffae86b1d" />
+  <project path="external/cldr" name="platform/external/cldr" groups="pdk" revision="f00013e433e30ed650bf01c37eec5cef629d8909" />
+  <project path="external/clpeak" name="platform/external/clpeak" groups="pdk" revision="36f544081018383091ce91d1890233a5a020309b" />
+  <project path="external/clspv" name="platform/external/clspv" groups="pdk" revision="abe4e331232e5a6f590ae9cbd4c63d237936e898" />
+  <project path="external/clvk" name="platform/external/clvk" groups="pdk" revision="12ea00cd6aa4bfcb4f997954845b8deeb0188142" />
+  <project path="external/cn-cbor" name="platform/external/cn-cbor" groups="pdk" revision="cacf3fdac91c6d0c1fa61098ca64c5751f38c2f9" />
+  <project path="external/combo-breaker" name="platform/external/combo-breaker" groups="pdk,sysui-studio" revision="e903cdb3a807376f63278a90d020d29f73cd2890" />
+  <project path="external/compiler-rt" name="platform/external/compiler-rt" groups="pdk" revision="a36a1bcac7ec7ac9be29d8b0b5e669d53f7886f7" />
+  <project path="external/connectedappssdk" name="platform/external/connectedappssdk" groups="pdk" revision="85a25611e0a31426791b52942ae2f413c9cf4617" />
+  <project path="external/conscrypt" name="platform/external/conscrypt" groups="pdk" revision="5cf7a620f867e90ff22a5f0c0ec93cccc655e30d" />
+  <project path="external/coreboot" name="platform/external/coreboot" groups="pdk" revision="21d501777080b708554fc1f895ff7200bc36dd01" />
+  <project path="external/cpu_features" name="platform/external/cpu_features" groups="pdk" revision="59d0938b02d34d5b18ceefcbaa1e2b883573cf30" />
+  <project path="external/cpuinfo" name="platform/external/cpuinfo" groups="pdk" revision="b6372c1f38d5cda04a74685271e7233bb180841d" />
+  <project path="external/cronet" name="platform/external/cronet" groups="pdk" revision="5fc543a84170987d4bfc59ba2f73c8ba3710c527" />
+  <project path="external/crosvm" name="platform/external/crosvm" groups="pdk" revision="bf4364a7e23ef770fa980db2ba75d2fbb813414d" />
+  <project path="external/curl" name="platform/external/curl" groups="pdk" revision="7833b13f75c4cd515060cba09c99554063d56c9e" />
+  <project path="external/dagger2" name="platform/external/dagger2" groups="pdk" revision="934ff85b5f5e6a761de27c050e4d791f69bd3ec3" />
+  <project path="external/deqp" name="platform/external/deqp" groups="pdk-fs,pdk-cw-tvc" revision="81fa794aba5c1390d7c88a2ba380dcf5ea02988e" />
+  <project path="external/deqp-deps/SPIRV-Headers" name="platform/external/deqp-deps/SPIRV-Headers" groups="pdk-fs,pdk-cw-tvc" revision="67de9e2095147927720efe9fecfc55632885ba8b" />
+  <project path="external/deqp-deps/SPIRV-Tools" name="platform/external/deqp-deps/SPIRV-Tools" groups="pdk-fs,pdk-cw-tvc" revision="cf656febefb0e0e0a0e10e1e56d4229935239295" />
+  <project path="external/deqp-deps/glslang" name="platform/external/deqp-deps/glslang" groups="pdk-fs,pdk-cw-tvc" revision="36a62889767a0002488b59e1ce528cef262bf81d" />
+  <project path="external/deqp-deps/amber" name="platform/external/deqp-deps/amber" groups="pdk-fs,pdk-cw-tvc" revision="9cf8ca684045d355a51a63dd83d1fb5764df4766" />
+  <project path="external/dexmaker" name="platform/external/dexmaker" groups="pdk" revision="902c083c1ae07bd01d644ee47c339845c4eda0e3" />
+  <project path="external/dlmalloc" name="platform/external/dlmalloc" groups="pdk" revision="01a95ac67e502c00c9d546c3ccee2a00313f90ee" />
+  <project path="external/dng_sdk" name="platform/external/dng_sdk" groups="pdk" revision="efe8606a0478cb3073e93015129672b19516da21" />
+  <project path="external/dnsmasq" name="platform/external/dnsmasq" groups="pdk" revision="73d55b872aa3ba4e9e15bb6ebc3b69c4bdf25acd" />
+  <project path="external/doclava" name="platform/external/doclava" groups="pdk" revision="8104458a974526b5cb0a8538aaadd75f3cf379b4" />
+  <project path="external/dokka" name="platform/external/dokka" groups="pdk" revision="5a59b6b824bd55af04ef43db599268152d5b78dc" />
+  <project path="external/double-conversion" name="platform/external/double-conversion" groups="pdk" revision="b9c9297b79e9b57075acb5c3488462407ee1782b" />
+  <project path="external/downloader" name="platform/external/downloader" groups="pdk" revision="8ed02f3b4f3393e617141a55f9d80a0e8b1ef57a" />
+  <project path="external/drm_hwcomposer" name="platform/external/drm_hwcomposer" groups="drm_hwcomposer,pdk-fs" revision="5b367c5aa8b86ec15318b4399b5be3cf6426653b" />
+  <project path="external/dtc" name="platform/external/dtc" groups="pdk" revision="53b968604500207ae6bc45c65251ebdeb53e6f8e" />
+  <project path="external/dynamic_depth" name="platform/external/dynamic_depth" groups="pdk" revision="a723797020a551c75726e8d91e068087ea489757" />
+  <project path="external/e2fsprogs" name="platform/external/e2fsprogs" groups="pdk" revision="41ffd36afa6e3b01805bb0af457adbdddfd3a4ac" />
+  <project path="external/easymock" name="platform/external/easymock" groups="pdk" revision="06a9728c3609f856e87db38a6602196cec3ab727" />
+  <project path="external/eigen" name="platform/external/eigen" groups="pdk" revision="fd91abf68b927393d29c67219b2b75bce4577168" />
+  <project path="external/elfutils" name="platform/external/elfutils" groups="pdk" revision="908287ff6897e618f7a484126d06c61ab49e2126" />
+  <project path="external/emboss" name="platform/external/emboss" groups="pdk" revision="8e758701a2a6d8cb79483137d433005851671110" />
+  <project path="external/emma" name="platform/external/emma" groups="pdk" revision="6afa969af5725e9502e757ae65a1dcb65c40af0c" />
+  <project path="external/epson-inkjet-printer-escpr" name="platform/external/epson-inkjet-printer-escpr" groups="pdk" revision="2dd3ea4d94b20ab85407af83f510481e96cf3ab0" />
+  <project path="external/erofs-utils" name="platform/external/erofs-utils" groups="pdk" revision="dea3c6f22f627f8bde333e315899f9e52aabfff7" />
+  <project path="external/error_prone" name="platform/external/error_prone" groups="pdk" revision="56b58a26dafb9351ebff533ba3d198026cf1f9d8" />
+  <project path="external/escapevelocity" name="platform/external/escapevelocity" groups="pdk" revision="1320ee5b7e93b0f2e3a4dd4ac218d56ecd3ddbf4" />
+  <project path="external/ethtool" name="platform/external/ethtool" groups="pdk" revision="20cd76af5d2d1ea8b4c210ab012518b1b10f66fd" />
+  <project path="external/exfatprogs" name="platform/external/exfatprogs" groups="pdk" revision="4dcfc0a3580554146aefa6523724483772f71f1d" />
+  <project path="external/exoplayer" name="platform/external/exoplayer" groups="pdk" revision="57920a5a134a4376a068371e839705e1113be5d4" />
+  <project path="external/expat" name="platform/external/expat" groups="pdk" revision="b08df6e614d20c06388692845ea0fc9769205413" />
+  <project path="external/f2fs-tools" name="platform/external/f2fs-tools" groups="pdk" revision="d2790e0e582dd55ed2d49579046747f73ea07f64" />
+  <project path="external/failsafe" name="platform/external/failsafe" groups="pdk" revision="c9c0881cf99c2f4b6eef5a5ee3fae7e65eb27198" />
+  <project path="external/fastrpc" name="platform/external/fastrpc" groups="pdk" revision="418b791d679beb2078b579a3b6936cf330c41799" />
+  <project path="external/federated-compute" name="platform/external/federated-compute" groups="pdk" revision="142cfa0ff313a69f06878433b25341630c05578c" />
+  <project path="external/fdlibm" name="platform/external/fdlibm" groups="pdk" revision="34840811850a2924f1fcc7eee23dde1193e39eb6" />
+  <project path="external/fec" name="platform/external/fec" groups="pdk" revision="90857deb7973c0ca24c79b9c1809fc9667f32c4f" />
+  <project path="external/ff-a-acs" name="platform/external/ff-a-acs" groups="pdk" revision="986ca3d66a319da16ec80c8762b9feaa6cea31f0" />
+  <project path="external/fft2d" name="platform/external/fft2d" groups="pdk" revision="bfc19de2e4c2131b49cbfd2ce8283fcf8526581b" />
+  <project path="external/fhir/spec/r4" name="platform/external/fhir/spec/r4" groups="pdk" revision="8feeb7dabdaf4b99434215b64a8295cf6fc0d0d0" />
+  <project path="external/fio" name="platform/external/fio" groups="pdk" revision="c548ce1e71bdb71d0cd2dff930b250d7f1a95a38" />
+  <project path="external/firebase-messaging" name="platform/external/firebase-messaging" groups="pdk" revision="89f472808d35023144347fb28c0c5afc8771d193" />
+  <project path="external/flac" name="platform/external/flac" groups="pdk" revision="33bd4021a2fc667dfb77366dc920d8e9b25a8632" />
+  <project path="external/flashrom" name="platform/external/flashrom" groups="pdk" revision="dae4832faa731f369a095396f638b6cb1a33ed1a" />
+  <project path="external/flatbuffers" name="platform/external/flatbuffers" groups="pdk" revision="fb753d618204a28a00d36aa675f575e21b007e8a" />
+  <project path="external/fonttools" name="platform/external/fonttools" groups="pdk" revision="915cec5b7dde827bb7406707d4c6bc20163742f0" />
+  <project path="external/fmtlib" name="platform/external/fmtlib" groups="pdk" revision="5dee8ff258e6e40937ac6d2d09be79c55472fe66" />
+  <project path="external/freetype" name="platform/external/freetype" groups="pdk" revision="eab0fdd4d94af9395876c8bc0f9e539ff865c4a3" />
+  <project path="external/fsck_msdos" name="platform/external/fsck_msdos" groups="pdk" revision="ef534ee752306f8bff8474a300debbb8d3d0063c" />
+  <project path="external/fsverity-utils" name="platform/external/fsverity-utils" groups="pdk" revision="d229a02345e07b8105c805c7563b902a7d2f9206" />
+  <project path="external/FP16" name="platform/external/FP16" groups="pdk" revision="b02bcbf7386cb7b0fe4a2e7f616790aea05ebefb" />
+  <project path="external/FXdiv" name="platform/external/FXdiv" groups="pdk" revision="560f529230274a871c00993a42740e7515a645af" />
+  <project path="external/gemmlowp" name="platform/external/gemmlowp" groups="pdk" revision="c9733f3763bccc394143aa59252fb20df5a38f48" />
+  <project path="external/geojson-jackson" name="platform/external/geojson-jackson" groups="pdk" revision="ba1f708db911a19daa58258ce719bd2a0967dab6" />
+  <project path="external/geonames" name="platform/external/geonames" groups="pdk" revision="35da0d8e3b4413757a262eb48348126518e6ef37" />
+  <project path="external/gf-fonts" name="platform/external/gf-fonts" groups="pdk" revision="82b08364c0b169529bd242d47f56882e41881ecf" />
+  <project path="external/gflags" name="platform/external/gflags" groups="pdk" revision="e1b67218895f7e0ea564006984e6a25b73ea655b" />
+  <project path="external/giflib" name="platform/external/giflib" groups="pdk,qcom_msm8x26" revision="2e2083640918504cc5db07753bd019626a743b1c" />
+  <project path="external/glide" name="platform/external/glide" groups="pdk" revision="8b4cf391e2d1ce05159333e1b18fd154de5143d6" />
+  <project path="external/glslang" name="platform/external/glslang" groups="pdk" revision="eb40016652317977dce954fa005bf96768c91b1f" />
+  <project path="external/gmmlib" name="platform/external/gmmlib" groups="pdk" revision="6ce463c029702446ffb4e641584384b021f922fe" />
+  <project path="external/go-cmp" name="platform/external/go-cmp" groups="pdk" revision="25512233f7564c5e4526cf16015b03ab64e5da8a" />
+  <project path="external/golang-protobuf" name="platform/external/golang-protobuf" groups="pdk" revision="69d69748335c66a01b51e04a13e80d92cacb1c69" />
+  <project path="external/googleapis" name="platform/external/googleapis" groups="pdk,tradefed" revision="eb0adbef8c5e60cc4e422f1ce805e6259636a2e2" />
+  <project path="external/google-auth-library-java" name="platform/external/google-auth-library-java" groups="pdk,tradefed" revision="5e0a8c3993643a27a3534804238e1e4604f21b62" />
+  <project path="external/google-benchmark" name="platform/external/google-benchmark" groups="pdk" revision="b2c548bdd4686a70d26c1f7be5c09ff9dd24033d" />
+  <project path="external/google-breakpad" name="platform/external/google-breakpad" groups="pdk-cw-fs,pdk-fs" revision="ec5111245ea9ab65cbf12ba98e47e7ca8a65ede2" />
+  <project path="external/google-cloud-java" name="platform/external/google-cloud-java" groups="pdk,tradefed" revision="add57a2ce88f1e73b23d50dbb4f6359901bdd202" />
+  <project path="external/google-fruit" name="platform/external/google-fruit" groups="pdk" revision="f9afea8af20703ac7c8194764df0a23c61a81b28" />
+  <project path="external/google-highway" name="platform/external/google-highway" groups="pdk" revision="c67f41086eb3b9cf231fb46c4726b2324e790bb7" />
+  <project path="external/google-java-format" name="platform/external/google-java-format" groups="pdk" revision="0951e0acb1362468b64fd85a8761fe6f1c97e630" />
+  <project path="external/google-smali" name="platform/external/google-smali" groups="pdk" revision="aa1890f1cfb59d7085feace0ee4ed022dc37f384" />
+  <project path="external/googletest" name="platform/external/googletest" groups="pdk" revision="d4f8dfa84e60fc2e430fb5ab94e0f005f7732f44" />
+  <project path="external/gptfdisk" name="platform/external/gptfdisk" groups="pdk" revision="2be101052c17c4c9cf4d655a0864c380263a4c32" />
+  <project path="external/grpc-grpc" name="platform/external/grpc-grpc" groups="pdk,tradefed" revision="3c5d80baa1c4ddeeb42f1e1ed11018ca35f4bd25" />
+  <project path="external/grpc-grpc-java" name="platform/external/grpc-grpc-java" groups="pdk,tradefed" revision="317667578c110f410de240aa83a0555ffe6da91b" />
+  <project path="external/gsc-utils" name="platform/external/gsc-utils" groups="pdk" revision="deaa0bb9bf3e6b042955737294dd39f16144867c" />
+  <project path="external/gson" name="platform/external/gson" groups="pdk,tradefed" revision="7d8c386b15c44db94195f9bf785e6db9b77c4cd4" />
+  <project path="external/gturri-aXMLRPC" name="platform/external/gturri-aXMLRPC" groups="pdk" revision="f97ced5fb0e45edc8dc44230b5a8bc614220d344" />
+  <project path="external/gturri-jISO8601" name="platform/external/gturri-jISO8601" groups="pdk" revision="6c5e7c15e287d6ce56d4c92cc9da1519d0d746cf" />
+  <project path="external/guava" name="platform/external/guava" groups="pdk" revision="179f1c7b5b6e7b9f6044b07c390cc063e300614a" />
+  <project path="external/guice" name="platform/external/guice" groups="pdk" revision="14953d40e4359bda7477bcbd848bdca39edfe64b" />
+  <project path="external/gwp_asan" name="platform/external/gwp_asan" groups="pdk" revision="9e6353a0836fb6605e824a69685a49c82cab82ff" />
+  <project path="external/hafnium" name="platform/external/hafnium" groups="pdk" revision="c92fe3f6d88258abb807fefd23fa22ea4e2b43fb" />
+  <project path="external/hamcrest" name="platform/external/hamcrest" groups="pdk" revision="9580841c6c1546d56fcb22ef41a9f560a5e9ba42" />
+  <project path="external/harfbuzz_ng" name="platform/external/harfbuzz_ng" groups="pdk,qcom_msm8x26" revision="55c7a2d0c620a1f7dfdbc68be827547d870a0837" />
+  <project path="external/hplip" name="platform/external/hplip" groups="pdk" revision="3dc0efbb8d0ed4136eddcf26a77a0508bc6781e5" />
+  <project path="external/hyphenation-patterns" name="platform/external/hyphenation-patterns" groups="pdk" revision="487eaf7776fa0733d9835747032288ab0b549a70" />
+  <project path="external/iamf_tools" name="platform/external/iamf_tools" groups="pdk" revision="6fdc4f085c4d68a638a4e789c468b413a987e8e6" />
+  <project path="external/icing" name="platform/external/icing" groups="pdk" revision="0354abcb4f41fe2e5774e5d2716910cfecb14918" />
+  <project path="external/icu" name="platform/external/icu" groups="pdk" revision="1e7e33d3e9d275174ee05ff172ad48c88b710106" />
+  <project path="external/igt-gpu-tools" name="platform/external/igt-gpu-tools" groups="pdk" revision="126e7b62acff0a8954175540bf737bc4cae4901f" />
+  <project path="external/image_io" name="platform/external/image_io" groups="pdk" revision="bfa66004b612ddefa71f72cb7961eb319bcad4c6" />
+  <project path="external/impress-prebuilts" name="platform/external/impress-prebuilts" groups="swcar,pdk" revision="201289f5b829498428dfe8f89c1af52022c0557b" />
+  <project path="external/ims" name="platform/external/ims" groups="pdk" revision="e7fa9dbc280531822dda6316e02a9b6cbe9808f3" />
+  <project path="external/intel-linux-microcode-data-files" name="platform/external/intel-linux-microcode-data-files" groups="pdk" revision="3659757d1f4a46606ff09ef2d2a0feb502a48e14" />
+  <project path="external/intel-pmt-metadata" name="platform/external/intel-pmt-metadata" groups="pdk" revision="1eaf11a57169a83db0babd679476932e4d30ebf6" />
+  <project path="external/iperf3" name="platform/external/iperf3" groups="pdk" revision="f620084712c12e848d6c0224edc2835a92eac9ae" />
+  <project path="external/iproute2" name="platform/external/iproute2" groups="pdk" revision="98d58311c2235def6596bda3a0da9366de2979e0" />
+  <project path="external/iptables" name="platform/external/iptables" groups="pdk" revision="4ee0f9eb2d10985c736e92bc7d38b84bc7e7d76d" />
+  <project path="external/iputils" name="platform/external/iputils" groups="pdk" revision="c3b528563f9f6904f556635e00808d067555380a" />
+  <project path="external/iw" name="platform/external/iw" groups="pdk" revision="a5c6d59528c7c5dd4d80db85152f7be20493e4c5" />
+  <project path="external/jacoco" name="platform/external/jacoco" groups="pdk" revision="6e84bec1bf12b48e8e96527bc1c3821a2189aec8" />
+  <project path="external/jackson-annotations" name="platform/external/jackson-annotations" groups="pdk" revision="f168115c56768745d4109b43fb9ef8de34b040b3" />
+  <project path="external/jackson-core" name="platform/external/jackson-core" groups="pdk" revision="3dca92550dae7c6e72180579ab52e7c0116355aa" />
+  <project path="external/jackson-databind" name="platform/external/jackson-databind" groups="pdk" revision="23d0b0f062480d99195795c31307aba45174f1a6" />
+  <project path="external/jakarta.inject" name="platform/external/jakarta.inject" groups="pdk" revision="775dc0a41948f55188f92ea4187587cb2412b34a" />
+  <project path="external/jarjar" name="platform/external/jarjar" groups="pdk" revision="0f9b01941782afc82de07046f1b222a52093070e" />
+  <project path="external/java-diff-utils" name="platform/external/java-diff-utils" groups="pdk" revision="bb407656bccf6f550b65ad11161b3c79575e63ac" />
+  <project path="external/javaparser" name="platform/external/javaparser" groups="pdk" revision="be02aace9c833143ef9a97c61828e8b8132cfff7" />
+  <project path="external/javapoet" name="platform/external/javapoet" groups="pdk" revision="9289d6a087178ee769252d3ac7d5e775e0c28f62" />
+  <project path="external/javasqlite" name="platform/external/javasqlite" groups="pdk" revision="21a7a89b822718efd3dc699586a431e844de7d4d" />
+  <project path="external/javassist" name="platform/external/javassist" groups="pdk" revision="61d3d15eb8400f4cd3bef1342bb73cca5d5e7e2b" />
+  <project path="external/jazzer-api" name="platform/external/jazzer-api" groups="pdk" revision="70ad0cedacf5ee3dfacaac8d693b711007b5cfc2" />
+  <project path="external/jcommander" name="platform/external/jcommander" groups="pdk" revision="46a47471af6e7dcf6671b194d3a82f71dd93d5ec" />
+  <project path="external/jctools" name="platform/external/jctools" groups="pdk" revision="6e765ad5bfcfbe0be210939931d1dc9688974bda" />
+  <project path="external/jemalloc_new" name="platform/external/jemalloc_new" groups="pdk" revision="bf10d93461e9254e9086f5cf3fde382e7cc05866" />
+  <project path="external/jetpack-camera-app" name="platform/external/jetpack-camera-app" groups="pdk" revision="006ead2e45d0577a7bfd0a41d2e2406eba95d771" />
+  <project path="external/jimfs" name="platform/external/jimfs" groups="pdk" revision="a9d5d119305aa6b97d1db50a632b6d19dc34942d" />
+  <project path="external/jipp" name="platform/external/jipp" groups="pdk" revision="e239f59c7751b733f47d8496cc5ecba37492c0da" />
+  <project path="external/jline" name="platform/external/jline" groups="pdk,tradefed,pdk-fs" revision="34164ca728ea89650d46d858a20c78e8e1430e9f" />
+  <project path="external/jmustache" name="platform/external/jmustache" groups="pdk" revision="687d014472019032fce942cbf211514c1dc137ec" />
+  <project path="external/jsilver" name="platform/external/jsilver" groups="pdk" revision="754d8c4235def553d7d5d0a8a85ffb8dcb234001" />
+  <project path="external/jsmn" name="platform/external/jsmn" groups="pdk" revision="8f8d22d8fac96cc74c1ed2858f67b52eebf7e30a" />
+  <project path="external/json-schema-validator" name="platform/external/json-schema-validator" groups="pdk" revision="d79f1f10e62b6493616108c090e5996b6c382a55" />
+  <project path="external/jsoncpp" name="platform/external/jsoncpp" groups="pdk" revision="97cca484243e0dadc1da054e63823a5ce7478e54" />
+  <project path="external/jsoup" name="platform/external/jsoup" groups="pdk" revision="c1357a2a3975107c076bc90998daa09ded61348f" />
+  <project path="external/jspecify" name="platform/external/jspecify" groups="pdk" revision="b40a77e8ca194944a56cb4f3709f0d073d163b48" />
+  <project path="external/jsr305" name="platform/external/jsr305" groups="pdk" revision="f5c95adf77feea5f0971c6956462fd31a31a9af7" />
+  <project path="external/jsr330" name="platform/external/jsr330" groups="pdk" revision="5ae9e550d32ca2b60c2561bbe7ca006b8cf0e072" />
+  <project path="external/junit" name="platform/external/junit" groups="pdk" revision="03edf7d5a0d9c3fb8d4043d029dd3099e6f0f6b0" />
+  <project path="external/junit-params" name="platform/external/junit-params" groups="pdk" revision="e64de46fbe87bb8b39e23c7b9af96827db35321b" />
+  <project path="external/jxmpp" name="platform/external/jxmpp" groups="pdk" revision="c1de3a8eca3a19d17206c4f9084248520962e827" />
+  <project path="external/kernel-headers" name="platform/external/kernel-headers" groups="pdk" revision="e4b6a13fbafe8c13ab0ac898b4005ad45ea030e8" />
+  <project path="external/keyattestation" name="platform/external/keyattestation" groups="pdk" revision="3703403500f1de46cc1f47ced0166c71a01d64e6" />
+  <project path="external/kmod" name="platform/external/kmod" groups="pdk" revision="fc27ec34ccbd68af3345d41e157425716dc477ce" />
+  <project path="external/kotlinc" name="platform/external/kotlinc" groups="pdk" revision="66278c28890337b60172910e74041c988e39ff3c" />
+  <project path="external/kotlinpoet" name="platform/external/kotlinpoet" groups="pdk" revision="d28ac8547925ca21851368f50db274fe04d0cf93" />
+  <project path="external/kotlinx.atomicfu" name="platform/external/kotlinx.atomicfu" groups="pdk" revision="2916ca7052a61f686e1938475d8e337ec1d80a3e" />
+  <project path="external/kotlinx.coroutines" name="platform/external/kotlinx.coroutines" groups="pdk" revision="e6352717ec1fc163eacb4a17123ef0766979425a" />
+  <project path="external/kotlinx.metadata" name="platform/external/kotlinx.metadata" groups="pdk" revision="036e012d39d4e7d8b2c6846c4f08c153aa04c339" />
+  <project path="external/kotlinx.serialization" name="platform/external/kotlinx.serialization" groups="pdk" revision="d942f683506389cb8cd155b86eaad7904b7b81c4" />
+  <project path="external/kotlin-compose-compiler" name="platform/external/kotlin-compose-compiler" groups="pdk" revision="aaaf5275f3b0b9cea18998bb08a24987c7f4dbce" />
+  <project path="external/kotlin.metadata" name="platform/external/kotlin.metadata" groups="pdk" revision="d707f76e54bfaa2c04e7fc6fd320e0738ba36eac" />
+  <project path="external/ktfmt" name="platform/external/ktfmt" groups="pdk,sysui-studio" revision="9fdc854b8048c4b861cb457d354593b07a66de27" />
+  <project path="external/ksoap2" name="platform/external/ksoap2" groups="pdk" revision="4ab6e4a5ea66671bb8082232c8b141ddf33b0e69" />
+  <project path="external/ksp" name="platform/external/ksp" groups="pdk" revision="d5e2e7a1ae0b13d18c3cf90137f907bf5f25c00a" />
+  <project path="external/leakcanary2" name="platform/external/leakcanary2" groups="pdk" revision="b2ea2752fcb521bd136ac7512b423a301c628483" />
+  <project path="external/leveldb" name="platform/external/leveldb" groups="pdk" revision="c72d85523b822848b0ed38118e436cae424332c1" />
+  <project path="external/lfi/disarm" name="platform/external/lfi/disarm" groups="pdk" revision="56f6473aad6e3a12f91383e05c383d81c3d7e637" />
+  <project path="external/lfi/fadec" name="platform/external/lfi/fadec" groups="pdk" revision="8a88e897ddcd22528ff24923c7b4456ff020af31" />
+  <project path="external/lfi/lfi-bind" name="platform/external/lfi/lfi-bind" groups="pdk" revision="16bdb46a633b9e119d9b0b2c95e3c89b0ea3a343" />
+  <project path="external/lfi/lfi-runtime" name="platform/external/lfi/lfi-runtime" groups="pdk" revision="5cc8ccb0cd487a857aa850aafa5a716be141c0e1" />
+  <project path="external/lfi/lfi-verifier" name="platform/external/lfi/lfi-verifier" groups="pdk" revision="54072b9ca5fe472224997650f91ac46deb241b34" />
+  <project path="external/lfi/rlbox" name="platform/external/lfi/rlbox" groups="pdk" revision="5e8ec1147080dce8517293958855e216292dd07f" />
+  <project path="external/lfi/rlbox-lfi" name="platform/external/lfi/rlbox-lfi" groups="pdk" revision="e2c920e659cae5baade4b9b8d549211e7e7fcf14" />
+  <project path="external/libaom" name="platform/external/libaom" groups="pdk" revision="0a9803e0c21332322d5945917aa92e56e88334f1" />
+  <project path="external/libavc" name="platform/external/libavc" groups="pdk" revision="77e3685fa848708cc3bc0af1bcc5709b3368f897" />
+  <project path="external/libbackup" name="platform/external/libbackup" groups="pdk" revision="29a82e5701bcfb4780da2ba690d54d597be2880d" />
+  <project path="external/libbrillo" name="platform/external/libbrillo" groups="pdk" revision="30d4b17e5a8daec50bbf58c0a6d19c4f28896040" />
+  <project path="external/libbpf" name="platform/external/libbpf" groups="pdk" revision="99f44d5550bd814e0cebc3b7de0f5172e43e0215" />
+  <project path="external/libburnia/libburn" name="platform/external/libburnia/libburn" groups="pdk" revision="bbd76d7554a1ef48373090831b16557eff526cf3" />
+  <project path="external/libburnia/libisoburn" name="platform/external/libburnia/libisoburn" groups="pdk" revision="d6c3222f101cc52a654c651dabb66f5680d5b09b" />
+  <project path="external/libburnia/libisofs" name="platform/external/libburnia/libisofs" groups="pdk" revision="6e119fe4d709ae278d9915555fa8843ccca08830" />
+  <project path="external/libcamera" name="platform/external/libcamera" groups="pdk" revision="cb264a7f3a68ad747c9c92005765d16035523545" />
+  <project path="external/libcap" name="platform/external/libcap" groups="pdk" revision="3cb696f4b13c3f70fc42960069ef973e8e52b184" />
+  <project path="external/libcap-ng" name="platform/external/libcap-ng" groups="pdk" revision="fc6b5e3162b4864c49e020b1dc10e7471b600452" />
+  <project path="external/libchrome" name="platform/external/libchrome" groups="pdk" revision="e121fd972dcf72a4354b5190286aa32c37f2d86b" />
+  <project path="external/libchrome-gestures" name="platform/external/libchrome-gestures" groups="pdk" revision="f4f01a208924bb3a31bed70b09f32e9632835cbe" />
+  <project path="external/libconfig" name="platform/external/libconfig" groups="pdk" revision="3c78e5342b7038b2e592a634505177c96db967ed" />
+  <project path="external/libcups" name="platform/external/libcups" groups="pdk-cw-fs,pdk-fs" revision="25cf103719ef47bef4a72a597f3b8f727bd7a15c" />
+  <project path="external/libcupsfilters" name="platform/external/libcupsfilters" groups="pdk" revision="042c7155ef58aa6a1117a374991a054564b03c23" />
+  <project path="external/libcxx" name="platform/external/libcxx" groups="pdk" revision="88894a62bb97313ed9bf79a546f1486de4b2e723" />
+  <project path="external/libcxxabi" name="platform/external/libcxxabi" groups="pdk" revision="84450eba5a24fe5b7df77ed1307bfada05b14dc7" />
+  <project path="external/libdisplay-info" name="platform/external/libdisplay-info" groups="pdk" revision="d6c3f81d1741afd75266f0547b342c573fa0179b" />
+  <project path="external/libdivsufsort" name="platform/external/libdivsufsort" groups="pdk" revision="f08821b6a8f6928ab4beb1c3a45565b26afe97c7" />
+  <project path="external/libdrm" name="platform/external/libdrm" groups="pdk" revision="ee004b62132e49065e4f29bd0a74bcb36de3489a" />
+  <project path="external/libese" name="platform/external/libese" groups="pdk" revision="87725bdbfd03909fa7a420b309aa5180382c60ee" />
+  <project path="external/libevent" name="platform/external/libevent" groups="pdk" revision="589cb34d7368a2216a1e708b867a8c2da4e2b654" />
+  <project path="external/libexif" name="platform/external/libexif" groups="pdk" revision="d2e45a3cf351986bf2ee964192764c51df2660cc" />
+  <project path="external/libffi" name="platform/external/libffi" groups="pdk" revision="1d3d7bb6f8b611a5c1b1513a73060334983fb1f4" />
+  <project path="external/libgav1" name="platform/external/libgav1" groups="pdk" revision="8fa9d7349908a57b8676f9563893f378b4306ee5" />
+  <project path="external/libdav1d" name="platform/external/libdav1d" groups="pdk" revision="68cf886650d50ad8eb7333b30411285af0df1d9d" />
+  <project path="external/libfuse" name="platform/external/libfuse" groups="pdk" revision="bff1d10a077f01c4a773e7cf46bf80bd8c7c3d01" />
+  <project path="external/libgsm" name="platform/external/libgsm" groups="pdk" revision="8ec969cea971fe25ff2d3933a5a9f8504f8e86c9" />
+  <project path="external/libhevc" name="platform/external/libhevc" groups="pdk" revision="0cbc1ef423367d08b881948fccf4f1ba2f26f1fe" />
+  <project path="external/libjpeg-turbo" name="platform/external/libjpeg-turbo" groups="pdk" revision="bf355cb973e4f178385b8fca31356ac313dde4f8" />
+  <project path="external/libjxl" name="platform/external/libjxl" groups="pdk" revision="c9e46025b4615a2e5a9e9ad117d44d72379d79f1" />
+  <project path="external/libkmsxx" name="platform/external/libkmsxx" groups="pdk" revision="047c958480e774bf69b7dee238f6f5cbf3a69d90" />
+  <project path="external/liblc3" name="platform/external/liblc3" groups="pdk" revision="13534fa8345527efe42dc19c0ff16d383ef1aa93" />
+  <project path="external/libldac" name="platform/external/libldac" groups="pdk" revision="6a46753fd39349b31ee01715204144f70b107dd0" />
+  <project path="external/libmnl" name="platform/external/libmnl" groups="pdk" revision="9607f96e5cb1d36088df84cb2e2f37955e2889cf" />
+  <project path="external/libmonet" name="platform/external/libmonet" groups="pdk,sysui-studio" revision="baeb1776bf55eafc217c7623b46b175f9a8238ec" />
+  <project path="external/libmpeg2" name="platform/external/libmpeg2" groups="pdk" revision="76f1045b39a138f1daee1d00755f8b339beb2b4f" />
+  <project path="external/libnetfilter_conntrack" name="platform/external/libnetfilter_conntrack" groups="pdk" revision="683fe2e7476f9685fd9314b7ff05a57d245b615c" />
+  <project path="external/libnfnetlink" name="platform/external/libnfnetlink" groups="pdk" revision="a376eb3279f225b393114c4820c780cbda860a6c" />
+  <project path="external/libnl" name="platform/external/libnl" groups="pdk" revision="2fb958638b29e7c9bbf59aac948dc8c1d1676930" />
+  <project path="external/libogg" name="platform/external/libogg" groups="pdk" revision="5b3f1ca2b638c5296fb74be99a020ad390dbcf8d" />
+  <project path="external/libopenapv" name="platform/external/libopenapv" groups="pdk" revision="5752a9fd3349bb70ac2077c5e78960583af63ace" />
+  <project path="external/libopus" name="platform/external/libopus" groups="pdk" revision="1d51ecc484d39d8f321a806aa011df50bb59cb7c" />
+  <project path="external/libpalmrejection" name="platform/external/libpalmrejection" groups="pdk" revision="8fed07868a7efb8cad6467119c3de47bace7999f" />
+  <project path="external/libpcap" name="platform/external/libpcap" groups="pdk" revision="f568f67bcf24f0affa8a1eef8b9a85cf5231d6a0" />
+  <project path="external/libpciaccess" name="platform/external/libpciaccess" groups="pdk" revision="d0ef965279372f961b27fea3c03302877043993f" />
+  <project path="external/libphonenumber" name="platform/external/libphonenumber" groups="pdk" revision="d366710d9672523ed4391e6e8d4ee8f8b1039948" />
+  <project path="external/libpng" name="platform/external/libpng" groups="pdk" revision="4006a0701d9d1e0026a913960b5f2d3900fc5956" />
+  <project path="external/libppd" name="platform/external/libppd" groups="pdk" revision="8cb559b694c2c4af19346b49ce78cd578b4484db" />
+  <project path="external/libprotobuf-mutator" name="platform/external/libprotobuf-mutator" groups="pdk" revision="efc3e23145023945be5776c556f254155c027112" />
+  <project path="external/libsrtp2" name="platform/external/libsrtp2" groups="pdk" revision="cc5f534f2d39238410998403da0758f4ac76d4ac" />
+  <project path="external/libtextclassifier" name="platform/external/libtextclassifier" groups="pdk" revision="728e82d56be05997d7dd9a5a51eb006e92892729" />
+  <project path="external/libtraceevent" name="platform/external/libtraceevent" groups="pdk" revision="31292394b0afb876b5ca2da8f4a12e63978bf8e7" />
+  <project path="external/libtracefs" name="platform/external/libtracefs" groups="pdk" revision="779d939dd5a309aa33c1bb476114e8f6e48bdfdf" />
+  <project path="external/libudev-zero" name="platform/external/libudev-zero" groups="pdk" revision="0d432fda68b2db5d8c4e687c76a3035c334c1d55" />
+  <project path="external/libultrahdr" name="platform/external/libultrahdr" groups="pdk" revision="353e889b40a89cb3bca48bb1f7769c387a7f1c8b" />
+  <project path="external/liburing" name="platform/external/liburing" groups="pdk" revision="5c65b0b87a4fa951c0ea5736cea303451e884b26" />
+  <project path="external/libusb" name="platform/external/libusb" groups="pdk" revision="fbce15a18e8cf2eab115617792bfdf6c8487bc15" />
+  <project path="external/libutf" name="platform/external/libutf" groups="pdk" revision="abf38f0bc29916df7c239f4cee441ebd53fae3bc" />
+  <project path="external/libva" name="platform/external/libva" groups="pdk" revision="fc4a81e4e0da5226f10ac595585d140431919430" />
+  <project path="external/libva-utils" name="platform/external/libva-utils" groups="pdk" revision="a9f62de0ee4c691fa3e99ca2f8f04eca3baec3ee" />
+  <project path="external/libvpx" name="platform/external/libvpx" groups="pdk" revision="347241d3b79c9bc0edd2ef9a5a4a0a6ee3c253d5" />
+  <project path="external/libwebm" name="platform/external/libwebm" groups="pdk" revision="22406902590ce203af609b5e8b2b4de6f03a7845" />
+  <project path="external/libwebsockets" name="platform/external/libwebsockets" groups="pdk" revision="d625e1fb816e1837ea5b742dd65450d0a25cbd2b" />
+  <project path="external/libxaac" name="platform/external/libxaac" groups="pdk" revision="167602a24502416accae939f5b17ddcb4fda4c39" />
+  <project path="external/libxkbcommon" name="platform/external/libxkbcommon" groups="pdk" revision="e5803c29dd5b4de6fe9dc9be008ab6adfc067ce0" />
+  <project path="external/libxml2" name="platform/external/libxml2" groups="pdk,libxml2" revision="720f186765c75a3b7bd6412af019d06bf563b226" />
+  <project path="external/libyaml" name="platform/external/libyaml" groups="pdk" revision="318d5470782bfe531d234e29a0d7f4b68617cfec" />
+  <project path="external/libyuv" name="platform/external/libyuv" groups="pdk,libyuv" revision="bfa87b7dff1ca5b74d5b627eab4609e9bc90855d" />
+  <project path="external/licenseclassifier" name="platform/external/licenseclassifier" groups="pdk" revision="138a524227f441af0b7ae0faf21a771954e3324d" />
+  <project path="external/linux-firmware" name="platform/external/linux-firmware" groups="pdk" revision="a5d39983bfe02c4d584aca604b455d982dcd8f70" />
+  <project path="external/linux-kselftest" name="platform/external/linux-kselftest" groups="vts,pdk" clone-depth="1" revision="8df20ea25fd9e34e775c292973cf3140329d4598" />
+  <project path="external/Little-CMS" name="platform/external/Little-CMS" groups="pdk" revision="cf3ab8921cbdbe6be99912f1b65694cddd3503b3" />
+  <project path="external/llvm" name="platform/external/llvm" groups="pdk" revision="f94ebde8baf47eeeaea1093272fd0e48469b3c7e" />
+  <project path="external/llvm-libc" name="platform/external/llvm-libc" groups="pdk" revision="e1088877cf529b205f7981e1cf1df03d9f31061e" />
+  <project path="external/lottie" name="platform/external/lottie" groups="pdk" revision="e002d66ea4d197ee69795d08d43cb957b54f2d24" />
+  <project path="external/lua" name="platform/external/lua" groups="pdk" revision="32927b80c3fcba2cee73f03d1cc4a982a9426032" />
+  <project path="external/ltp" name="platform/external/ltp" groups="vts,pdk" revision="9c6c2a7b94b348fa9072d66974e5dc9b768b8437" />
+  <project path="external/lz4" name="platform/external/lz4" groups="pdk" revision="5dff566f16daaf3aac03d59aa8522087d9c1f991" />
+  <project path="external/lzma" name="platform/external/lzma" groups="pdk" revision="836ea7101b947aeaabc67bf5fd86dcafcc062c33" />
+  <project path="external/marisa-trie" name="platform/external/marisa-trie" groups="pdk" revision="ab62907af34e749d015ee3b4b0125707806a2884" />
+  <project path="external/mbedtls" name="platform/external/mbedtls" groups="pdk" revision="a2c29ea7bcda0530a69ba1601f8a09366573ae19" />
+  <project path="external/mesa3d" name="platform/external/mesa3d" groups="pdk-cw-fs,pdk-fs" revision="3881e3b53fbc3c8ffe3cc2e595f89014a8dca17d" />
+  <project path="external/mime-support" name="platform/external/mime-support" groups="pdk" revision="a1cc68001cbb06588d791b62bd1777d12b2e4fcc" />
+  <project path="external/minigbm" name="platform/external/minigbm" groups="pdk" revision="55d28e73f16e7c2dca149453f21629e74a32cd9e" />
+  <project path="external/minijail" name="platform/external/minijail" groups="pdk" revision="df6974cef5359787156993cfd9530fae604f0cc4" />
+  <project path="external/mksh" name="platform/external/mksh" groups="pdk" revision="f123c9992710311a165e597895b2653169454a4e" />
+  <project path="external/ml_dtypes" name="platform/external/ml_dtypes" groups="pdk" revision="88bec105f71154043dd029f84b0894e4f0bce4e8" />
+  <project path="external/minidns" name="platform/external/minidns" groups="pdk" revision="9512820fda7c713e5e8a55349c5e5f4fe168cec2" />
+  <project path="external/mobile-data-download" name="platform/external/mobile-data-download" groups="pdk" revision="db9b110f0d59fcc70fe8f3c37230e0c4a55db3c3" />
+  <project path="external/mobly-bundled-snippets" name="platform/external/mobly-bundled-snippets" groups="pdk" revision="27a3efb08bff78adb88cd7dd08520312e1ab54b2" />
+  <project path="external/mobly-snippet-lib" name="platform/external/mobly-snippet-lib" groups="pdk" revision="fb303971db9f544baecfc33cdeae0c23065f07fd" />
+  <project path="external/mockftpserver" name="platform/external/mockftpserver" groups="pdk" revision="455cd7f2c2b34bb2a1bbd8163e4a6c4368513a2b" />
+  <project path="external/mockito" name="platform/external/mockito" groups="pdk" revision="59e6381169ef3c8c12776ff4332aea39db44983f" />
+  <project path="external/mockito-kotlin" name="platform/external/mockito-kotlin" groups="pdk" revision="050e37d11edb05bc84e2284d10a83b558ce5e7e9" />
+  <project path="external/mockwebserver" name="platform/external/mockwebserver" groups="pdk" revision="e63d64d845e3f12d5970fa66120a023aab9b23fe" />
+  <project path="external/modp_b64" name="platform/external/modp_b64" groups="pdk" revision="5dac538059455079c873d306d25e0c6c75ea3845" />
+  <project path="external/moshi" name="platform/external/moshi" groups="pdk" revision="92c83810f35abfa83313a01aa3648016f174554c" />
+  <project path="external/mp4parser" name="platform/external/mp4parser" groups="pdk" revision="5fb3a384c61d89c24954a5eac2e98ea83d4abf7c" />
+  <project path="external/MPAndroidChart" name="platform/external/MPAndroidChart" groups="pdk" revision="cdaa76f6e0cc1f4dc0e1174d8497f9694c794a32" />
+  <project path="external/mpdecimal" name="platform/external/mpdecimal" groups="pdk" revision="ed7ca08a5e74aab5f0c5a15cbc08f2364dbe69a3" />
+  <project path="external/ms-tpm-20-ref" name="platform/external/ms-tpm-20-ref" groups="pdk" revision="fb134dfd4d859f3dbd389baf2a8f4420260282c2" />
+  <project path="external/mtools" name="platform/external/mtools" groups="pdk" revision="f8b0c55d92741eae113cdf2177e49f53f0bd3fb5" />
+  <project path="external/musl" name="platform/external/musl" groups="pdk" revision="c2f20d4cea847d485c2921e289bfc30ccc28c204" />
+  <project path="external/nanohttpd" name="platform/external/nanohttpd" groups="pdk" revision="4711b67f075d8ed195ca46785b125dbea03982c3" />
+  <project path="external/nanopb-c" name="platform/external/nanopb-c" groups="pdk" revision="fda7014622702185fd18ee08062dcfe86bf88c5f" />
+  <project path="external/naver-fonts" name="platform/external/naver-fonts" groups="pdk" revision="84a4fd4c38c3fe0bed6953a8c6303efe866cdc85" />
+  <project path="external/neon_2_sse" name="platform/external/neon_2_sse" groups="pdk" revision="80a68eefdccd99baeea4880baa1b4c25f2618725" />
+  <project path="external/neven" name="platform/external/neven" groups="pdk" revision="09a3bc2b0b971b159074707c36669520a47b684f" />
+  <project path="external/newfs_msdos" name="platform/external/newfs_msdos" groups="pdk" revision="2ca2ce9e7aa62a34a1e6679bfdd63e8bbcd9b4b7" />
+  <project path="external/nist-pkits" name="platform/external/nist-pkits" groups="pdk" revision="de62530b71e1f6c1cb2b80a4675fbdd4edda0990" />
+  <project path="external/nist-sip" name="platform/external/nist-sip" groups="pdk" revision="95f225c116d2ce3f099277bbdb2dad3afc7d9050" />
+  <project path="external/nos/host/generic" name="platform/external/nos/host/generic" groups="pdk" revision="e0df3e60e684c8a4f9514c104ba8a2beb9dc4984" />
+  <project path="external/noto-fonts" name="platform/external/noto-fonts" groups="pdk" revision="0959feed720b7cbfb1de2b89eb8a6946e8ec9c1c" />
+  <project path="external/nullaway" name="platform/external/nullaway" groups="pdk" revision="727b6b18c6e5be325588c6b1fb0f2902cad077dd" />
+  <project path="external/oauth" name="platform/external/oauth" groups="pdk" revision="bb1a7bd835d7a38ea2516d2d4e5ea8b558356be7" />
+  <project path="external/obex" name="platform/external/obex" groups="pdk" revision="145f5a47fae041d4a9099c6606ebc91ba957dfe8" />
+  <project path="external/objenesis" name="platform/external/objenesis" groups="pdk" revision="1ac0815e43cb7791cc681e7de9efbd885f874f47" />
+  <project path="external/oboe" name="platform/external/oboe" groups="pdk" revision="46b6c3ef250c14b14663f7164f4fa6b6651f6048" />
+  <project path="external/obstack" name="platform/external/obstack" groups="pdk" revision="e8be27d5fe2d0fe0150fae29f8114a9ad1b67f47" />
+  <project path="external/oj-libjdwp" name="platform/external/oj-libjdwp" groups="pdk" revision="2e95b9aff285cd2c10269760b268b96adc2c2c31" />
+  <project path="external/okhttp" name="platform/external/okhttp" groups="pdk" revision="f3635b330925ff28a04dbdecc1e0854989b68275" />
+  <project path="external/okio" name="platform/external/okio" groups="pdk" revision="f1154b96d0fadc47fa196609e5e509bcdc4e59d1" />
+  <project path="external/one-true-awk" name="platform/external/one-true-awk" groups="pdk" revision="b33bb798db80a7a4c981ee6b151515b86c4497d1" />
+  <project path="external/opencensus-java" name="platform/external/opencensus-java" groups="pdk,tradefed" revision="29164d0eeeb90af9ce69b8f1905fc6ba77f58e83" />
+  <project path="external/opencl/llvm-project" name="platform/external/opencl/llvm-project" groups="pdk" revision="f69f1c4ea9571d962d2eb1150e16ce65b77baacc" />
+  <project path="external/opencl-kernel-profiler" name="platform/external/opencl-kernel-profiler" groups="pdk" revision="39e32702e627df6cd6cb287468969520fba35eee" />
+  <project path="external/OpenCL-CLHPP" name="platform/external/OpenCL-CLHPP" groups="pdk" revision="d99d42a6c3564649eabc5a4baf4daa5933cc9026" />
+  <project path="external/OpenCL-CTS" name="platform/external/OpenCL-CTS" groups="pdk" revision="3a3a68cd8e5e1cbbec108630c0bd8131ed629cae" />
+  <project path="external/OpenCL-Headers" name="platform/external/OpenCL-Headers" groups="pdk" revision="9e4d2b743f8ede35b3d269e03423b5d84922670b" />
+  <project path="external/OpenCL-ICD-Loader" name="platform/external/OpenCL-ICD-Loader" groups="pdk" revision="25435214f0205f8e1e6cb5c56b55f57b9740de00" />
+  <project path="external/OpenCSD" name="platform/external/OpenCSD" groups="pdk" revision="1e3bd40d0b39928c41585d5bb46e331a1b9f40b3" />
+  <project path="external/open-dice" name="platform/external/open-dice" groups="pdk" revision="caac216eb5443569fb4e653cdb009a8eed5c56a6" />
+  <project path="external/opentelemetry-java" name="platform/external/opentelemetry-java" groups="pdk" revision="b197e1ebbd25e7fbcb0913e6b67999fda1ca0e03" />
+  <project path="external/opentelemetry-semconv" name="platform/external/opentelemetry-semconv" groups="pdk" revision="541a8e8d945d5fbf3fa041b30873ef2c9ef14728" />
+  <project path="external/openthread" name="platform/external/openthread" groups="pdk" revision="addc827ce158ad863fe32d5f87cef36429926c38" />
+  <project path="external/openwrt-prebuilts" name="platform/external/openwrt-prebuilts" groups="pdk" clone-depth="1" revision="4d6d39731ad98e5e1b2ccfe001bf670b5b18b56f" />
+  <project path="external/openxr-sdk" name="platform/external/openxr-sdk" groups="pdk" revision="8881741c05931ae871f3159cf5470e7d8b69432d" />
+  <project path="external/opus-experimental" name="platform/external/opus-experimental" groups="pdk" revision="4c4081db19b0b488417aeafde5c842f5d46c3816" />
+  <project path="external/ot-br-posix" name="platform/external/ot-br-posix" groups="pdk" revision="d65601e6e0e3f59be03be9bf89403518b8a99582" />
+  <project path="external/ow2-asm" name="platform/external/ow2-asm" groups="pdk" revision="59543eae39add85387f552ba2025c933ffb2d261" />
+  <project path="external/owasp/java-encoder" name="platform/external/owasp/java-encoder" groups="pdk" revision="bcbb30ce4e1a3ca3d8feebbc3406381c1861922e" />
+  <project path="external/owasp/sanitizer" name="platform/external/owasp/sanitizer" groups="pdk" revision="c99b5ba49b4abda41b3cc3d4ef16275da7e69e00" />
+  <project path="external/pffft" name="platform/external/pffft" groups="pdk" revision="9bc003aef1c0c120735aeeb1098ef830c265c98c" />
+  <project path="external/pandora/mmi2grpc" name="platform/external/pandora/mmi2grpc" groups="pdk" revision="ad261ed1348aa9342461569321580180a4bdca3d" />
+  <project path="external/parameter-framework" name="platform/external/parameter-framework" groups="pdk" revision="8a7f4a95a61a3e8a4623dc05924efa8cae0ad356" />
+  <project path="external/pcre" name="platform/external/pcre" groups="pdk" revision="97c88cac89b8b7ac03bf370678877d8582e500b5" />
+  <project path="external/pciutils" name="platform/external/pciutils" groups="pdk" revision="092c480ca986d0fb6d6ed2bc4f106694c6079f6d" />
+  <project path="external/pcollections" name="platform/external/pcollections" groups="pdk" revision="338cfd722fc8f10dc917d4cb12caba0b28ffcd6d" />
+  <project path="external/pdfium" name="platform/external/pdfium" groups="pdk" revision="96926142d54713a7ef7bf49e032f9c9c4f0583c9" />
+  <project path="external/perfetto" name="platform/external/perfetto" groups="pdk,sysui-studio" revision="9f9ef477f2ab289a2ac8dfb69dc9d10014c258c7" />
+  <project path="external/perfmark" name="platform/external/perfmark" groups="pdk" revision="87caa0b827e3b5853200adb65885b66c53621cc4" />
+  <project path="external/piex" name="platform/external/piex" groups="pdk" revision="5e311a9aa1ab816c838c99971ebcaa28f646bb84" />
+  <project path="external/pigweed" name="platform/external/pigweed" groups="pdk" revision="92588361a431fb7d698b6dd6fb4f89a8f63e5766" />
+  <project path="external/pixman" name="platform/external/pixman" groups="pdk" revision="6c0be2ed6aa661a1d4015f6f2ad63cb0006edd19" />
+  <project path="external/ply" name="platform/external/ply" groups="pdk" revision="4d29bbe7abd93042ac5df7f846247d7116b6e03a" />
+  <project path="external/pogreb" name="platform/external/pogreb" groups="pdk" revision="f798a19bd62d8a720b9672df3d00251194a49074" />
+  <project path="external/private-join-and-compute" name="platform/external/private-join-and-compute" groups="pdk" revision="f262bde0610200d90934c00d647bf326e2a4a24e" />
+  <project path="external/protobuf" name="platform/external/protobuf" groups="pdk,sysui-studio" revision="f3c560cc87d31ae82ddb44a8ece76bf9fa03e6e7" />
+  <project path="external/pthreadpool" name="platform/external/pthreadpool" groups="pdk" revision="ca4de83d1bc260c5aa6be083ca7084dce5996026" />
+  <project path="external/puffin" name="platform/external/puffin" groups="pdk" revision="b869b7149904f7ef1c0fa2bb72f6152a581cc058" />
+  <project path="external/python/absl-py" name="platform/external/python/absl-py" groups="pdk" revision="2e03b2ffeff6899ef9017da5c22a328c5eede935" />
+  <project path="external/python/apitools" name="platform/external/python/apitools" groups="pdk" revision="49f50e4a99869f1fcd4f03e3eff12b24a625ee23" />
+  <project path="external/python/asn1crypto" name="platform/external/python/asn1crypto" groups="pdk" revision="0550d9a95af481db7700bf727d156d3a4bac17f6" />
+  <project path="external/python/bumble" name="platform/external/python/bumble" groups="pdk" revision="8c9a379428cc354b76355a8cd319bdebaa6d9ddc" />
+  <project path="external/python/cachetools" name="platform/external/python/cachetools" groups="pdk" revision="e7fc0ce906fa64166504aba2bd2b5ef96087f96d" />
+  <project path="external/python/cpplint" name="platform/external/python/cpplint" groups="pdk" revision="5899d56ad1ed27d197c625c655efcdb1e3ddd0bc" />
+  <project path="external/python/cpython3" name="platform/external/python/cpython3" groups="pdk" revision="cc1c117dae1d8cb55d2eafde9db82d92798bdd88" />
+  <project path="external/python/dateutil" name="platform/external/python/dateutil" groups="pdk" revision="6e0d7ffaf6277c368908e16ed2065db8aa44a5c2" />
+  <project path="external/python/enum34" name="platform/external/python/enum34" groups="vts,pdk" revision="3ba8a936b2bfeefca87d0dbffd5aa52b8e0e4471" />
+  <project path="external/python/fdt" name="platform/external/python/fdt" groups="vts,pdk" revision="db06d7cc0364585ca8f071e152f8ccd5b931ae45" />
+  <project path="external/python/google-auth-library-python" name="platform/external/python/google-auth-library-python" groups="pdk" revision="4c9fb5bd648207a906d65f06798bdb3037079f8f" />
+  <project path="external/python/google-api-python-client" name="platform/external/python/google-api-python-client" groups="vts,pdk" revision="7fc0f60acbb5584515ac50f12f8fe4d129937340" />
+  <project path="external/python/httplib2" name="platform/external/python/httplib2" groups="vts,pdk" revision="d9d5963848fc2f3e6abf5c115166ebecdcd69484" />
+  <project path="external/python/ipaddress" name="platform/external/python/ipaddress" groups="pdk" revision="5608ff3647bd32f7ffb5f812236c2e26de369de9" />
+  <project path="external/python/jinja" name="platform/external/python/jinja" groups="pdk" revision="db4425b00090bad6d41aecc08ce24252d7ffd53d" />
+  <project path="external/python/mako" name="platform/external/python/mako" groups="pdk" revision="b0e8e2239f9f6b4cee9cf42cab82391dc24f600e" />
+  <project path="external/python/markupsafe" name="platform/external/python/markupsafe" groups="pdk" revision="eda387a01ffc563c29997d3021330e0d5586194c" />
+  <project path="external/python/mobly" name="platform/external/python/mobly" groups="pdk" revision="fc095079feb22963198d658b17f6ae15a43de8d7" />
+  <project path="external/python/mypy" name="platform/external/python/mypy" groups="pdk" revision="ebe93b1a8a61f36e8074f307e13ae4323b3d6c70" />
+  <project path="external/python/mypy-extensions" name="platform/external/python/mypy-extensions" groups="pdk" revision="770c696d8f4ea84e50d5c504d10dda932a935bde" />
+  <project path="external/python/oauth2client" name="platform/external/python/oauth2client" groups="vts,pdk" revision="c384c00ed6fd0e187352c24490e5f0127981e273" />
+  <project path="external/python/parse_type" name="platform/external/python/parse_type" groups="vts,pdk" revision="4ac53e691b99a96c5578d6aa248eb05c3c53d92f" />
+  <project path="external/python/pathspec" name="platform/external/python/pathspec" groups="pdk" revision="31e0e0a7cac9ee6a45d2d90c452b08770d494a65" />
+  <project path="external/python/pexpect" name="platform/external/python/pexpect" groups="pdk" revision="7793a0b7967d4c02165cb380e7f151cc46eae2cc" />
+  <project path="external/python/pillow" name="platform/external/python/pillow" groups="pdk" revision="b89aa0bec8c0ed9f14d8bda3a391dd6f5911ea7e" />
+  <project path="external/python/portpicker" name="platform/external/python/portpicker" groups="pdk" revision="a3b72e900df94cd52632de807bcdfcc363530d7a" />
+  <project path="external/python/ptyprocess" name="platform/external/python/ptyprocess" groups="pdk" revision="1706b823e44633721e3a65b990d8d08a25a342d0" />
+  <project path="external/python/pyasn1" name="platform/external/python/pyasn1" groups="vts,pdk" revision="7ab95f3de712f8cfd17074ecf37d46f1ca96ed78" />
+  <project path="external/python/pyasn1-modules" name="platform/external/python/pyasn1-modules" groups="vts,pdk" revision="20e7057c506dd996c6a7ccf2e707afe4a34f120c" />
+  <project path="external/python/pyee" name="platform/external/python/pyee" groups="pdk" revision="bb97954e91bcd6c8ae576520c0426ecac111b4aa" />
+  <project path="external/python/pyfakefs" name="platform/external/python/pyfakefs" groups="pdk" revision="fb425ade1f96cbb1bed51732664358b1a16e90b4" />
+  <project path="external/python/pyserial" name="platform/external/python/pyserial" groups="pdk" revision="ac152926ae70e7f0be3b9e5a45913bf051fbf659" />
+  <project path="external/python/python-api-core" name="platform/external/python/python-api-core" groups="pdk" revision="cd1d00713731541162141ef6d687a0708f465800" />
+  <project path="external/python/pyyaml" name="platform/external/python/pyyaml" groups="pdk" revision="7ba369c6a287052178f8837a5b34e321bb1395af" />
+  <project path="external/python/rsa" name="platform/external/python/rsa" groups="vts,pdk" revision="b7be4df622ff5b8902da876cc39a379e569406ef" />
+  <project path="external/python/six" name="platform/external/python/six" groups="vts,pdk" revision="9ac7354f98463598c3c68ad2e4c1d0babda0018b" />
+  <project path="external/python/timeout-decorator" name="platform/external/python/timeout-decorator" groups="pdk" revision="65d850d2befb64171bdcf3e2bc8e21250666f790" />
+  <project path="external/python/typing" name="platform/external/python/typing" groups="pdk" revision="68a472ef45327f7df91fec337a84fbcb92d2150b" />
+  <project path="external/python/typing_extensions" name="platform/external/python/typing_extensions" groups="pdk" revision="55f7c783fd9b360f3415f984677725d1ecb5d019" />
+  <project path="external/python/uritemplates" name="platform/external/python/uritemplates" groups="vts,pdk" revision="96e6d8ef01a304e6c13d7a21408b60075c26bc2c" />
+  <project path="external/python/watchdog" name="platform/external/python/watchdog" groups="pdk" revision="eae87479577b130612e49d8512b9ad47ccb69d2d" />
+  <project path="external/qdl" name="platform/external/qdl" groups="pdk" revision="9cfd69cec3556dba68eb40641bd39dd136c7e70b" />
+  <project path="external/qpdf" name="platform/external/qpdf" groups="pdk" revision="7ac04754142626c6175712ce59f2545c2b447f1b" />
+  <project path="external/rappor" name="platform/external/rappor" groups="pdk" revision="4d7137dc7bf581715892c7ecb0792df29670353b" />
+  <project path="external/regex-re2" name="platform/external/regex-re2" groups="pdk" revision="91e4883e5e8e6ecf3bf0008cd7f709dec04fc061" />
+  <project path="external/replicaisland" name="platform/external/replicaisland" groups="pdk" revision="f6c12d11bb16ef7e64c5928897fc1289deaf14c5" />
+  <project path="external/rmi4utils" name="platform/external/rmi4utils" groups="pdk" revision="714b9632159d68076485e65436467ee96a08be71" />
+  <project path="external/robolectric" name="platform/external/robolectric" groups="pdk-cw-fs,pdk-fs,sysui-studio" revision="e8b447c0b0e380f9bdeddac4cb16353fef1efa6d" />
+  <project path="external/roboto-flex-fonts" name="platform/external/roboto-flex-fonts" groups="pdk" revision="458ec4e262a822f055206ae4630fd0cb7fab9ea9" />
+  <project path="external/roboto-fonts" name="platform/external/roboto-fonts" groups="pdk" revision="eae1f30075e6817d7ac9d90122ceeb5aa4c10bcf" />
+  <project path="external/roboto-mono" name="platform/external/roboto-mono" groups="pdk" revision="2e0583ccd4690530d3c87a659e430336c99423b3" />
+  <project path="external/rootdev" name="platform/external/rootdev" groups="pdk" revision="489e2be8d62dc15b21d2d1f3501d61dcb70f2c52" />
+  <project path="external/rnnoise" name="platform/external/rnnoise" groups="pdk" revision="1295d6828459cc82c3c29cc5d7d297215250a74b" />
+  <project path="external/rust/android-crates-io" name="platform/external/rust/android-crates-io" groups="pdk" revision="c364c9c79ebd6ab6a82de3af4175ee0a1528649f" />
+  <project path="external/rust/crabbyavif" name="platform/external/rust/crabbyavif" groups="pdk" revision="f37f0f56b303ba48f61a4b80b37e8155b704c56c" />
+  <project path="external/rust/crates/openssl" name="platform/external/rust/crates/openssl" groups="pdk" revision="2b2c86291489e6c5946563dbd19452592c66ffc7" />
+  <project path="external/rust/crates/v4l2r" name="platform/external/rust/crates/v4l2r" groups="pdk" revision="1670f5100e43856b646370b81354bc7d63d448d3" />
+  <project path="external/rust/beto-rust" name="platform/external/rust/beto-rust" groups="pdk" revision="4255af62ca5f4ce5268f5913932973e57240136e" />
+  <project path="external/rust/cros-libva" name="platform/external/rust/cros-libva" groups="pdk" revision="5cec95c465ed37f31585859796b6007750a2f715" />
+  <project path="external/rust/cxx" name="platform/external/rust/cxx" groups="pdk" revision="9fec1355ad8d0dce900088c32a3e3fad6e39c5e7" />
+  <project path="external/rust/autocxx" name="platform/external/rust/autocxx" groups="pdk" revision="07cee73ed86e736981a806f6d1354935963e1529" />
+  <project path="external/rust/ninja-to-soong" name="platform/external/rust/ninja-to-soong" groups="pdk" revision="aa26eef248e0be5a8bfa4aec894a15b659c9f280" />
+  <project path="external/rust/pica" name="platform/external/rust/pica" groups="pdk" revision="2dacdcd365868ab576a8afcd473c96789c762266" />
+  <project path="external/rust/rutabaga_gfx" name="platform/external/rust/rutabaga_gfx" groups="pdk" revision="4e713442fddcb2dd293d27ba3256862ebd9ef566" />
+  <project path="external/ruy" name="platform/external/ruy" groups="pdk" revision="fd05f89e0b814f16a666f0ccfe5c12791bd9c46a" />
+  <project path="external/s2-geometry-library-java" name="platform/external/s2-geometry-library-java" groups="pdk" revision="a10958a1b10a93535328702c53a18df70dc6d188" />
+  <project path="external/sandboxed-api" name="platform/external/sandboxed-api" groups="pdk" revision="867a934a23852f1020cf5aace19646ea33b37a18" />
+  <project path="external/scapy" name="platform/external/scapy" groups="pdk-fs,pdk-cw-tvc" revision="819368867d221b2e37b21ea94da5bf6e50a606d2" />
+  <project path="external/scrypt" name="platform/external/scrypt" groups="pdk" revision="958140511cebc42a79e9eec852a4f7dfa2bd2755" />
+  <project path="external/scudo" name="platform/external/scudo" groups="pdk" revision="b2035bc568891c87d417860dc6e4e9b2e0c9dbc5" />
+  <project path="external/sdk-platform-java" name="platform/external/sdk-platform-java" groups="pdk,tradefed" revision="28bbeea58ad1f3bc020c57ef92b0993d261ddc26" />
+  <project path="external/sdv/vsomeip" name="platform/external/sdv/vsomeip" groups="pdk" revision="a7e2cc68e3f50a870efc2fcc85a5766bbbc1de1a" />
+  <project path="external/seccomp-tests" name="platform/external/seccomp-tests" groups="pdk" revision="47a2844676ba1ef247aef2ab4faf4fbeed7bd227" />
+  <project path="external/selenium" name="platform/external/selenium" groups="pdk" revision="d6c73c3bd48a2ff67d2c324f201714c41ec85327" />
+  <project path="external/selinux" name="platform/external/selinux" groups="pdk" revision="f43d51bda8d1d2e81b20af3d7cf0feb768d57d9f" />
+  <project path="external/setfilters" name="platform/external/setfilters" groups="pdk" revision="b9367f25e284128488eca479434663ee1376f821" />
+  <project path="external/setupcompat" name="platform/external/setupcompat" groups="pdk,sysui-studio" revision="673edd32085498298d03333c04cbfa97b6e74bdc" />
+  <project path="external/setupdesign" name="platform/external/setupdesign" groups="pdk,sysui-studio" revision="330fdb9e27fd0c4fa89bc81239560faca2ca239e" />
+  <project path="external/sg3_utils" name="platform/external/sg3_utils" groups="pdk" revision="83bbff8f39afc2607e0eab885be63728f52da95e" />
+  <project path="external/shaderc/spirv-headers" name="platform/external/shaderc/spirv-headers" groups="pdk" revision="26c374cbb481bb1d063a205e65cdfee92bdbbd64" />
+  <project path="external/shflags" name="platform/external/shflags" groups="pdk" revision="170b4bcb6ca935345060104c683d8d1a5fa7faf1" />
+  <project path="external/skia" name="platform/external/skia" groups="pdk,qcom_msm8x26" revision="20843427db25ca69aac5f8b1e72c99e16194c500" />
+  <project path="external/sl4a" name="platform/external/sl4a" groups="pdk" revision="d9d60e1215a4540bd1321081ef5336212f8fa576" />
+  <project path="external/slf4j" name="platform/external/slf4j" groups="pdk" revision="b1aaac93aada82967462626a68f0dc9b9640b67f" />
+  <project path="external/smack" name="platform/external/smack" groups="pdk" revision="d9bb6ec4f9b288dda8adf4cbfd16afc026c7307a" />
+  <project path="external/snakeyaml" name="platform/external/snakeyaml" groups="pdk" revision="629862ff4a73e7656df0ae02ae0cd24fabf603ae" />
+  <project path="external/python/snippet-uiautomator" name="platform/external/python/snippet-uiautomator" groups="pdk" revision="d886ee6abf304b737c4d1beb8a4cd237dbbc7d81" />
+  <project path="external/sonic" name="platform/external/sonic" groups="pdk" revision="f7151af6ae546bcc654e39062bdc8647ab1f94e0" />
+  <project path="external/sonivox" name="platform/external/sonivox" groups="pdk" revision="dd455b182f262c36ef64764ae20d55230c8efa13" />
+  <project path="external/speex" name="platform/external/speex" groups="pdk" revision="db61b926b735b78cf0898a09deff8580acd8bc4c" />
+  <project path="external/sqlite" name="platform/external/sqlite" groups="pdk" revision="649ba08387dae96d9619da59c9b995516bc13f36" />
+  <project path="external/spdx-tools" name="platform/external/spdx-tools" groups="pdk" revision="613c88a0e24ddc5d1888278c89404f39b59bca8d" />
+  <project path="external/squashfs-tools" name="platform/external/squashfs-tools" groups="pdk" revision="0f1afb009e699504301b3c670fe00a679c5192ad" />
+  <project path="external/starlark-go" name="platform/external/starlark-go" groups="pdk" revision="00179a949a9669fb4ca92971a1459e0d9b88d141" />
+  <project path="external/stg" name="platform/external/stg" groups="pdk" revision="b8abd5e8e7a0c918c5c3f44c31afad1348dab05a" />
+  <project path="external/strace" name="platform/external/strace" groups="pdk" revision="875391873ca65b09d575a05e860079c5aceb8952" />
+  <project path="external/stressapptest" name="platform/external/stressapptest" groups="pdk" revision="2bae589a29b8fb2e6c089bf61c1b60f6d142e88f" />
+  <project path="external/subsampling-scale-image-view" name="platform/external/subsampling-scale-image-view" groups="pdk" clone-depth="1" revision="554c2e6c033271726c34610065a94df891ac3316" />
+  <project path="external/swiftshader" name="platform/external/swiftshader" groups="pdk" revision="f9352b434124feae657abb9bd59ff81223ece1ef" />
+  <project path="external/SPIRV-Headers" name="platform/external/SPIRV-Headers" groups="pdk" revision="cc0661698981a2fd9c7ed1b9044d27a5d4449025" />
+  <project path="external/SPIRV-Tools" name="platform/external/SPIRV-Tools" groups="pdk" revision="7b620acc91406302f859a63132a2a55db9fea1cf" />
+  <project path="external/tagsoup" name="platform/external/tagsoup" groups="pdk" revision="2f796dab146419542a7d44da9035bb3853fd6361" />
+  <project path="external/tcpdump" name="platform/external/tcpdump" groups="pdk" revision="52fd7d39dea15ca617661d40512b224409de5def" />
+  <project path="external/tensorflow" name="platform/external/tensorflow" groups="pdk" revision="d5964c842eb18e052c10398a5fbd6eedb75004b8" />
+  <project path="external/TestParameterInjector" name="platform/external/TestParameterInjector" groups="pdk" revision="485531c691d10a10940c42be3e9fff2512b8f166" />
+  <project path="external/testng" name="platform/external/testng" groups="pdk" revision="09146f4eadc469dcd62f494d5c963ab6d7ad112f" />
+  <project path="external/tflite-support" name="platform/external/tflite-support" groups="pdk" revision="2e5ed9196accb3f6d8826a9487aa7e051f8c53de" />
+  <project path="external/threetenbp" name="platform/external/threetenbp" groups="pdk,tradefed" revision="f49c2132f4044fcfb457e21041ba815a3b0ff7f1" />
+  <project path="external/timezone-boundary-builder" name="platform/external/timezone-boundary-builder" groups="pdk" clone-depth="2" revision="86284cfe68ebab261692721616501b8d890e541a" />
+  <project path="external/tink" name="platform/external/tink" groups="pdk" revision="1c34e82ce9d2fd1aea33bf7302fbb819a3f505ad" />
+  <project path="external/tink-java" name="platform/external/tink-java" groups="pdk" revision="08a83e3a0383817ed4e004fbf68aa3f9962c443a" />
+  <project path="external/tinyalsa" name="platform/external/tinyalsa" groups="pdk" revision="2aaa9a2d35a171745732aefa5347406956b2b7d6" />
+  <project path="external/tinyalsa_new" name="platform/external/tinyalsa_new" groups="pdk" revision="23f505e9e9550524a21b6188850a2bdafd0a6117" />
+  <project path="external/tinycompress" name="platform/external/tinycompress" groups="pdk" revision="9f5dceeed27e086bb2b517f4ad4f355a56add51a" />
+  <project path="external/tinyxml2" name="platform/external/tinyxml2" groups="pdk" revision="b36bcc562b3388f9df6aa70a85f9ef8b183f90ab" />
+  <project path="external/toolchain-utils" name="platform/external/toolchain-utils" groups="pdk-arsp-ag-sot,pdk-arsp-common" revision="cb2d2723e59b7c67aa658e324233d56ab75928b4" />
+  <project path="external/toybox" name="platform/external/toybox" groups="pdk" revision="9e75892058ab92e7bf0fa546d1ed31999564fe3c" />
+  <project path="external/tpm2-tss" name="platform/external/tpm2-tss" groups="pdk" revision="3b8b4cf06fdcfbd4c2d091ff74c77f41e97c289e" />
+  <project path="external/trace-cmd" name="platform/external/trace-cmd" groups="pdk" revision="29f518940717cc6c52ef4aaac2f63faf6c5082f9" />
+  <project path="external/tremolo" name="platform/external/tremolo" groups="pdk" revision="6b3aff135dcfda6360452c1fdfeb78f776b413e1" />
+  <project path="external/trusty/arm-trusted-firmware" name="trusty/external/trusted-firmware-a" groups="trusty,pdk" revision="3ee22d5ea29b66be6153f4ca48dec2af3351a76b" />
+  <project path="external/trusty/bootloader" name="trusty/external/trusty" groups="trusty,pdk" revision="b3a919c33aae46226d4ce478a5cc4b0c08085139" />
+  <project path="external/trusty/headers" name="trusty/external/headers" groups="trusty,pdk" revision="adbfb1d942a19974bb5418cd12147eccb5d51138" />
+  <project path="external/trusty/lk" name="trusty/lk/common" groups="trusty,pdk" revision="88d7c8506ad3ef8fc8d80f82fd6259916728e67e" />
+  <project path="external/trusty/musl" name="trusty/external/musl" groups="trusty,pdk" revision="5f7affbaad513d70c071d49c3be1efc71033e6f7" />
+  <project path="external/truth" name="platform/external/truth" groups="pdk" revision="35489e611108f07d6c59ea149e9a4e502c2b6e90" />
+  <project path="external/turbine" name="platform/external/turbine" groups="pdk" revision="a776af87a6958e31695319e1274386e37e72fefb" />
+  <project path="external/ublksrv" name="platform/external/ublksrv" groups="pdk" revision="c6c53f309346aa1436d581244a8061e5d5c6c20a" />
+  <project path="external/unicode" name="platform/external/unicode" groups="pdk" revision="c90596614b74c2c0f00fec3c70425857b9a0b557" />
+  <project path="external/usb-ids" name="platform/external/usb-ids" groups="pdk" revision="c69b20f6f7081fa88fd7cabf15fcfbd9d10b35fd" />
+  <project path="external/uwb" name="platform/external/uwb" groups="pdk" revision="3f12770ae3933ff040d024e3d3aa9918fcc115bb" />
+  <project path="external/v4l2_codec2" name="platform/external/v4l2_codec2" groups="pdk" revision="3eabef81d95df571c075a6007e56d41e1bcc4f86" />
+  <project path="external/v4l-utils" name="platform/external/v4l-utils" groups="pdk" revision="acd456fbf1c3c2800781e4fdaae7055c0c8e7b5a" />
+  <project path="external/vboot_reference" name="platform/external/vboot_reference" groups="pdk" revision="cce9e5c3d20b167e5d87d663281cc6511da3411b" />
+  <project path="external/virtio-media" name="platform/external/virtio-media" groups="pdk" revision="b289cb944e16501ae5a1a0d45ca2c4b45fb42cbe" />
+  <project path="external/vixl" name="platform/external/vixl" groups="pdk" revision="c449a7e1b6be2dabf93b58f37faa12117ee8a3ca" />
+  <project path="external/vkoverhead" name="platform/external/vkoverhead" groups="pdk" revision="deb934577393459f1c36e945059a16cbccee52cc" />
+  <project path="external/vogar" name="platform/external/vogar" groups="pdk" revision="10ab0dcf5e220c024b929d2c09fda09dd635aa24" />
+  <project path="external/volley" name="platform/external/volley" groups="pdk" revision="c6aa5225d163d29057db2f6a30dc52f743879d3d" />
+  <project path="external/vulkan-headers" name="platform/external/vulkan-headers" groups="pdk" revision="c855fcd7da025617a7b9380723758b867f5a629b" />
+  <project path="external/vulkan-profiles" name="platform/external/vulkan-profiles" groups="pdk" revision="2a81a05a97cbcc6777f26f0bf0f128617dc2d57c" />
+  <project path="external/vulkan-shader-profiler" name="platform/external/vulkan-shader-profiler" groups="pdk" revision="ebe9a38a308248c4ca4af880a34a751ebc0ea775" />
+  <project path="external/vulkan-utility-libraries" name="platform/external/vulkan-utility-libraries" groups="pdk" revision="ff54b6bb2fab8c7ada6a39efa9133ac791c6fb50" />
+  <project path="external/vulkan-validation-layers" name="platform/external/vulkan-validation-layers" groups="pdk" revision="a44cfdb536adba661a83d03e6e38b0cc4d0805e3" />
+  <project path="external/walt" name="platform/external/walt" groups="pdk" revision="b825fedf65997edb5194583c274e477b1ce91488" />
+  <project path="external/wayland" name="platform/external/wayland" groups="pdk" revision="591bd295dcd97362b58c4f6ee72d910761a49da9" />
+  <project path="external/wayland-protocols" name="platform/external/wayland-protocols" groups="pdk" revision="6740830da43afc7e71dec8ce27f90db0b969d4a9" />
+  <project path="external/webp" name="platform/external/webp" groups="pdk,qcom_msm8x26" revision="d60331d3c9932352f853dfbf3a49e5d4af44e408" />
+  <project path="external/webrtc" name="platform/external/webrtc" groups="pdk" revision="a2e89a6c081e5160a70ded158f1aaf3db32b28a6" />
+  <project path="external/wireless-regdb" name="platform/external/wireless-regdb" groups="pdk" revision="5dde21763e59c596f5a35389c7ccb941aac34f77" />
+  <project path="external/wpa_supplicant_8" name="platform/external/wpa_supplicant_8" groups="pdk" revision="8b896aedfa40e5edda73cf2c2a070c93191fbb58" />
+  <project path="external/wmediumd" name="platform/external/wmediumd" groups="pdk" revision="a6e6a7f52a99988d6fc0dcb9e1c53898ed20ac0c" />
+  <project path="external/wuffs-mirror-release-c" name="platform/external/wuffs-mirror-release-c" groups="pdk,qcom_msm8x26" revision="11c7df296d76dc00991111c1aebd9dfb48b8812e" />
+  <project path="external/wycheproof" name="platform/external/wycheproof" groups="pdk" revision="6f1ab7d74c8547bde121319ff0b15a20f98b4c6f" />
+  <project path="external/xmp_toolkit" name="platform/external/xmp_toolkit" groups="pdk" revision="b2b4b27bcc9fb87c8cbf1953b0e477def2a3d2d1" />
+  <project path="external/XMP-Toolkit-SDK" name="platform/external/XMP-Toolkit-SDK" groups="pdk" revision="956fb9a363b1ad14f90422373bd6c1f5d3611f90" />
+  <project path="external/xz-embedded" name="platform/external/xz-embedded" groups="pdk" revision="728f28b8172a8506916563e77c8e44085d92d1bb" />
+  <project path="external/xz-java" name="platform/external/xz-java" groups="pdk" revision="10b3f970acf8c1159623db0b173bae2bff7ac6de" />
+  <project path="external/XNNPACK" name="platform/external/XNNPACK" groups="pdk" revision="ec5a5e8e38e4907e194d3e49b049ae1d6f68fdaf" />
+  <project path="external/yapf" name="platform/external/yapf" groups="vts,projectarch,pdk" revision="32f824970cc6283c650e0132712b462c409507b5" />
+  <project path="external/zlib" name="platform/external/zlib" groups="pdk" revision="e0436b83e21fce225a50a4c1327be6f7261d1076" />
+  <project path="external/zopfli" name="platform/external/zopfli" groups="pdk" revision="4a01aa08fd098a7ed7b215d1a394f1884039d7e4" />
+  <project path="external/zstd" name="platform/external/zstd" groups="pdk" revision="cd6bd429f88698f44d36661a4807bb048ae4f600" />
+  <project path="external/zucchini" name="platform/external/zucchini" groups="pdk" revision="e256025d9d9c906caba814fd7b99a311ac8b8ec1" />
+  <project path="external/zxing" name="platform/external/zxing" groups="pdk" revision="e4ac4add3dec52f742b27d457155755100c3053b" />
+  <project path="frameworks/av" name="platform/frameworks/av" groups="pdk,sysui-studio" revision="358ba8a2ab5cfa9316d24bce62fe5f3fd42dc50e" />
+  <project path="frameworks/base" name="platform/frameworks/base" groups="pdk-cw-fs,pdk-fs,sysui-studio" revision="008444ab4b0b846a884dcbe6de97d8d5cd4e7451" />
+  <project path="frameworks/compile/libbcc" name="platform/frameworks/compile/libbcc" groups="pdk" revision="20cbe7934d5e2890a391606a7e49285f7ba40090" />
+  <project path="frameworks/compile/mclinker" name="platform/frameworks/compile/mclinker" groups="pdk" revision="22f2506e585270da53cb910f6fda92395f6550c1" />
+  <project path="frameworks/compile/slang" name="platform/frameworks/compile/slang" groups="pdk" revision="4080160ebeff7fef5d5ce7062b571830c8cc937e" />
+  <project path="frameworks/ex" name="platform/frameworks/ex" groups="pdk-cw-fs,pdk-fs" revision="1efab5b328706ec2152bb540cdddde20e7857cdc" />
+  <project path="frameworks/hardware/interfaces" name="platform/frameworks/hardware/interfaces" groups="pdk,sysui-studio" revision="f9772f4e8b423336e77f55500bb130640aa7fcdf" />
+  <project path="frameworks/layoutlib" name="platform/frameworks/layoutlib" groups="pdk-cw-fs,pdk-fs" revision="88996f020831f0d12f02c1f8189d1146742307e3" />
+  <project path="frameworks/libs/binary_translation" name="platform/frameworks/libs/binary_translation" groups="pdk" revision="863b583dc91e18497448d6f33dd949488b484dd7" />
+  <project path="frameworks/libs/systemui" name="platform/frameworks/libs/systemui" groups="pdk-cw-fs,pdk-fs,sysui-studio" revision="0299634ef3abacd2110085a93bbd5ae8752c3950" />
+  <project path="frameworks/libs/modules-utils" name="platform/frameworks/libs/modules-utils" groups="pdk-cw-fs,pdk-fs,sysui-studio" revision="3c5df8f02ce31a854d26d14b10c7674c57be1535" />
+  <project path="frameworks/libs/native_bridge_support" name="platform/frameworks/libs/native_bridge_support" groups="pdk" revision="e84e7dea6d9bc61758bf14d26d4814bb4fa76600" />
+  <project path="frameworks/libs/service_entitlement" name="platform/frameworks/libs/service_entitlement" groups="pdk" revision="c4b4d24e474276ab126664c0a4d13b723f4faea2" />
+  <project path="frameworks/libs/gsma_services" name="platform/frameworks/libs/gsma_services" groups="pdk" revision="e7002be021df5339a3c9316b4e3a39c9c5629167" />
+  <project path="frameworks/minikin" name="platform/frameworks/minikin" groups="pdk-cw-fs,pdk-fs" revision="7f90b6efbcae9be2f1d04177bbfcb7cd901b9a74" />
+  <project path="frameworks/multidex" name="platform/frameworks/multidex" groups="pdk-cw-fs,pdk-fs" revision="5d0f52831fc7de91d1b74aa737e748e740338a9e" />
+  <project path="frameworks/native" name="platform/frameworks/native" groups="pdk,sysui-studio" revision="593e3052380a5890d9c5fcefcda1e7275f6a2c01" />
+  <project path="frameworks/opt/bitmap" name="platform/frameworks/opt/bitmap" groups="pdk-fs" revision="958affd2e0b70e659f5e5a32157e0ba3b7b558c1" />
+  <project path="frameworks/opt/calendar" name="platform/frameworks/opt/calendar" groups="pdk-cw-fs,pdk-fs" revision="05dcdbfcff3e74a73b7047f3f90c625e41392481" />
+  <project path="frameworks/opt/car/services" name="platform/frameworks/opt/car/services" groups="pdk-cw-fs,pdk-fs" revision="121ed6bcdcda5eea24fd6c3cc8f8828f1aaa08e1" />
+  <project path="frameworks/opt/car/setupwizard" name="platform/frameworks/opt/car/setupwizard" groups="pdk" revision="3ad0b7dde25e3ff6e779b8476df06681aee301ad" />
+  <project path="frameworks/opt/chips" name="platform/frameworks/opt/chips" groups="pdk-cw-fs,pdk-fs" revision="befdaa888d566a19fc8889b23a5391b413462e88" />
+  <project path="frameworks/opt/colorpicker" name="platform/frameworks/opt/colorpicker" groups="pdk-cw-fs,pdk-fs" revision="65e590bde62a52408acd6c8ccbc7a7fe438fba9c" />
+  <project path="frameworks/opt/localepicker" name="platform/frameworks/opt/localepicker" groups="pdk-arsp-ag-sot,pdk-arsp-common" revision="c0fcacc99dbf7b6004140b809d61ffd4c383804b" />
+  <project path="frameworks/opt/net/ims" name="platform/frameworks/opt/net/ims" groups="frameworks_ims,pdk-cw-fs,pdk-fs" revision="88d87ac4550fda88e3e623f612ce771fb31e66be" />
+  <project path="frameworks/opt/net/voip" name="platform/frameworks/opt/net/voip" groups="pdk-cw-fs,pdk-fs" revision="88b67725459e2f688352d86d9076639440727021" />
+  <project path="frameworks/opt/net/wifi" name="platform/frameworks/opt/net/wifi" groups="pdk,sysui-studio" revision="d2c206d1d0861305ab584b4a5e9e4ecccc0d2a0d" />
+  <project path="frameworks/opt/photoviewer" name="platform/frameworks/opt/photoviewer" groups="pdk-cw-fs,pdk-fs" revision="394bacbf6b9d4914666314fed71979be75e4aa51" />
+  <project path="frameworks/opt/setupwizard" name="platform/frameworks/opt/setupwizard" groups="pdk-cw-fs,pdk-fs" revision="776f9d8f9e72df725d7059c03e7270b0132c39d7" />
+  <project path="frameworks/opt/telephony" name="platform/frameworks/opt/telephony" groups="pdk,sysui-studio" revision="72e656bf564420695ed9cd334f581cb17b0c1cdd" />
+  <project path="frameworks/opt/timezonepicker" name="platform/frameworks/opt/timezonepicker" groups="pdk-cw-fs,pdk-fs" revision="f769c254174207349624f9eef0569afba1591117" />
+  <project path="frameworks/opt/tv/tvsystem" name="platform/frameworks/opt/tv/tvsystem" groups="pdk-cw-fs,pdk-fs" revision="5cf54a238ef73bbafbf40825d16747a98eb6b228" />
+  <project path="frameworks/opt/vcard" name="platform/frameworks/opt/vcard" groups="pdk-cw-fs,pdk-fs" revision="03da45eba34a90ad59b4d6a807e7d0ba658f089a" />
+  <project path="frameworks/proto_logging" name="platform/frameworks/proto_logging" groups="pdk-cw-fs,pdk-fs,sysui-studio" revision="ba3dc0b9e5161d90ae864fff020ce3f3f5da36b8" />
+  <project path="frameworks/rs" name="platform/frameworks/rs" groups="pdk" revision="8d2d70378f91673bac157391e32151734858561a" />
+  <project path="frameworks/wilhelm" name="platform/frameworks/wilhelm" groups="pdk-cw-fs,pdk-fs" revision="70738feb68fd7e9b2f75ddc99dc4371cd823d919" />
+  <project path="hardware/broadcom/libbt" name="platform/hardware/broadcom/libbt" groups="pdk" revision="685ae388aa5338fc215c5307e1d0b49adf799ce2" />
+  <project path="hardware/broadcom/wlan" name="platform/hardware/broadcom/wlan" groups="pdk,broadcom_wlan" revision="01f6e45fd3060eeba59018f49d8a23bebfa16b52" />
+  <project path="hardware/google/apf" name="platform/hardware/google/apf" groups="pdk" revision="23df5c5b9013be2fe08a40a3981a202d4cd037fd" />
+  <project path="hardware/google/av" name="platform/hardware/google/av" groups="pdk" revision="c3e41f48fb8ead684794e445b6b3a1ddb4b07ef3" />
+  <project path="hardware/google/camera" name="platform/hardware/google/camera" groups="pdk" revision="dee6c6743d086aa9b660b053b4f19dd6e45e083c" />
+  <project path="hardware/google/gfxstream" name="platform/hardware/google/gfxstream" groups="pdk" revision="84e9068946c804d3424dd0ddb4e1e211f7c19183" />
+  <project path="hardware/google/interfaces" name="platform/hardware/google/interfaces" groups="pdk,sysui-studio" revision="15ddbf788857d8e06fcd8234492a66ae7fc355ae" />
+  <project path="hardware/interfaces" name="platform/hardware/interfaces" groups="pdk,sysui-studio" revision="ad6c3f901a7d9bcd7129c59c6b2bd59348c8e356" />
+  <project path="hardware/invensense" name="platform/hardware/invensense" groups="invensense,pdk" revision="02424279a734a0cb64681cf11d5208a917662433" />
+  <project path="hardware/libhardware" name="platform/hardware/libhardware" groups="pdk" revision="702e817de0374fffa5ba6d5edf4a6389cbe54d59" />
+  <project path="hardware/libhardware_legacy" name="platform/hardware/libhardware_legacy" groups="pdk" revision="767b96ffffc6da512e1e05cdba5cda3387c8a85c" />
+  <project path="hardware/nxp/keymint" name="platform/hardware/nxp/keymint" groups="pdk" revision="f5191405c107f8f886b305d87fa8d5d049343690" />
+  <project path="hardware/nxp/nfc" name="platform/hardware/nxp/nfc" groups="pdk" revision="63cbd2952157ad5dca70aacc43d13233b5f040a5" />
+  <project path="hardware/nxp/nxp_mcu_loader" name="platform/hardware/nxp/nxp_mcu_loader" groups="pdk" revision="a8746a8621144e67d808acb6517a0e021bf851ff" />
+  <project path="hardware/nxp/uwb" name="platform/hardware/nxp/uwb" groups="pdk-arsp-ag-sot,pdk-arsp-common" revision="53fbdd2be830eceee51db144d98a4a2efc9649a1" />
+  <project path="hardware/nxp/secure_element" name="platform/hardware/nxp/secure_element" groups="pdk" revision="7f609b3dbd08e6770133b4f6f5218492c8a999bb" />
+  <project path="hardware/nxp/weaver" name="platform/hardware/nxp/weaver" groups="pdk" revision="e5030f1eb461ec616345db13077c6f615f9fd813" />
+  <project path="hardware/qcom/wlan" name="platform/hardware/qcom/wlan" groups="qcom_wlan,pdk-qcom" revision="d505c0672c66e93a7b4fd8ba2c273a0e850c261b" />
+  <project path="hardware/ril" name="platform/hardware/ril" groups="pdk" revision="712e0f3c87f1d42236ae629e86081433d8d1d8a4" />
+  <project path="hardware/st/nfc" name="platform/hardware/st/nfc" groups="pdk" revision="4a1eb6d8a5b31a464c484e55a726b2426f2839e7" />
+  <project path="hardware/st/secure_element" name="platform/hardware/st/secure_element" groups="pdk" revision="a465a3bb3f148371d6b8d83c08b25c0da6cd3760" />
+  <project path="hardware/st/secure_element2" name="platform/hardware/st/secure_element2" groups="pdk" revision="1eabb376e9b2b29bf08dea01ca7150869bcfc5c9" />
+  <project path="hardware/samsung/nfc" name="platform/hardware/samsung/nfc" groups="pdk" revision="493fc8ae26d9ad3e6ae7619db7daa1f67b0d2809" />
+  <project path="hardware/sdv/interfaces" name="platform/hardware/sdv/interfaces" groups="swcar,pdk" revision="9a3f75cd8edd45f6e7d8a83051f6c2759cbe5412" />
+  <project path="hardware/synaptics/wlan" name="platform/hardware/synaptics/wlan" groups="pdk" revision="e156094a4b63add5feb662efe1c66b87e102d2a7" />
+  <project path="hardware/telink/atv/refDesignRcu" name="platform/hardware/telink/atv/refDesignRcu" groups="pdk" revision="8b2638afb82790baf7ea8149b762df2ce7c8a0b2" />
+  <project path="hardware/ti/am57x" name="platform/hardware/ti/am57x" groups="pdk" revision="051ca1565ae8fb7e8e23f0dbcd94460f5a9ad522" />
+  <project path="kernel/configs" name="kernel/configs" groups="vts,pdk" revision="0fa04baabcdbb9583a8441936679932a81b325de" />
+  <project path="kernel/prebuilts/6.1/arm64" name="kernel/prebuilts/6.1/arm64" groups="pdk" clone-depth="1" revision="358fbc8abcec4fe20e72e9e4cce049e5d2859810" />
+  <project path="kernel/prebuilts/6.1/x86_64" name="kernel/prebuilts/6.1/x86-64" groups="pdk" clone-depth="1" revision="b7aa55f71f420e076bfef2d356a3516858cd7382" />
+  <project path="kernel/prebuilts/6.6/arm64" name="kernel/prebuilts/6.6/arm64" groups="pdk" clone-depth="1" revision="ab8f0d0e06117799bbc9a4df69f180d08f3c9565" />
+  <project path="kernel/prebuilts/6.6/x86_64" name="kernel/prebuilts/6.6/x86-64" groups="pdk" clone-depth="1" revision="353cc86685deb5607d50c4a9d38ec71b09402326" />
+  <project path="kernel/prebuilts/6.12/arm64" name="kernel/prebuilts/6.12/arm64" groups="pdk" clone-depth="1" revision="2f9157ee30383c0296faadbc601121d4f8e53222" />
+  <project path="kernel/prebuilts/6.12/x86_64" name="kernel/prebuilts/6.12/x86-64" groups="pdk" clone-depth="1" revision="d3d9c0a78d62df2e427f0d0a11176714cc9cbc02" />
+  <project path="kernel/prebuilts/6.18/arm64" name="kernel/prebuilts/6.18/arm64" groups="pdk" clone-depth="1" revision="087afaa0a51179488ead58aa4df8b0548232c602" />
+  <project path="kernel/prebuilts/6.18/x86_64" name="kernel/prebuilts/6.18/x86-64" groups="pdk" clone-depth="1" revision="e694ad86c7bab00bede0d7414af2fdb6a2cd4958" />
+  <project path="kernel/prebuilts/mainline/arm64" name="kernel/prebuilts/mainline/arm64" groups="pdk" clone-depth="1" revision="49cdfc22db6be7a55ae951e522d5ecadf6293a90" />
+  <project path="kernel/prebuilts/mainline/x86_64" name="kernel/prebuilts/mainline/x86-64" groups="pdk" clone-depth="1" revision="51a4241eb8c63ce034bfcd798d8dff8eaa8325d0" />
+  <project path="kernel/prebuilts/common-modules/trusty/6.6/arm64" name="kernel/prebuilts/common-modules/trusty/6.6/arm64" groups="pdk" clone-depth="1" revision="52d7e48c8b413e4b686f53a664070e650ee147c3" />
+  <project path="kernel/prebuilts/common-modules/trusty/6.12/arm64" name="kernel/prebuilts/common-modules/trusty/6.12/arm64" groups="pdk" clone-depth="1" revision="fbe0948293b5d99e759ee6bc0ccfed9d3d30250a" />
+  <project path="kernel/prebuilts/common-modules/trusty/6.18/arm64" name="kernel/prebuilts/common-modules/trusty/6.18/arm64" groups="pdk" clone-depth="1" revision="7c3aeb1d4029c0ec1f8ab267ea04ee027550e339" />
+  <project path="kernel/prebuilts/common-modules/virtual-device/6.1/arm64" name="kernel/prebuilts/common-modules/virtual-device/6.1/arm64" groups="pdk" clone-depth="1" revision="7e47b3e97a9010dc27ff16b21c1561f3b21a97a0" />
+  <project path="kernel/prebuilts/common-modules/virtual-device/6.1/x86-64" name="kernel/prebuilts/common-modules/virtual-device/6.1/x86-64" groups="pdk" clone-depth="1" revision="d556c3dba989352350ac96411716563e53d2028e" />
+  <project path="kernel/prebuilts/common-modules/virtual-device/6.6/arm64" name="kernel/prebuilts/common-modules/virtual-device/6.6/arm64" groups="pdk" clone-depth="1" revision="e6995986423eb21a4c21230fff85d05044ddfd97" />
+  <project path="kernel/prebuilts/common-modules/virtual-device/6.6/x86-64" name="kernel/prebuilts/common-modules/virtual-device/6.6/x86-64" groups="pdk" clone-depth="1" revision="2308d0f0e87725ebac8dd0c80503d3aad8131cf0" />
+  <project path="kernel/prebuilts/common-modules/virtual-device/6.12/arm64" name="kernel/prebuilts/common-modules/virtual-device/6.12/arm64" groups="pdk" clone-depth="1" revision="6b67d2e9b4484d7150f2f298370c7b92183cde57" />
+  <project path="kernel/prebuilts/common-modules/virtual-device/6.12/x86-64" name="kernel/prebuilts/common-modules/virtual-device/6.12/x86-64" groups="pdk" clone-depth="1" revision="4f19780ec52dcb376b4dfeaf1a0756b1e268bd84" />
+  <project path="kernel/prebuilts/common-modules/virtual-device/6.18/arm64" name="kernel/prebuilts/common-modules/virtual-device/6.18/arm64" groups="pdk" clone-depth="1" revision="d402a809c3156cb5bfc7fc25af884a42322324a7" />
+  <project path="kernel/prebuilts/common-modules/virtual-device/6.18/x86-64" name="kernel/prebuilts/common-modules/virtual-device/6.18/x86-64" groups="pdk" clone-depth="1" revision="2f510da7fc03d4bc0a18ecefc0a55004a0008c3f" />
+  <project path="kernel/prebuilts/common-modules/virtual-device/mainline/arm64" name="kernel/prebuilts/common-modules/virtual-device/mainline/arm64" groups="pdk" clone-depth="1" revision="c1b6f17450d64bb1c368b48aae97055563e5043e" />
+  <project path="kernel/prebuilts/common-modules/virtual-device/mainline/x86-64" name="kernel/prebuilts/common-modules/virtual-device/mainline/x86-64" groups="pdk" clone-depth="1" revision="8686f19c255c36095c0dcf087901a5a8f7a00750" />
+  <project path="kernel/tests" name="kernel/tests" groups="vts,pdk" revision="8fb854c2091615b7c164c52465e47f1c5a260fd6" />
+  <project path="libcore" name="platform/libcore" groups="pdk,sysui-studio" revision="ede156937d5b3214b33b6089dcf908d3003262ad" />
+  <project path="libnativehelper" name="platform/libnativehelper" groups="pdk" revision="d4b8e830714808ebeb0fe57bb104fc3ce0da4842" />
+  <project path="packages/apps/AvatarPicker" name="platform/packages/apps/AvatarPicker" groups="pdk-fs" revision="b78625d5ccbbb294d2d5274fdf4753d7af34d402" />
+  <project path="packages/apps/BasicSmsReceiver" name="platform/packages/apps/BasicSmsReceiver" groups="pdk-cw-fs,pdk-fs" revision="2b4909c1e01f20048c763102721405440b3b8574" />
+  <project path="packages/apps/Browser2" name="platform/packages/apps/Browser2" groups="pdk-fs" revision="4c4b9f0677f2611f7fcae127a41acaaad9789f4d" />
+  <project path="packages/apps/Calendar" name="platform/packages/apps/Calendar" groups="pdk-fs" revision="6c2fd634614513dc27775aff54a0f91e36f0e570" />
+  <project path="packages/apps/Camera2" name="platform/packages/apps/Camera2" groups="pdk-fs" revision="4992f06688d83435f9620f73b77ff011130cf171" />
+  <project path="packages/apps/Car/CalendarPrebuilt" name="platform/packages/apps/Car/CalendarPrebuilt" groups="pdk-fs" revision="190ec8ba9667441b5029fb08ccf1368d7d9bc046" />
+  <project path="packages/apps/Car/SystemUI" name="platform/packages/apps/Car/SystemUI" groups="pdk-fs,pdk-cw-tvc" revision="2c69b9d2a7a946ec987297b6c5582d0ee8b4b3df" />
+  <project path="packages/apps/Car/Cluster" name="platform/packages/apps/Car/Cluster" groups="pdk-fs" revision="89baf2351e00cd3461162fe4d582cd8678e95edd" />
+  <project path="packages/apps/Car/DebuggingRestrictionController" name="platform/packages/apps/Car/DebuggingRestrictionController" groups="pdk-fs" revision="6d9118200eb8bfec2027dd351583128c762e4fcc" />
+  <project path="packages/apps/Car/DialerPrebuilt" name="platform/packages/apps/Car/DialerPrebuilt" groups="pdk-fs" revision="2126f18623328ae4edc5667e45e5fbd1696cf699" />
+  <project path="packages/apps/Car/DriverUIPrebuilt" name="platform/packages/apps/Car/DriverUIPrebuilt" groups="pdk-fs" revision="859f56e807da87f00e368bd46d0cc72f0b52d903" />
+  <project path="packages/apps/Car/LatinIME" name="platform/packages/apps/Car/LatinIME" groups="pdk-fs" revision="290b7d404d13b88e5623ebddc51c2165f45b0d4b" />
+  <project path="packages/apps/Car/Launcher" name="platform/packages/apps/Car/Launcher" groups="pdk-fs" revision="f546e98fe571d453f6e36261d7c9686b07520821" />
+  <project path="packages/apps/Car/LinkViewer" name="platform/packages/apps/Car/LinkViewer" groups="pdk-fs" revision="25ae1df5f36586af05a8dc1452c27764f7e63498" />
+  <project path="packages/apps/Car/LocalMediaPlayer" name="platform/packages/apps/Car/LocalMediaPlayer" groups="pdk-fs" revision="40ec03129a46d3926c0bb3c8576eb59d87a9f1b3" />
+  <project path="packages/apps/Car/MediaPrebuilt" name="platform/packages/apps/Car/MediaPrebuilt" groups="pdk-fs" revision="70c6c8cfec4ecbb9f90514350b87b30ce670d485" />
+  <project path="packages/apps/Car/MessengerPrebuilt" name="platform/packages/apps/Car/MessengerPrebuilt" groups="pdk-fs" revision="edbbf9269cb4d705f658a8959d6cc0ce5216f439" />
+  <project path="packages/apps/Car/Notification" name="platform/packages/apps/Car/Notification" groups="pdk-fs" revision="1c4e7d4702ffe8ee5a0ac48cdd016cb2d3c4482e" />
+  <project path="packages/apps/Car/Provision" name="platform/packages/apps/Car/Provision" groups="pdk-fs" revision="120c18f855f2925ce9c02c44b24d5525b64453ff" />
+  <project path="packages/apps/Car/RadioPrebuilt" name="platform/packages/apps/Car/RadioPrebuilt" groups="pdk-fs" revision="24b2616b7472273977eb4f26e6b9e4d2f6d78500" />
+  <project path="packages/apps/Car/RotaryController" name="platform/packages/apps/Car/RotaryController" groups="pdk-fs,pdk-cw-tvc" revision="0d121447c7ada40c23f4694e6ee3e80209f4c975" />
+  <project path="packages/apps/Car/RotaryImePrebuilt" name="platform/packages/apps/Car/RotaryImePrebuilt" groups="pdk-fs" revision="1fa0b9b404fdc126f861b9881351d9a1b6bf0657" />
+  <project path="packages/apps/Car/Settings" name="platform/packages/apps/Car/Settings" groups="pdk-fs,pdk-cw-tvc" revision="ee53fc9c85d9525f160337ebd7ef2c647de73f60" />
+  <project path="packages/apps/Car/SettingsIntelligence" name="platform/packages/apps/Car/SettingsIntelligence" groups="pdk-fs" revision="d4eb5aea3c2123443f92b692795462773b38d556" />
+  <project path="packages/apps/Car/systemlibs" name="platform/packages/apps/Car/systemlibs" groups="pdk-fs,pdk-cw-tvc" revision="33552a40f13d94572013b3ca2078d587f1befcf6" />
+  <project path="packages/apps/Car/SystemUpdater" name="platform/packages/apps/Car/SystemUpdater" groups="pdk-fs" revision="5a2999d0c2911f586207fbdd866cbda59b1eeb22" />
+  <project path="packages/apps/Car/Templates" name="platform/packages/apps/Car/Templates" groups="pdk-fs" revision="a21e168a69be9ccb90af3114fb0dc817fccb047a" />
+  <project path="packages/apps/Car/TemplatesPrebuilt" name="platform/packages/apps/Car/TemplatesPrebuilt" groups="pdk-fs" revision="313efd6bc05e28a99f7f4c3bb333c2897e9006df" />
+  <project path="packages/apps/Car/VoiceControl" name="platform/packages/apps/Car/VoiceControl" groups="pdk-fs" revision="e5a3d24f5f733575c62261e960a7f655f9ca35fe" />
+  <project path="packages/apps/Car/DataSubscriptionReference" name="platform/packages/apps/Car/DataSubscriptionReference" groups="pdk-fs" revision="0c0f3a65e4e54f4d699bcf41d49b1fa62db321e5" />
+  <project path="packages/apps/Car/References" name="platform/packages/apps/Car/References" groups="pdk-fs" revision="a5988192a11fbe0373b427612e2baced6e6949ad" />
+  <project path="packages/apps/CarrierConfig" name="platform/packages/apps/CarrierConfig" groups="pdk-cw-fs,pdk-fs" revision="20a9f749de4d279bfb99d7946313636f63ed839e" />
+  <project path="packages/apps/CellBroadcastReceiver" name="platform/packages/apps/CellBroadcastReceiver" groups="pdk-cw-fs,pdk-fs" revision="77412cfd19bde5e959c0fa79317f6093e6aec5ab" />
+  <project path="packages/apps/CertInstaller" name="platform/packages/apps/CertInstaller" groups="pdk-cw-fs,pdk-fs" revision="0e937434bec90dddf964d163267099839b51c7ee" />
+  <project path="packages/apps/Contacts" name="platform/packages/apps/Contacts" groups="pdk-fs" revision="820a8a55030a17a540920e6f2b00a61cf6c8dfcd" />
+  <project path="packages/apps/ContactsPicker" name="platform/packages/apps/ContactsPicker" groups="pdk-fs" revision="be7f5c081df1e401f921e2b30b14ea93fb05745e" />
+  <project path="packages/apps/DeskClock" name="platform/packages/apps/DeskClock" groups="pdk-fs" revision="f4e570f68f1b1c16406a27bd80056b39bc1a60b4" />
+  <project path="packages/apps/DevCamera" name="platform/packages/apps/DevCamera" groups="pdk" revision="347122a7054b88e186ae9eceab6545281eb65052" />
+  <project path="packages/apps/DeviceDiagnostics" name="platform/packages/apps/DeviceDiagnostics" groups="pdk" revision="1c2badc97a1839be4bb0d945d4b4c71802c72cda" />
+  <project path="packages/apps/Dialer" name="platform/packages/apps/Dialer" groups="pdk-fs" revision="007c75bd634cac893a42be9fccf25a19e25a4127" />
+  <project path="packages/apps/DocumentsUI" name="platform/packages/apps/DocumentsUI" groups="pdk-cw-fs,pdk-fs" revision="0c5d8d6f455829495f15827c264ca0b2e19142f0" />
+  <project path="packages/apps/EmergencyInfo" name="platform/packages/apps/EmergencyInfo" groups="pdk-fs" revision="2c0b47a150edf5116ce5da958a4f1af70a7ea322" />
+  <project path="packages/apps/EyeDropper" name="platform/packages/apps/EyeDropper" groups="pdk-fs" revision="8935309386327a0973b0ae31c5c02a8e862a0b9a" />
+  <project path="packages/apps/Gallery" name="platform/packages/apps/Gallery" groups="pdk-fs" revision="62fbbd7c3528c347f2777a41e1175e9d28675201" />
+  <project path="packages/apps/Gallery2" name="platform/packages/apps/Gallery2" groups="pdk-fs" revision="400993d893adcbd6219a659d024c6cfdf412a80b" />
+  <project path="packages/apps/HTMLViewer" name="platform/packages/apps/HTMLViewer" groups="pdk-fs" revision="2e3e07363b649b1c86543bd9c4735a525952dba2" />
+  <project path="packages/apps/ImsServiceEntitlement" name="platform/packages/apps/ImsServiceEntitlement" groups="pdk-fs" revision="a21851c6cf80102c9ce23604e806bc03a07f2af1" />
+  <project path="packages/apps/KeyChain" name="platform/packages/apps/KeyChain" groups="pdk-fs" revision="9ea1691f4ebbf98059285c7a4e1e2f7db213bcf9" />
+  <project path="packages/apps/Launcher3" name="platform/packages/apps/Launcher3" groups="pdk-fs,sysui-studio,pdk-cw-tvc" revision="91b64952f67240db038e90bfeed2c7e297697d9c" />
+  <project path="packages/apps/Login" name="platform/packages/apps/Login" groups="pdk-fs" revision="f8f3190c42a948b93d7f6bbe844751bf2a08a353" />
+  <project path="packages/apps/ManagedProvisioning" name="platform/packages/apps/ManagedProvisioning" groups="pdk-fs" revision="7d1dd896b6fefdf96ce4248bd0a4814f25d701d9" />
+  <project path="external/android_onboarding" name="platform/external/android_onboarding" groups="pdk-fs" revision="ce8c48ccf69453186aea8bc10695ae45456eb803" />
+  <project path="packages/apps/Messaging" name="platform/packages/apps/Messaging" groups="pdk-fs" revision="82e83d0e95f557c6b192fb4f0746f9a493d53aec" />
+  <project path="packages/apps/Multiuser" name="platform/packages/apps/Multiuser" groups="pdk-fs" revision="a2e29a00c8f520825a256397d4bea645f96e2b6f" />
+  <project path="packages/apps/Music" name="platform/packages/apps/Music" groups="pdk-fs" revision="4c8ba8ff9a387143194a63bbce9a589cbb29f07f" />
+  <project path="packages/apps/MusicFX" name="platform/packages/apps/MusicFX" groups="pdk-fs" revision="66a075b466f92c0ef9a37afeaf9c56ff0a8c57c7" />
+  <project path="packages/apps/OnDeviceAppPrediction" name="platform/packages/apps/OnDeviceAppPrediction" groups="pdk-fs" revision="4f74558f9fafcffb196d235537fa69cb2439dec5" />
+  <project path="packages/apps/PersonalContext" name="platform/packages/apps/PersonalContext" groups="pdk-fs,sysui-studio" revision="aefa37583a902e45c689e17b372f4b47c56faa66" />
+  <project path="packages/apps/PhoneCommon" name="platform/packages/apps/PhoneCommon" groups="pdk-cw-fs,pdk-fs" revision="bc91bcb24b7ded63caf04f869f8bbdfacab30ee9" />
+  <project path="packages/apps/PrivateSpace" name="platform/packages/apps/PrivateSpace" groups="pdk-fs" revision="58ecb824187481499acb07e25bdab3fcda23d66d" />
+  <project path="packages/apps/Protips" name="platform/packages/apps/Protips" groups="pdk-fs" revision="638dd6818b456772fd9acf6a9ce8e427c56b781d" />
+  <project path="packages/apps/Provision" name="platform/packages/apps/Provision" groups="pdk-fs" revision="b371531cac22752f5135471688e5924ce225414b" />
+  <project path="packages/apps/QuickSearchBox" name="platform/packages/apps/QuickSearchBox" groups="pdk-fs" revision="689eaec21526fda4b513f9c26426d65803719316" />
+  <project path="packages/apps/QuickAccessWallet" name="platform/packages/apps/QuickAccessWallet" groups="pdk-fs" revision="f97dde27e0041450b7bc9974bd3a48ae653085a1" />
+  <project path="packages/apps/SafetyRegulatoryInfo" name="platform/packages/apps/SafetyRegulatoryInfo" groups="pdk-fs" revision="9da62272a77469b10f3b6b891e537c4f0083ec16" />
+  <project path="packages/apps/SampleLocationAttribution" name="platform/packages/apps/SampleLocationAttribution" groups="pdk-fs" revision="0fd20325c8c02610a0bf2021a0d178ac3105a277" />
+  <project path="packages/apps/SecureElement" name="platform/packages/apps/SecureElement" groups="apps_se,pdk-fs,pdk-cw-fs" revision="46b24a56f05cc79b069ee00e52f800e7d66d2acb" />
+  <project path="packages/apps/Settings" name="platform/packages/apps/Settings" groups="pdk-fs,pdk-cw-tvc,sysui-studio" revision="b4105a769c098f3a9e80f4f97487cde1118c9ffd" />
+  <project path="packages/apps/SettingsIntelligence" name="platform/packages/apps/SettingsIntelligence" groups="pdk-fs" revision="582b71e1fa6c9bc6dc6e9c4f31f764ac3013cf4b" />
+  <project path="packages/apps/SpareParts" name="platform/packages/apps/SpareParts" groups="pdk-fs" revision="b3f27d8186afe0ee1907a1e88e8e0ca0ac08e256" />
+  <project path="packages/apps/Stk" name="platform/packages/apps/Stk" groups="apps_stk,pdk-fs" revision="b86bd9ee97f9f9041ff1cdd0918db3b1c47b9d5f" />
+  <project path="packages/apps/StorageManager" name="platform/packages/apps/StorageManager" groups="pdk-fs" revision="0d57d7fe21a77c55806d91d761a51db3d8cca7ff" />
+  <project path="packages/apps/SystemUIAuxiliary" name="platform/packages/apps/SystemUIAuxiliary" groups="pdk-fs,sysui-studio" revision="ff7ff7e3c39c608ac7b4478f87111370ececcd45" />
+  <project path="packages/apps/SystemUIGo" name="platform/packages/apps/SystemUIGo" groups="pdk-fs" revision="2d261ed1e8313b0ea43158e0bf1b34553e0b25a7" />
+  <project path="packages/apps/Tag" name="platform/packages/apps/Tag" groups="pdk-fs" revision="316cd8e9d97baa2f5be1150b6f6875aad40e806f" />
+  <project path="packages/apps/Test/connectivity" name="platform/packages/apps/Test/connectivity" groups="pdk" revision="fe8d01bb832962ecda95df428cf3271c2f5edd60" />
+  <project path="packages/apps/ThemePicker" name="platform/packages/apps/ThemePicker" groups="pdk-fs,sysui-studio" revision="b2659979a8d76ec69a90d6dace25b2abe228a81d" />
+  <project path="packages/apps/Traceur" name="platform/packages/apps/Traceur" groups="pdk-fs,sysui-studio,pdk-cw-tvc" revision="e3d25c5c64518380b680db844b6bb65b16173724" />
+  <project path="packages/apps/TvSettings" name="platform/packages/apps/TvSettings" groups="pdk-fs,pdk-cw-tvc" revision="d608d57f1d54774608a9280d481a61ae78a5ef81" />
+  <project path="packages/apps/TvFeedbackConsent" name="platform/packages/apps/TvFeedbackConsent" groups="pdk-fs" revision="3f6f02151005687e094ec7d0fca49cf070c9b365" />
+  <project path="packages/apps/TvSystemUI" name="platform/packages/apps/TvSystemUI" groups="pdk-fs" revision="03fb533d88731b176a18ef9c26ceacd67a64195d" />
+  <project path="packages/apps/TV" name="platform/packages/apps/TV" groups="pdk" revision="97c5191677d39448b658f548629033d0fd5eb093" />
+  <project path="packages/apps/UniversalMediaPlayer" name="platform/packages/apps/UniversalMediaPlayer" revision="39868cc6250097a19d5224b83ce9082ba3cfcb52" />
+  <project path="packages/apps/VirtualGamepad" name="platform/packages/apps/VirtualGamepad" groups="pdk-fs" revision="499ce72f86c93bccc026b4926a8da2be3cdb4236" />
+  <project path="packages/apps/WallpaperPicker2" name="platform/packages/apps/WallpaperPicker2" groups="pdk-fs,sysui-studio" revision="50cf925a9039a693ae8112023def8db8a80a89d1" />
+  <project path="packages/inputmethods/LatinIME" name="platform/packages/inputmethods/LatinIME" groups="pdk-fs" revision="ccff43873e99c1d039b65ce79fe68f27cc744108" />
+  <project path="packages/inputmethods/LeanbackIME" name="platform/packages/inputmethods/LeanbackIME" groups="pdk-fs" revision="137ce293b2288714bebd0bbe9bf2eb52cdd45bcf" />
+  <project path="packages/modules/adb" name="platform/packages/modules/adb" groups="pdk" revision="9a91d7d1e4a70e449b87f7e4131b38869e92b5ef" />
+  <project path="packages/modules/AdServices" name="platform/packages/modules/AdServices" groups="pdk-cw-fs,pdk-fs,sysui-studio" revision="7a7b46c1568bd9604a7201f39a86f79b8d0dd043" />
+  <project path="packages/modules/AppSearch" name="platform/packages/modules/AppSearch" groups="pdk" revision="46e27dcdb2b598abb11a32e34d9413167949a754" />
+  <project path="packages/modules/ArtPrebuilt" name="platform/packages/modules/ArtPrebuilt" groups="pdk" clone-depth="1" revision="bee62eeff9f366e5887a439b71f17a43d678be81" />
+  <project path="packages/modules/Bluetooth" name="platform/packages/modules/Bluetooth" groups="pdk" revision="7b79fed755a8431b61c86e899833e188a9999aba" />
+  <project path="packages/modules/CaptivePortalLogin" name="platform/packages/modules/CaptivePortalLogin" groups="pdk-cw-fs,pdk-fs" revision="035ab1930966c30b067199fa9c219520fc0f30bc" />
+  <project path="packages/modules/CellBroadcastService" name="platform/packages/modules/CellBroadcastService" groups="pdk" revision="2ffe09d92e791d4883087d56b8c70fccd76c875f" />
+  <project path="packages/modules/common" name="platform/packages/modules/common" groups="pdk-cw-fs,pdk-fs" revision="692cc4fe0ffec80b1f491b37eeb72e3dcdeff3a8" />
+  <project path="packages/modules/ConfigInfrastructure" name="platform/packages/modules/ConfigInfrastructure" groups="pdk-cw-fs,pdk-fs" revision="1e8ea321c04d57cff55385fa507beeeb67e51b66" />
+  <project path="packages/modules/Connectivity" name="platform/packages/modules/Connectivity" groups="pdk-cw-fs,pdk-fs" revision="0aadd7d299818ab59e0b8e231dd280e5bf214e2e" />
+  <project path="packages/modules/CrashRecovery" name="platform/packages/modules/CrashRecovery" groups="pdk-cw-fs,pdk-fs" revision="d6dccf9cd9c5bec935aa85ce19c49b855c02619c" />
+  <project path="packages/modules/DeviceLock" name="platform/packages/modules/DeviceLock" groups="pdk-cw-fs,pdk-fs" revision="7e82504d707064330845df0223b0a9027c6c78c7" />
+  <project path="packages/modules/desktop/Serviceability" name="platform/packages/modules/desktop/Serviceability" groups="pdk-cw-fs,pdk-fs" revision="4859d689379ca4c3afbaa334bf42a626913b92ab" />
+  <project path="packages/modules/ExtServices" name="platform/packages/modules/ExtServices" groups="pdk-cw-fs,pdk-fs" revision="e989ebd8f488afa7c5d05e1353f4ac980987f0b2" />
+  <project path="packages/modules/Files" name="platform/packages/modules/Files" groups="pdk-fs" revision="32ee1abfe2b0048797c88eb019f2bef9c2a6e035" />
+  <project path="packages/modules/GenericBootstrappingArchitecture" name="platform/packages/modules/GenericBootstrappingArchitecture" groups="pdk" revision="f3e07b541467369475129d5ad672a5536b06e66b" />
+  <project path="packages/modules/GeoTZ" name="platform/packages/modules/GeoTZ" groups="pdk-cw-fs,pdk-fs" revision="2767c98775bb1f1f6a3bd9f153898b1e541d726f" />
+  <project path="packages/modules/Gki" name="platform/packages/modules/Gki" groups="pdk-cw-fs,pdk-fs" revision="f258c4287fcaf3856acb6562b39584c2ff7d9ba0" />
+  <project path="packages/modules/Graphics" name="platform/packages/modules/Graphics" groups="pdk-fs" revision="1e4788dfdaf5b046815b6252fe5ea71977343927" />
+  <project path="packages/modules/HealthFitness" name="platform/packages/modules/HealthFitness" groups="pdk-cw-fs,pdk-fs" revision="1185eb3cc61ee2168d885bdcc28b1dc57780e034" />
+  <project path="packages/modules/ImsMedia" name="platform/packages/modules/ImsMedia" groups="pdk" revision="a07c601a64ef14d925331c886572b5d3c8a94aac" />
+  <project path="packages/modules/ImsStack" name="platform/packages/modules/ImsStack" groups="pdk" revision="fb2deb3c9669c6bc15ae559a6850555bdbe26185" />
+  <project path="packages/modules/IntentResolver" name="platform/packages/modules/IntentResolver" groups="pdk,sysui-studio" revision="6d4fbb79111aeb0122174179ada0976e05a35fe8" />
+  <project path="packages/modules/IPsec" name="platform/packages/modules/IPsec" groups="pdk" revision="931e45a1d714cf3fd95755045746791890d0a092" />
+  <project path="packages/modules/DnsResolver" name="platform/packages/modules/DnsResolver" groups="pdk-cw-fs,pdk-fs" revision="901c355e9b264d0c7d5da43ca8ae9e321c5039e4" />
+  <project path="packages/modules/Media" name="platform/packages/modules/Media" groups="pdk" revision="877467004bbf2c237bcb135597558ae604f73841" />
+  <project path="packages/modules/ModuleMetadata" name="platform/packages/modules/ModuleMetadata" groups="pdk" revision="00b611a48a059cb88bd4186ecc2685c2a36d5d71" />
+  <project path="packages/modules/NetworkStack" name="platform/packages/modules/NetworkStack" groups="pdk-cw-fs,pdk-fs" revision="86761b27ac465267c08ad1d722651890ea6a6bc4" />
+  <project path="packages/modules/NeuralNetworks" name="platform/packages/modules/NeuralNetworks" groups="pdk-cw-fs,pdk-fs" revision="d5cf88d1887abd893738056d83e1ad4d9788bcf5" />
+  <project path="packages/modules/Nfc" name="platform/packages/modules/Nfc" groups="pdk-cw-fs,pdk-fs" revision="d1ff68e8d96b0dbf6820783416ece5e98d55570e" />
+  <project path="packages/modules/NpuManager" name="platform/packages/modules/NpuManager" groups="pdk-cw-fs,pdk-fs" revision="743f5819f3fd43f9f37b0f7f831a447e52720ba2" />
+  <project path="packages/modules/OnDevicePersonalization" name="platform/packages/modules/OnDevicePersonalization" groups="pdk-cw-fs,pdk-fs" revision="04ebc533cef31eeb8549257bd8182ea8df4383f5" />
+  <project path="packages/modules/Permission" name="platform/packages/modules/Permission" groups="pdk-cw-fs,pdk-fs" revision="9fcbe4397cca9a9c4f70ed61390ccbdbb79e733f" />
+  <project path="packages/modules/Profiling" name="platform/packages/modules/Profiling" groups="pdk" revision="e330c3d2f3603cdc59db80a2b0b3aa41afe1332b" />
+  <project path="packages/modules/RemoteKeyProvisioning" name="platform/packages/modules/RemoteKeyProvisioning" groups="pdk-cw-fs,pdk-fs" revision="1f48c2f389d328c44275f900c9f9835b2abd7cf1" />
+  <project path="packages/modules/RuntimeI18n" name="platform/packages/modules/RuntimeI18n" groups="pdk-cw-fs,pdk-fs" revision="f276c53c44872294bafabfa21870ee24218c7b18" />
+  <project path="packages/modules/Scheduling" name="platform/packages/modules/Scheduling" groups="pdk-cw-fs,pdk-fs" revision="c35f70797fe38550b00b68e022e2e19f8f746b46" />
+  <project path="packages/modules/SdkExtensions" name="platform/packages/modules/SdkExtensions" groups="pdk-cw-fs,pdk-fs" revision="dab5dd3b4f5f07d802bfa4e37e4f8d6b4a6027a8" />
+  <project path="packages/modules/StatsD" name="platform/packages/modules/StatsD" groups="pdk-cw-fs,pdk-fs" revision="23b6a73e1dce8d5b801d9c4740c443e8011cc11a" />
+  <project path="packages/modules/Telecom" name="platform/packages/modules/Telecom" groups="pdk-cw-fs,pdk-fs" revision="7c0deec4d5c9e60ce09acd412b8f7c991ebe19f5" />
+  <project path="packages/modules/Telephony" name="platform/packages/modules/Telephony" groups="pdk-cw-fs,pdk-fs" revision="6cd5c73a2abaa1d246a23e3ed1fcab4c3707b051" />
+  <project path="packages/modules/ThreadNetwork" name="platform/packages/modules/ThreadNetwork" groups="pdk-cw-fs,pdk-fs" revision="44688a29fd3c4c81d12c971b7fcd2f0ae2176c9d" />
+  <project path="packages/modules/Uwb" name="platform/packages/modules/Uwb" groups="pdk-cw-fs,pdk-fs" revision="3a857c27a5bac56fed4aba151248dbe6de87b8e4" />
+  <project path="packages/modules/UprobeStats" name="platform/packages/modules/UprobeStats" groups="pdk-cw-fs,pdk-fs" revision="f5f7b57e52aa4f3515bc8d33a7c40a15e3ba294f" />
+  <project path="packages/modules/Virtualization" name="platform/packages/modules/Virtualization" groups="pdk" revision="52a278e3355aeffb1bd87e355a17a76a75d228a6" />
+  <project path="packages/modules/vndk" name="platform/packages/modules/vndk" groups="pdk-cw-fs,pdk-fs" revision="0016f0d25952b6a46be30a9ff8ce7d3afa6359f4" />
+  <project path="packages/modules/WebApp" name="platform/packages/modules/WebApp" groups="pdk-fs,pdk-cw-tvc" revision="9eb77fdb6d44fca9ee3e8846e42d1c00fcac0a84" />
+  <project path="packages/modules/WebViewBootstrap" name="platform/packages/modules/WebViewBootstrap" groups="pdk" revision="7cbea3c7deff4017e7fd1b83a4109ec6fdea72cd" />
+  <project path="packages/modules/Wifi" name="platform/packages/modules/Wifi" groups="pdk-cw-fs,pdk-fs,sysui-studio" revision="ad9e09123cdc332e21b4e66186d2b71d9a097f7c" />
+  <project path="packages/providers/BlockedNumberProvider" name="platform/packages/providers/BlockedNumberProvider" groups="pdk-fs" revision="0bc3802c7747db0ca331f7ce6e2047c90cd533d3" />
+  <project path="packages/providers/BookmarkProvider" name="platform/packages/providers/BookmarkProvider" groups="pdk-fs" revision="8cfd4be65fb59790b33c7b3d88bc7d2ac0dccb08" />
+  <project path="packages/providers/CalendarProvider" name="platform/packages/providers/CalendarProvider" groups="pdk-cw-fs,pdk-fs" revision="d45eca0af379107c3e368116fb6735af7a29b240" />
+  <project path="packages/providers/CallLogProvider" name="platform/packages/providers/CallLogProvider" groups="pdk-fs" revision="bb6383ac1908b64e6ffe4bdda1df42d0f4fff8ab" />
+  <project path="packages/providers/ContactsKeysProvider" name="platform/packages/providers/ContactsKeysProvider" groups="pdk-cw-fs,pdk-fs" revision="f9df0eba9f0b22df6772ab1a3b381cb7529331bc" />
+  <project path="packages/providers/ContactsProvider" name="platform/packages/providers/ContactsProvider" groups="pdk-cw-fs,pdk-fs" revision="c0988b545c9fd3f920f1c6b1204a5fe613b0292e" />
+  <project path="packages/providers/DownloadProvider" name="platform/packages/providers/DownloadProvider" groups="pdk-cw-fs,pdk-fs" revision="a0b7a3870123bd733114da01967306bedb68b402" />
+  <project path="packages/providers/MediaProvider" name="platform/packages/providers/MediaProvider" groups="pdk-cw-fs,pdk-fs,sysui-studio" revision="09e526d23570781660a430bcde6ddabb11c8eb5f" />
+  <project path="packages/providers/PartnerBookmarksProvider" name="platform/packages/providers/PartnerBookmarksProvider" groups="pdk-fs" revision="52b6d851e697d15aea1219588ba8a10d354b4594" />
+  <project path="packages/providers/TelephonyProvider" name="platform/packages/providers/TelephonyProvider" groups="pdk-cw-fs,pdk-fs" revision="4fc2038d0f5ef1267c38d9e8348c56eca59bb33a" />
+  <project path="packages/providers/TvProvider" name="platform/packages/providers/TvProvider" groups="pdk-fs" revision="63eadd980191f99e895dbb98ef02f80c22954de1" />
+  <project path="packages/providers/UserDictionaryProvider" name="platform/packages/providers/UserDictionaryProvider" groups="pdk-cw-fs,pdk-fs" revision="fd3cc241bc0acff2a40460d32c25eec407cc5c98" />
+  <project path="packages/screensavers/Basic" name="platform/packages/screensavers/Basic" groups="pdk-fs" revision="4d268d36cf9c53ce63be12ff8dfe702f1d5ee956" />
+  <project path="packages/screensavers/PhotoTable" name="platform/packages/screensavers/PhotoTable" groups="pdk-fs" revision="8384dc540e3bcbb032f0fe10052105048309301b" />
+  <project path="packages/services/BuiltInPrintService" name="platform/packages/services/BuiltInPrintService" groups="pdk-cw-fs,pdk-fs" revision="1f401c8a80df67393c76bcef8684e4e1159f3dad" />
+  <project path="packages/services/AlternativeNetworkAccess" name="platform/packages/services/AlternativeNetworkAccess" groups="pdk-cw-fs,pdk-fs" revision="c6f638897a3c148d0feee66085d984963bfca1ee" />
+  <project path="packages/services/Car" name="platform/packages/services/Car" groups="pdk-cw-fs,pdk-fs" revision="d7e0c925749920b8857441b9b0243b45f3b6e10f" />
+  <project path="packages/services/CrossDeviceSync" name="platform/packages/services/CrossDeviceSync" groups="pdk-cw-fs,pdk-fs" revision="747321b5e8cb5dcf09b9af94d83c4cbed127aac9" />
+  <project path="packages/services/DeviceAsWebcam" name="platform/packages/services/DeviceAsWebcam" groups="pdk-cw-fs,pdk-fs" revision="358476780d11583a29e6396f52f32530495afd02" />
+  <project path="packages/services/DroidfoodAttestationFixer" name="platform/packages/services/DroidfoodAttestationFixer" groups="pdk-cw-fs,pdk-fs" revision="2223e86bd35bd88d85a2a413ff4d5ab7719ed4e9" />
+  <project path="packages/services/Iwlan" name="platform/packages/services/Iwlan" groups="pdk-cw-fs,pdk-fs" revision="cb146f0b3f33b1faea18672a1a379ddf932a7cce" />
+  <project path="packages/services/Mms" name="platform/packages/services/Mms" groups="pdk-cw-fs,pdk-fs" revision="0cb8fb605dcc83cc6927a33135ffb076f465dfd4" />
+  <project path="packages/services/Mtp" name="platform/packages/services/Mtp" groups="pdk-cw-fs,pdk-fs" revision="c86c9c02b2cacd2e0b31e83e4889c59ce12c2fa5" />
+  <project path="packages/services/QualifiedNetworksService" name="platform/packages/services/QualifiedNetworksService" groups="pdk-cw-fs,pdk-fs" revision="55130c385e05421ea7a8e693ab9176dc6cb725ce" />
+  <project path="packages/services/Telecomm" name="platform/packages/services/Telecomm" groups="pdk-cw-fs,pdk-fs" revision="87b7676b4938ea47b442d5a9c475fb30f7b0eb72" />
+  <project path="packages/services/Telephony" name="platform/packages/services/Telephony" groups="pdk-cw-fs,pdk-fs" revision="4e887b7f5bf0e2e8a3b07449477a0c02b1da9ce4" />
+  <project path="packages/services/display_safety" name="platform/packages/services/display_safety" groups="swcar,pdk" revision="eaf9b239468379a9462bdf4cbea64535a0a71301" />
+  <project path="packages/wallpapers/LivePicker" name="platform/packages/wallpapers/LivePicker" groups="pdk-fs" revision="d92ff0e500fbbf66daf86a50a0c8d9f6db4efc8e" />
+  <project path="pdk" name="platform/pdk" groups="pdk" revision="be2e2ccb1f6363e3e809ede0d620f29e20beb292" />
+  <project path="platform_testing" name="platform/platform_testing" groups="pdk-fs,pdk-cw-fs,cts,sysui-studio" revision="ecaa502708dd37343ecea50031ab9084b55b0b32" />
+  <project path="prebuilts/abi-dumps/ndk" name="platform/prebuilts/abi-dumps/ndk" groups="pdk-cw-fs,pdk-fs" clone-depth="1" revision="d93d71d5132f55f06b148d8fdcc5e7803513ffa7" />
+  <project path="prebuilts/abi-dumps/platform" name="platform/prebuilts/abi-dumps/platform" groups="pdk-cw-fs,pdk-fs" clone-depth="1" revision="f6f494aadfe7a44a5ab1503b059fadd86da0c8b0" />
+  <project path="prebuilts/abi-dumps/vndk" name="platform/prebuilts/abi-dumps/vndk" groups="pdk-cw-fs,pdk-fs" clone-depth="1" revision="cf1936c11e550eb53cdd268b578e0ac8e727453b" />
+  <project path="prebuilts/android-emulator" name="platform/prebuilts/android-emulator" groups="pdk-fs" clone-depth="1" revision="5ce9a15a4352b4eab26caa4131f0aa0be926788c" />
+  <project path="prebuilts/asuite" name="platform/prebuilts/asuite" groups="pdk" clone-depth="1" revision="b267f87ec186b52964b9a92a441d6c5635090541" />
+  <project path="prebuilts/bazel/common" name="platform/prebuilts/bazel/common" groups="pdk" clone-depth="1" revision="e24e8ba7c6deed0e2e9c36ad6f255437acd98e0d" />
+  <project path="prebuilts/build-tools" name="platform/prebuilts/build-tools" groups="pdk,sysui-studio" clone-depth="1" revision="e140418eb4753f83275e36ab4490d4724dea3e0e" />
+  <project path="prebuilts/bundletool" name="platform/prebuilts/bundletool" groups="pdk" clone-depth="1" revision="4d55b55cd444c97bc021d35316010f57f62d7844" />
+  <project path="prebuilts/checkcolor" name="platform/prebuilts/checkcolor" groups="pdk,sysui-studio" clone-depth="1" revision="47d4cfb86c5001ef70ef9f9fbed6db04209f1775" />
+  <project path="prebuilts/checkstyle" name="platform/prebuilts/checkstyle" groups="pdk,sysui-studio" clone-depth="1" revision="0a3093bc76bd6ceb8cdcff0fa3f7af1a9e443363" />
+  <project path="prebuilts/cipd" name="platform/prebuilts/cipd" groups="pdk,sysui-studio" clone-depth="1" revision="cb125ea9dcf59a374c74a466ff9ce38989902d53" />
+  <project path="prebuilts/clang-tools" name="platform/prebuilts/clang-tools" groups="pdk" clone-depth="1" revision="96b2bd041a198adf0802c2ba0e50e1597765a024" />
+  <project path="prebuilts/clang/host/linux-arm64" name="platform/prebuilts/clang/host/linux-arm64" groups="pdk" clone-depth="1" revision="0a2944b6c80d72d755563ad2b150b615db9857dd" />
+  <project path="prebuilts/clang/host/linux-x86" name="platform/prebuilts/clang/host/linux-x86" groups="pdk,sysui-studio" clone-depth="1" revision="f2a51799ed27862d57ebe4e6411f4d6b41f89dd7" />
+  <project path="prebuilts/cmake/linux-x86" name="platform/prebuilts/cmake/linux-x86" groups="pdk" clone-depth="1" revision="28443703bdaf699be90004b9da47aa887b693f5d" />
+  <project path="prebuilts/cmdline-tools" name="platform/prebuilts/cmdline-tools" groups="pdk-cw-fs,pdk-fs,sysui-studio" clone-depth="1" revision="0983f3bdb2a508af925164ca1f5cb007f8e66032" />
+  <project path="prebuilts/devtools" name="platform/prebuilts/devtools" groups="pdk-fs" clone-depth="1" revision="4bfccde5c7e9ea06f821db40ef0af54f6695c320" />
+  <project path="prebuilts/gcc/linux-x86/host/x86_64-linux-glibc2.17-4.8" name="platform/prebuilts/gcc/linux-x86/host/x86_64-linux-glibc2.17-4.8" groups="pdk,linux" clone-depth="1" revision="ba533267e53c2b8fff4e1188819a603b114849ab" />
+  <project path="prebuilts/gcc/linux-x86/host/x86_64-w64-mingw32-4.8" name="platform/prebuilts/gcc/linux-x86/host/x86_64-w64-mingw32-4.8" groups="pdk-cw-fs,pdk-fs" clone-depth="1" revision="a6c64a6502e0a89ee8ad3e3f8be97223a69e5bd7" />
+  <project path="prebuilts/go/linux-arm64" name="platform/prebuilts/go/linux-arm64" groups="linux,pdk,tradefed" clone-depth="1" revision="9be32ea4e5beb3f7e1afbe306030b8646c72856c" />
+  <project path="prebuilts/go/linux-x86" name="platform/prebuilts/go/linux-x86" groups="linux,pdk,tradefed" clone-depth="1" revision="49f9116ea2618fdcf4fc70d08ee3191bed8294f4" />
+  <project path="prebuilts/gradle-plugin" name="platform/prebuilts/gradle-plugin" groups="pdk,pdk-cw-fs,pdk-fs" clone-depth="1" revision="2ad396eadfbd7cbec153abc32c99ff168ef793dd" />
+  <project path="prebuilts/jdk/jdk21" name="platform/prebuilts/jdk/jdk21" groups="pdk,sysui-studio" clone-depth="1" revision="602971c0c4ff20c1a72cee156182627924f805b6" />
+  <project path="prebuilts/jdk/jdk25" name="platform/prebuilts/jdk/jdk25" groups="pdk,sysui-studio" clone-depth="1" revision="36eca5def931fc477091c478ed15503ceb0704e8" />
+  <project path="prebuilts/jdk/jdk8" name="platform/prebuilts/jdk/jdk8" groups="pdk" clone-depth="1" revision="6cd518be7a7147ed5b1053edfbf66379bf5a45f9" />
+  <project path="prebuilts/manifest-merger" name="platform/prebuilts/manifest-merger" groups="pdk" clone-depth="1" revision="93603b6f7483f14666f74f67977794a3a8fc1594" />
+  <project path="prebuilts/maven_repo/bumptech" name="platform/prebuilts/maven_repo/bumptech" groups="pdk-cw-fs,pdk-fs" clone-depth="1" revision="e9e18bf449b4a33888aef569b67f851d65841aa3" />
+  <project path="prebuilts/metalava" name="platform/prebuilts/metalava" groups="pdk,tools" clone-depth="1" revision="478e2bddf730f700fa6908cefff919064fe4b384" />
+  <project path="prebuilts/misc" name="platform/prebuilts/misc" groups="pdk,sysui-studio" clone-depth="1" revision="9a1a880ec8bd971dd398fe10c7550653a6552483" />
+  <project path="prebuilts/module_sdk/art" name="platform/prebuilts/module_sdk/art" groups="pdk-arsp-ag-sot,pdk-arsp-common" clone-depth="1" revision="0016bec04474c2a3bdce0aed6d1ef14b7df54aa7" />
+  <project path="prebuilts/module_sdk/AdServices" name="platform/prebuilts/module_sdk/AdServices" groups="pdk-arsp-ag-sot,pdk-arsp-common" clone-depth="1" revision="1beb12fd9fb6abd2fe0098a58989dc8914c36d01" />
+  <project path="prebuilts/module_sdk/AppSearch" name="platform/prebuilts/module_sdk/AppSearch" groups="pdk-arsp-ag-sot,pdk-arsp-common" clone-depth="1" revision="c605713274a168f3371d7e5c6b09526fa5fd490a" />
+  <project path="prebuilts/module_sdk/Bluetooth" name="platform/prebuilts/module_sdk/Bluetooth" clone-depth="1" revision="c8f93f5dc0e34dc33e636ae7e3f6ab8ae5437e51" />
+  <project path="prebuilts/module_sdk/conscrypt" name="platform/prebuilts/module_sdk/conscrypt" groups="pdk-arsp-ag-sot,pdk-arsp-common" clone-depth="1" revision="96714fe22238c18a10209db48a315e79161f3048" />
+  <project path="prebuilts/module_sdk/ConfigInfrastructure" name="platform/prebuilts/module_sdk/ConfigInfrastructure" clone-depth="1" revision="ef9200a6df5ee649bd37d402a935d70e0ed9bab7" />
+  <project path="prebuilts/module_sdk/Connectivity" name="platform/prebuilts/module_sdk/Connectivity" clone-depth="1" revision="77b8994a81ecc8b0db99012a2e134a35ff2951ea" />
+  <project path="prebuilts/module_sdk/CrashRecovery" name="platform/prebuilts/module_sdk/CrashRecovery" clone-depth="1" revision="aa3b2f9b7e158023b104ab75350bdbe73b582b6a" />
+  <project path="prebuilts/module_sdk/DeviceLock" name="platform/prebuilts/module_sdk/DeviceLock" groups="pdk-arsp-ag-sot,pdk-arsp-common" clone-depth="1" revision="c2e4dfb68e647b4ffaf2ffbeb421d966ec46f4ab" />
+  <project path="prebuilts/module_sdk/Files" name="platform/prebuilts/module_sdk/Files" clone-depth="1" revision="44afed9d69fdf26612b004f6c985758890e9fbb1" />
+  <project path="prebuilts/module_sdk/Graphics" name="platform/prebuilts/module_sdk/Graphics" clone-depth="1" revision="f6e5d188f15eb0c1f84d181a12625cb3e8af0330" />
+  <project path="prebuilts/module_sdk/HealthFitness" name="platform/prebuilts/module_sdk/HealthFitness" clone-depth="1" revision="9f2eeea57b887ef773bf7c37569001971aef9dc2" />
+  <project path="prebuilts/module_sdk/IPsec" name="platform/prebuilts/module_sdk/IPsec" clone-depth="1" revision="7cb803ab449f66cd831988ec16640c05eb48f0d3" />
+  <project path="prebuilts/module_sdk/Media" name="platform/prebuilts/module_sdk/Media" clone-depth="1" revision="b5eca2792d5db3357594d0e474590a04736681c0" />
+  <project path="prebuilts/module_sdk/MediaProvider" name="platform/prebuilts/module_sdk/MediaProvider" clone-depth="1" revision="91d3ce77a55cee2f3a9bb938bcf427108e039137" />
+  <project path="prebuilts/module_sdk/Nfc" name="platform/prebuilts/module_sdk/Nfc" clone-depth="1" revision="44472204cfa699a337807ef6cb3f3a116a3924ec" />
+  <project path="prebuilts/module_sdk/NpuManager" name="platform/prebuilts/module_sdk/NpuManager" clone-depth="1" revision="88cc92533690866c65f08b175d6d01b4d33f6efe" />
+  <project path="prebuilts/module_sdk/OnDevicePersonalization" name="platform/prebuilts/module_sdk/OnDevicePersonalization" clone-depth="1" revision="ff39b9617920e957a3bc99136ce1f313c8255c5f" />
+  <project path="prebuilts/module_sdk/Permission" name="platform/prebuilts/module_sdk/Permission" groups="pdk-arsp-ag-sot,pdk-arsp-common" clone-depth="1" revision="147ef5f5945341a1a5e06b70a09d2a7fe52e2f26" />
+  <project path="prebuilts/module_sdk/Profiling" name="platform/prebuilts/module_sdk/Profiling" clone-depth="1" revision="ecf97c819026a8e5d9f134045ae371fd1f8cbba8" />
+  <project path="prebuilts/module_sdk/RemoteKeyProvisioning" name="platform/prebuilts/module_sdk/RemoteKeyProvisioning" clone-depth="1" revision="fb710c040473af817e5627bd8c98b52b60fecfd2" />
+  <project path="prebuilts/module_sdk/Scheduling" name="platform/prebuilts/module_sdk/Scheduling" clone-depth="1" revision="8b7a5d5647a4bf2e477b510f48f955b59c93d63d" />
+  <project path="prebuilts/module_sdk/SdkExtensions" name="platform/prebuilts/module_sdk/SdkExtensions" clone-depth="1" revision="dc408fd3e81f8983884bd69cbd4ad8566de6b28d" />
+  <project path="prebuilts/module_sdk/StatsD" name="platform/prebuilts/module_sdk/StatsD" clone-depth="1" revision="3fe6f50350639cbc009d68494febef5befee9604" />
+  <project path="prebuilts/module_sdk/Telephony" name="platform/prebuilts/module_sdk/Telephony" clone-depth="1" revision="a025c996d50f819418e51eb003ff61d27c77ee92" />
+  <project path="prebuilts/module_sdk/UprobeStats" name="platform/prebuilts/module_sdk/UprobeStats" clone-depth="1" revision="83e757ce0abb78eef6790c94e4e89af51b303534" />
+  <project path="prebuilts/module_sdk/Uwb" name="platform/prebuilts/module_sdk/Uwb" clone-depth="1" revision="337311a4d0dd9b052533affc3a0c34806e001792" />
+  <project path="prebuilts/module_sdk/WebApp" name="platform/prebuilts/module_sdk/WebApp" clone-depth="1" revision="fd79eb925548a2d5a4d956b48442a908ebffe580" />
+  <project path="prebuilts/module_sdk/WebViewBootstrap" name="platform/prebuilts/module_sdk/WebViewBootstrap" clone-depth="1" revision="12233701e08dffdb396143445ecbe5b99c5fcc22" />
+  <project path="prebuilts/module_sdk/Wifi" name="platform/prebuilts/module_sdk/Wifi" clone-depth="1" revision="be7d2d0e3a9dc2c1cf89e3a044e050d7428132a3" />
+  <project path="prebuilts/ndk" name="platform/prebuilts/ndk" groups="pdk" clone-depth="1" revision="a43fadc73493b1a02ceda8ea47bd42ccd6ac6944" />
+  <project path="prebuilts/ktlint" name="platform/prebuilts/ktlint" groups="pdk,sysui-studio" clone-depth="1" revision="5779dd980f76a9876fbfe69d4c0888e4d2297ab9" />
+  <project path="prebuilts/qemu-kernel" name="platform/prebuilts/qemu-kernel" groups="pdk" clone-depth="1" revision="52b031d4d1f802c9d595972843bca222762d601b" />
+  <project path="prebuilts/remoteexecution-client" name="platform/prebuilts/remoteexecution-client" groups="pdk" clone-depth="1" revision="27b34b872913f497bc0d3ce4cf0505ea4a7197f6" />
+  <project path="prebuilts/runtime" name="platform/prebuilts/runtime" groups="pdk" clone-depth="1" revision="d769e86cf3ad76131291e2f54aad78bcfbadd81f" />
+  <project path="prebuilts/rust" name="platform/prebuilts/rust" groups="pdk" clone-depth="1" revision="c6fca6455f79936c98e7aa1d9c553018c7c4d334" />
+  <project path="prebuilts/rust-toolchain/linux-arm64" name="platform/prebuilts/rust-toolchain/linux-arm64" groups="pdk" clone-depth="1" revision="18a059d3ab0fd39ccb2587e0dc64d9b09dd4abe2" />
+  <project path="prebuilts/rust-toolchain/linux-musl-x86" name="platform/prebuilts/rust-toolchain/linux-musl-x86" groups="pdk" clone-depth="1" revision="b87065e0f940d525c25442427cee3e446156ae44" />
+  <project path="prebuilts/rust-toolchain/linux-x86" name="platform/prebuilts/rust-toolchain/linux-x86" groups="pdk" clone-depth="1" revision="b574c3c3c7bb564419db78186157af76cf9de5b5" />
+  <project path="prebuilts/r8" name="platform/prebuilts/r8" groups="pdk,sysui-studio" clone-depth="1" revision="7966fc3f199dd167c1a7acc9ea5fa62241e58b7a" />
+  <project path="prebuilts/sdk" name="platform/prebuilts/sdk" groups="pdk,sysui-studio" clone-depth="1" revision="a4fe57362cba2d33571a7ade0d96d84ba6d5f6b7" />
+  <project path="prebuilts/siso" name="platform/prebuilts/siso" groups="pdk" clone-depth="1" revision="0d89f2fc14ae536f08cd8186ff8ec26eb50eb415" />
+  <project path="prebuilts/tools" name="platform/prebuilts/tools" groups="pdk,tools,sysui-studio" clone-depth="1" revision="2d3e96a59ba80ab56d99e83ac98998e20a6e92ed" />
+  <project path="prebuilts/vndk/v31" name="platform/prebuilts/vndk/v31" groups="pdk" clone-depth="1" revision="1a059a5a203352d3e0c2fd3ccff5719cc37fc340" />
+  <project path="prebuilts/vndk/v32" name="platform/prebuilts/vndk/v32" groups="pdk" clone-depth="1" revision="d1a0097bf3447d4482ca2f16f3b460b66a86848d" />
+  <project path="prebuilts/vndk/v33" name="platform/prebuilts/vndk/v33" groups="pdk" clone-depth="1" revision="e276889eb2d52ee9649b567e829b7b79d719b21d" />
+  <project path="prebuilts/vndk/v34" name="platform/prebuilts/vndk/v34" groups="pdk" clone-depth="1" revision="5eee09243b35562f09ecc9e38f7c3b297c6eac47" />
+  <project path="sdk" name="platform/sdk" groups="pdk-cw-fs,pdk-fs" revision="e2b8a3910d8aeb7b1d4a8f87eb703c39fb68d7b3" />
+  <project path="system/acpi/bert_collector" name="platform/system/acpi/bert_collector" groups="pdk" revision="85848f304c1a39b7422099dad9fd00bb576c5b84" />
+  <project path="system/apex" name="platform/system/apex" groups="pdk" revision="2e7861eee6cf9b6621b9ed7b87604e234e98aa9e" />
+  <project path="system/authgraph" name="platform/system/authgraph" groups="pdk" revision="8e731f73dabc71c1bffa3f55488d88d31c7f4929" />
+  <project path="system/bpf" name="platform/system/bpf" groups="pdk" revision="5f1397dce16ad4393c4d0662d96440af90ce0a47" />
+  <project path="system/bpfprogs" name="platform/system/bpfprogs" groups="pdk" revision="7b362755031202fabffccff3fe5bf405fd6e6f62" />
+  <project path="system/ca-certificates" name="platform/system/ca-certificates" groups="pdk" revision="b9d89dc5ddd1e24ed687939e8253732534bb84a2" />
+  <project path="system/fs/casefolding_remover" name="platform/system/fs/casefolding_remover" groups="pdk" revision="827aad0d89d0615bcdebc3dd93d1e8ae1c19f36d" />
+  <project path="system/fs/fs_mgr" name="platform/system/fs/fs_mgr" groups="pdk" revision="82b935c429852ae74506089ce83c32ccaa2ad57f" />
+  <project path="system/chre" name="platform/system/chre" groups="pdk" revision="3ac9ac5d1d6530ba8e5238854b110343c8805a57" />
+  <project path="system/connectivity/wificond" name="platform/system/connectivity/wificond" groups="pdk" revision="840c5120a2052aaa75511d3fd06fb5ddbaf019f3" />
+  <project path="system/core" name="platform/system/core" groups="pdk" revision="f27a8b52f9bf2b6c185c244ea0d7373df6ecfd8a" />
+  <project path="system/dmesgd" name="platform/system/dmesgd" groups="pdk" revision="e3e1da0d4ea97a6d61590ec6aa4578ca812f4f5d" />
+  <project path="system/extras" name="platform/system/extras" groups="pdk" revision="7ea2595d8a2d0938bcb185f94a373f54b4d1d08f" />
+  <project path="system/gatekeeper" name="platform/system/gatekeeper" groups="pdk" revision="253dbcc33a5079f2bcfa782559de90d510c6dbab" />
+  <project path="system/gsid" name="platform/system/gsid" groups="pdk" revision="24e8f05e54d78bbc444a3920d7e90373cb1dbddc" />
+  <project path="system/hardware/interfaces" name="platform/system/hardware/interfaces" groups="pdk,sysui-studio" revision="da4a658dbc88e0642f59bcdf831bd16ddc29bcca" />
+  <project path="system/hwservicemanager" name="platform/system/hwservicemanager" groups="pdk" revision="dd53fa353f1c66f5e5b091e40bb2dc2fb6827635" />
+  <project path="system/incremental_delivery" name="platform/system/incremental_delivery" groups="pdk" revision="2b4f946295a036cd1ae69f381142062409f052d0" />
+  <project path="system/keymaster" name="platform/system/keymaster" groups="pdk" revision="0b8843c806cf03f2522058d16919bed9d5d07596" />
+  <project path="system/keymint" name="platform/system/keymint" groups="pdk" revision="aebfc98fa37d83fdfa32ddc998ab2c2cb747a4a0" />
+  <project path="system/lfi" name="platform/system/lfi" groups="pdk" revision="a2ffc0c449c04b61a46064be1dd18ed7898cf74e" />
+  <project path="system/libartpalette" name="platform/system/libartpalette" groups="pdk" revision="3096f38675ef7dfaf19a95e24ce6f1e3c2fe0c55" />
+  <project path="system/libbase" name="platform/system/libbase" groups="pdk" revision="fb6ac5c11eca32643491c8132575f33418d7f545" />
+  <project path="system/libcppbor" name="platform/system/libcppbor" groups="pdk" revision="a320a29aa5df68ffa43c8b65f37647149c4f6c48" />
+  <project path="system/libueventd-rs" name="platform/system/libueventd-rs" groups="pdk" revision="4c8a54d008e23e9ce1c65f0ef7bd6f16e15e7c2a" />
+  <project path="system/libfmq" name="platform/system/libfmq" groups="pdk" revision="1df8055c25292d0826b822e2e8863bc376c4e807" />
+  <project path="system/libhidl" name="platform/system/libhidl" groups="pdk,sysui-studio" revision="afeedd81b419943e757c968c15bc59fecff1a194" />
+  <project path="system/libhwbinder" name="platform/system/libhwbinder" groups="pdk" revision="efe7821c363fe05c2e0861c21978bd540434e7a0" />
+  <project path="system/libprocinfo" name="platform/system/libprocinfo" groups="pdk" revision="54cf7af5bbd9ac8613fe5101e955a02855943f7e" />
+  <project path="system/librustutils" name="platform/system/librustutils" groups="pdk" revision="a32cadb705254d47933e4f81960e62a98da30630" />
+  <project path="system/libskuconfig" name="platform/system/libskuconfig" groups="pdk" revision="9884730d36c139a5a8fbddc21915ea157a7f8c0e" />
+  <project path="system/libsysprop" name="platform/system/libsysprop" groups="pdk" revision="bca71637ebaa86ed98cd4fecc90325b0ad474d67" />
+  <project path="system/libufdt" name="platform/system/libufdt" groups="pdk" revision="5fd5d0da681d5862f35b2c744efe129d3ab474f8" />
+  <project path="system/liburingutils" name="platform/system/liburingutils" groups="pdk" revision="f65982393e1e8648da5ae0e5f1dc8655646028cd" />
+  <project path="system/libvintf" name="platform/system/libvintf" groups="pdk" revision="4bb656a28cd971ec7577415d5b473624f9443075" />
+  <project path="system/libziparchive" name="platform/system/libziparchive" groups="pdk" revision="34d05374ccef9b94740886ba56a9c777dc757dc6" />
+  <project path="system/linkerconfig" name="platform/system/linkerconfig" groups="pdk" revision="9568790a80c6e3ff4d395bd34db66f0f1dd11327" />
+  <project path="system/logging" name="platform/system/logging" groups="pdk" revision="c9c510f8657ae7a57295409d3c24301122c4105b" />
+  <project path="system/media" name="platform/system/media" groups="pdk" revision="db3f396719824a3a68b3722767f1d6682b5355d5" />
+  <project path="system/memory/amemdiff" name="platform/system/memory/amemdiff" groups="pdk" revision="970121917c9327e6ac875006192330e257b560d2" />
+  <project path="system/memory/guardian" name="platform/system/memory/guardian" groups="pdk" revision="f889b06761ba4feb789958585563b0a8f0407187" />
+  <project path="system/memory/libion" name="platform/system/memory/libion" groups="pdk" revision="03daa9048538a6eaf633495e3ff578bbb00ffd1f" />
+  <project path="system/memory/libdmabufheap" name="platform/system/memory/libdmabufheap" groups="pdk" revision="2b24eeb3ee79c84007d9801df4a8ef94a8a7a289" />
+  <project path="system/memory/libmeminfo" name="platform/system/memory/libmeminfo" groups="pdk" revision="a85a14143e74386879065c31154c69dcc343f54c" />
+  <project path="system/memory/libmemtrack" name="platform/system/memory/libmemtrack" groups="pdk" revision="ca23ba837a43721581af3dbaad2f0565a67e216d" />
+  <project path="system/memory/libmemunreachable" name="platform/system/memory/libmemunreachable" groups="pdk" revision="e80601666d2353dbcbe2890d60584e276ec3adac" />
+  <project path="system/memory/libwrapfd" name="platform/system/memory/libwrapfd" groups="pdk" revision="59500455030fa024acd13d8a041be9667f256e17" />
+  <project path="system/memory/lmkd" name="platform/system/memory/lmkd" groups="pdk" revision="d99f40f0d5872c3956dd41c324433eeda96bf08c" />
+  <project path="system/memory/mmd" name="platform/system/memory/mmd" groups="pdk" revision="f9501112b1e2adec659532e5ce0d5aa614cfdf8e" />
+  <project path="system/netd" name="platform/system/netd" groups="pdk" revision="478ae94cef5381723008fe4cbbb23fa0ed89abdf" />
+  <project path="system/nvram" name="platform/system/nvram" groups="pdk" revision="da68dc39fb74baa6e110578636cde552efd148c5" />
+  <project path="system/secretkeeper" name="platform/system/secretkeeper" groups="pdk" revision="912729d7c6f7df7438da6f8a83b5457b317d1c0c" />
+  <project path="system/secure_element" name="platform/system/secure_element" groups="pdk" revision="42b3c0d87bb13e6a922127ba56112bb0475c6c5b" />
+  <project path="system/security" name="platform/system/security" groups="pdk" revision="6823d078a9fcd51c373209b48dd45247451a5172" />
+  <project path="system/see/authmgr" name="platform/system/see/authmgr" groups="pdk" revision="19b8f12ede7e0bc419bbcc3bfe41d452f6c0f379" />
+  <project path="system/sepolicy" name="platform/system/sepolicy" groups="pdk" revision="7e7e42e3ff01369c815bc4d4bd9d80e032f92d2b" />
+  <project path="system/server_configurable_flags" name="platform/system/server_configurable_flags" groups="pdk" revision="f213a30e78bb31e0f0724ce19b2ffcbfbfd0ed95" />
+  <project path="system/software_defined_vehicle/common" name="platform/system/software_defined_vehicle/common" groups="swcar,pdk" revision="ceb454f7b9ba876f33999354b9a0f20b1afd0174" />
+  <project path="system/software_defined_vehicle/health_monitor" name="platform/system/software_defined_vehicle/health_monitor" groups="swcar,pdk" revision="cbd769a548fd02e9b5a13732d7f7cdada54f0fb0" />
+  <project path="system/software_defined_vehicle/lifecycle_management" name="platform/system/software_defined_vehicle/lifecycle_management" groups="swcar,pdk" revision="1c300ba54d7c9cd1473612a262f4490af8014182" />
+  <project path="system/software_defined_vehicle/middleware" name="platform/system/software_defined_vehicle/middleware" groups="swcar,pdk" revision="cf676cd314840352bf7241dcc73782eb8246f547" />
+  <project path="system/software_defined_vehicle/orchestration" name="platform/system/software_defined_vehicle/orchestration" groups="swcar,pdk" revision="9702ac0dda1a087d0c38177e1fc55dc65d995080" />
+  <project path="system/software_defined_vehicle/samples" name="platform/system/software_defined_vehicle/samples" groups="swcar,pdk" revision="7dfaa6eba677bf4a053c7ff02c050fcc3c78556b" />
+  <project path="system/software_defined_vehicle/sdv_gateway" name="platform/system/software_defined_vehicle/sdv_gateway" groups="swcar,pdk" revision="b8abf8d1f80282682ce0da465575953f22b19230" />
+  <project path="system/software_defined_vehicle/service_bundles_registry" name="platform/system/software_defined_vehicle/service_bundles_registry" groups="swcar,pdk" revision="467d6b640e04078bb0e4e4680b4e0c7d2eadd35c" />
+  <project path="system/software_defined_vehicle/some_ip" name="platform/system/software_defined_vehicle/some_ip" groups="swcar,pdk" revision="bab37c1eae55233ea8d9281051a9d91d1ee3848d" />
+  <project path="system/software_defined_vehicle/tools" name="platform/system/software_defined_vehicle/tools" groups="swcar,pdk" revision="f8b936767dbd323c4b7113accb3838332aaebce8" />
+  <project path="system/software_defined_vehicle/update_manager" name="platform/system/software_defined_vehicle/update_manager" groups="swcar,pdk" revision="75f448c29fa2cbc92007116c35a0b17f2e0bb8fa" />
+  <project path="system/software_defined_vehicle/vpm" name="platform/system/software_defined_vehicle/vpm" groups="swcar,pdk" revision="ea05588d5be85f87448035fe3ec6a3576147e7ce" />
+  <project path="system/software_defined_vehicle/vsidl" name="platform/system/software_defined_vehicle/vsidl" groups="swcar,pdk" revision="622f3a2498011849ac2db425236740768e26944b" />
+  <project path="system/software_defined_vehicle/automotive_services" name="platform/system/software_defined_vehicle/automotive_services" groups="swcar,pdk" revision="4d900260a96bb216b0c8fdb51d2d2db75f4166f9" />
+  <project path="system/software_defined_vehicle/platform" name="platform/system/software_defined_vehicle/platform" groups="swcar,pdk" revision="af5018fa2f06d8ff36de4cb3e02197f1590d91a0" />
+  <project path="system/software_defined_vehicle/telemetry" name="platform/system/software_defined_vehicle/telemetry" groups="swcar,pdk" revision="ae83b9ca8cfd7da349e0948edc0da3ce026afb00" />
+  <project path="system/teeui" name="platform/system/teeui" groups="pdk" revision="f27ce71775aa53a90674b10791990baf6f74f85f" />
+  <project path="system/testing/gtest_extras" name="platform/system/testing/gtest_extras" groups="pdk" revision="10bf96be1e2c8a5f0b9b0e19128131d190ebba7c" />
+  <project path="system/timezone" name="platform/system/timezone" groups="pdk" revision="998e33760cb22ff07437e654e56a5cee21ce587b" />
+  <project path="system/tools/aidl" name="platform/system/tools/aidl" groups="pdk" revision="d5c6d4c121711e94883f4823673c0b3d291653cf" />
+  <project path="system/tools/hidl" name="platform/system/tools/hidl" groups="pdk" revision="3fc7bf1d73f4e875a2e5e4925360bd6393fa2d9a" />
+  <project path="system/tools/mkbootimg" name="platform/system/tools/mkbootimg" groups="pdk" revision="9347fe9841edf51f8386c55a9ef9b6af457c2b9f" />
+  <project path="system/tools/sysprop" name="platform/system/tools/sysprop" groups="pdk" revision="5fe4c7efe2cda286f3e129b08471a3d4616846f5" />
+  <project path="system/tools/xsdc" name="platform/system/tools/xsdc" groups="pdk" revision="a8fe5625953477a30a50c4726c9cd8361f0ca5a5" />
+  <project path="system/unwinding" name="platform/system/unwinding" groups="pdk" revision="fe6374ed3fc8b7f137f04063c1b3292ee77d29f7" />
+  <project path="system/update_engine" name="platform/system/update_engine" groups="pdk" revision="84e8caedd50d942d657fcf1a94285a40d0461df6" />
+  <project path="system/usb" name="platform/system/usb" groups="pdk" revision="0aec56db248e521d26cbc02c3f45107c9db46b89" />
+  <project path="system/usb_info_tools" name="platform/system/usb_info_tools" groups="pdk" revision="c7502b3b3d621c3b7bda2f1f7156691cd325228c" />
+  <project path="system/vold" name="platform/system/vold" groups="pdk" revision="acd816a6c5b84cc0db29a5d86bc4f70d1a7fa208" />
+  <project path="system/weaver" name="platform/system/weaver" groups="pdk" revision="af0d7040c61b2efa5ea286a23ff39d63e1a8e0cc" />
+  <project path="system/zygote" name="platform/system/zygote" groups="pdk" revision="832bcbb42ebcdab4a985274cbb25507a55e39784" />
+  <project path="test/dittosuite" name="platform/test/dittosuite" groups="pdk" revision="4be38da36e139578a8c22473143066962235f87d" />
+  <project path="test/robolectric-extensions" name="platform/test/robolectric-extensions" groups="pdk-cw-fs,pdk-fs,sysui-studio" revision="f8c6026b9ca35e0510094b3e34df78f3dd7b96bb" />
+  <project path="test/mlts/benchmark" name="platform/test/mlts/benchmark" groups="pdk" revision="78fe60c36525e80e89ae8c464b7e1123cc1f2229" />
+  <project path="test/mlts/models" name="platform/test/mlts/models" groups="pdk" revision="cbb1ae5cfde49ed06ccf4afaa2fae1054364d4f3" />
+  <project path="test/app_compat/csuite" name="platform/test/app_compat/csuite" groups="pdk" revision="c8bd3cff19eb4a906ce50f6ad63bb97ca6b0bbd4" />
+  <project path="test/cts-root" name="platform/test/cts-root" groups="pdk-arsp-ag-sot,pdk-arsp-common" revision="a387ae98c453417bad8135df72006f83fcdf4489" />
+  <project path="test/suite_harness" name="platform/test/suite_harness" groups="cts,pdk-cw-fs,pdk-fs" revision="22d1cc3f8104d7957419816d87ad0fd7b47de3b9" />
+  <project path="test/vts" name="platform/test/vts" groups="vts,pdk" revision="d64f5c6835574ebd411fe72d12e7594cb5e8aaa6" />
+  <project path="test/vts-testcase/hal" name="platform/test/vts-testcase/hal" groups="vts,pdk" revision="d1a12d6f63dfcd2412ac93ad7c8b61a9849f9f28" />
+  <project path="test/vts-testcase/kernel" name="platform/test/vts-testcase/kernel" groups="vts,pdk" revision="1d8e9e6558bc70a05e43b8116a2b7002924be937" />
+  <project path="test/vts-testcase/nbu" name="platform/test/vts-testcase/nbu" groups="vts,projectarch,pdk" revision="72a3bd47e665633df281314fd6be8b3e7d642f2a" />
+  <project path="test/vts-testcase/performance" name="platform/test/vts-testcase/performance" groups="vts,projectarch,pdk" revision="ccce5cfe7e4aa95865e85931bb35c1d454f5f59f" />
+  <project path="test/vts-testcase/security" name="platform/test/vts-testcase/security" groups="vts,projectarch,pdk" revision="3c8ae87e56bbaa391491b5f7d2f742f334f657fd" />
+  <project path="test/vts-testcase/vndk" name="platform/test/vts-testcase/vndk" groups="vts,pdk" revision="df31ad6bef65e974f34860388935a77ed28d0c05" />
+  <project path="test/catbox" name="platform/test/catbox" groups="pdk" revision="42e63c5dd0b7c71236ad33aa16b2edde34113650" />
+  <project path="toolchain/pgo-profiles" name="toolchain/pgo-profiles" groups="pdk" clone-depth="1" revision="b294c6d761df28456385a30e730c6248266e2122" />
+  <project path="tools/aadevtools" name="platform/tools/aadevtools" groups="pdk" revision="b32fbb6340ee6fe4a25d7b39d84085c084465677" />
+  <project path="tools/acloud" name="platform/tools/acloud" groups="tools,vts,projectarch,pdk,tradefed" revision="e000b863b4bbebdeb15e705dd93315f8a611871b" />
+  <project path="tools/apifinder" name="platform/tools/apifinder" groups="pdk,tools" revision="ed3cc22572ea5fc243355a6e5093f0fcd823685c" />
+  <project path="tools/apksig" name="platform/tools/apksig" groups="pdk,tradefed" revision="40ce26b370311ed7aa7718a4545c3664ecde5274" />
+  <project path="tools/apkzlib" name="platform/tools/apkzlib" groups="pdk,tradefed" revision="9c3094a04dff8e70054da9eaa66b6011c81fa00d" />
+  <project path="tools/asuite" name="platform/tools/asuite" groups="pdk,sysui-studio" revision="d6ded759da06a2aaf93b43dd5590ebc9a84ac38c" />
+  <project path="tools/carrier_settings" name="platform/tools/carrier_settings" groups="tools" revision="0c06e18d60c9fbe6614f47994ee6f14feb96c6c5" />
+  <project path="tools/content_addressed_storage/prebuilts" name="platform/tools/content_addressed_storage/prebuilts" groups="pdk,tools" clone-depth="1" revision="5d39e9a582dedecdcfd55e224351adfa08db3c7a" />
+  <project path="tools/currysrc" name="platform/tools/currysrc" groups="pdk" revision="f4f0a6a0cadd5ca13faf551976558e6b712a3cf9" />
+  <project path="tools/deviceinfra/prebuilts" name="platform/tools/deviceinfra/prebuilts" groups="pdk,tools" clone-depth="1" revision="df082472fe26537247638ce82a3bfd364fd407c9" />
+  <project path="tools/dexter" name="platform/tools/dexter" groups="tools,pdk-cw-fs,pdk-fs" revision="2adc3c649435a89bafac9be550a9bdd2218e18d9" />
+  <project path="tools/doc_generation" name="platform/tools/doc_generation" groups="tools,pdk" revision="08aac91132a0b7109130271c27717b07f80ff8c3" />
+  <project path="tools/external_updater" name="platform/tools/external_updater" groups="tools" revision="df8ba6d4ad038192e6b71c034e0f0893cd68da15" />
+  <project path="tools/external/fat32lib" name="platform/tools/external/fat32lib" groups="tools" revision="11b1061d834666a605e7a02fe757341ef224a04d" />
+  <project path="tools/libpts" name="platform/tools/libpts" groups="pdk" revision="4bff86ee51d5d22f337cf07d6441cee68c037c77" />
+  <project path="tools/lint_checks" name="platform/tools/lint_checks" groups="pdk" revision="f4d9340c565352bf02b3048accd2c97b51bb627b" />
+  <project path="tools/loganalysis" name="platform/tools/loganalysis" groups="nopresubmit,pdk,tradefed" revision="946ef8d96bce8aac6349d394fa5dbfd804ef0a74" />
+  <project path="tools/mainline" name="platform/tools/mainline" groups="tools" revision="aac56540c88953b958ee8279aff17022760051d5" />
+  <project path="tools/metalava" name="platform/tools/metalava" groups="pdk,tools" revision="18ac968eeade426c0bcf238536ed498fad386683" />
+  <project path="tools/netsim" name="platform/tools/netsim" groups="pdk" revision="23aaadbaabbf3d049721c49fc9373331b72c3132" />
+  <project path="tools/platform-compat" name="tools/platform-compat" groups="pdk-cw-fs,pdk-fs,pdk,sysui-studio" revision="17fde053f72b1c8179dd35b6fc4feaf864dfae05" />
+  <project path="tools/ndkports" name="platform/tools/ndkports" groups="pdk" revision="2e149f73a8e792fff6dc6aadc18d0d919a071282" />
+  <project path="tools/repohooks" name="platform/tools/repohooks" groups="adt-infra,cts,developers,motodev,pdk,tools,tradefed,sysui-studio" revision="6a7031396fb5ab2ae368d463640306d5f87ac24a" />
+  <project path="tools/rootcanal" name="platform/tools/rootcanal" groups="pdk" revision="1f79ffa74b5fc8e6fd698c3e32bc66acfaea82a1" />
+  <project path="tools/rr_prebuilt" name="platform/tools/rr_prebuilt" groups="pdk" clone-depth="1" revision="0d59375f6eb5bc1ad6248266bc03e6b78704fda7" />
+  <project path="tools/security" name="platform/tools/security" groups="pdk,tools" revision="47a422c0becac2fab1c2fab456730811b69481bb" />
+  <project path="tools/test/desktop/mobly" name="platform/tools/test/desktop/mobly" groups="pdk" revision="8d84b8667ef1d1fa0f330ae32ea3fbee21be7807" />
+  <project path="tools/strictdeps" name="platform/tools/strictdeps" groups="pdk" revision="646d827f4e8990133410e6c2077594d3b3ead625" />
+  <project path="tools/test/connectivity" name="platform/tools/test/connectivity" groups="pdk" revision="f1b4819e1abeaeff184e92d52b65d4c0e0a78abb" />
+  <project path="tools/test/mobly_extensions" name="platform/tools/test/mobly_extensions" groups="pdk" revision="df6c733dbefacd8864dc92dddc89ce023b906a39" />
+  <project path="tools/test/mobly_snippets" name="platform/tools/test/mobly_snippets" groups="pdk" revision="9250e400d188fd7ef9a15b99495143efabf3077c" />
+  <project path="tools/test/openhst" name="platform/tools/test/openhst" groups="tools" revision="a64b367cb2361a732bb72cbcb30ac9ecb2a6cccb" />
+  <project path="tools/tradefederation/core" name="platform/tools/tradefederation" groups="pdk,tradefed" revision="c6124f72ce9509534a218db25a0e75df4d303358" />
+  <project path="tools/tradefederation/contrib" name="platform/tools/tradefederation/contrib" groups="pdk,tradefed" revision="7a42035ddcc468889d61b3f9c7417c8c733ad4ff" />
+  <project path="tools/tradefederation/prebuilts" name="platform/tools/tradefederation/prebuilts" groups="pdk,tradefed" clone-depth="1" revision="8d939d4faf4f1daca012b80b8b55b6172f635add" />
+  <project path="tools/treble" name="platform/tools/treble" groups="tools,pdk" revision="ba8c764a532e1d046053f8332c810dbaaaad47d2" />
+  <project path="tools/trebuchet" name="platform/tools/trebuchet" groups="tools,cts,pdk,pdk-cw-fs,pdk-fs" revision="1f24c97f1189598850b3aee42f503ca2258b61fa" />
+  <project path="trusty/device/arm/generic-arm64" name="trusty/device/arm/generic-arm64" groups="trusty,pdk" revision="3c1a11dfd4bc1d416bf27219151916b07dd03693" />
+  <project path="trusty/device/arm/vexpress-a15" name="trusty/device/arm/vexpress-a15" groups="trusty,pdk" revision="303ea92e4d6e24dc9225029a0e5130c2eeaf4f9a" />
+  <project path="trusty/device/common" name="trusty/device/common" groups="trusty,pdk" revision="841b89cf955171b641af5f944a28e40cb5dc6653" />
+  <project path="trusty/device/desktop" name="trusty/device/desktop" groups="android-desktop,pdk,trusty" revision="25ee0b3d10fa7020ef6d0dca7d70eebe361ca6d7" />
+  <project path="trusty/device/nxp/imx7d" name="trusty/device/nxp/imx7d" groups="trusty,pdk" revision="b22c680157cb8b0bc688b19609144ebc0fe55a19" />
+  <project path="trusty/device/x86/generic-x86_64" name="trusty/device/x86/generic-x86_64" groups="trusty,pdk" revision="1f1d059582fe3dd8b177e91033f1d4bc29f3176b" />
+  <project path="trusty/hardware/nxp" name="trusty/lk/nxp" groups="trusty,pdk" revision="b7edfedaf3b4660d1d1b57087424bb56e5f59bde" />
+  <project path="trusty/host/common" name="trusty/host/common" groups="trusty,pdk" revision="e2c8fffc80b7448be0be425cc5932839d7ed7894">
+    <linkfile src="bazel/WORKSPACE.bazel" dest="trusty/WORKSPACE.bazel" />
+    <linkfile src="bazel/bazelrc" dest="trusty/.bazelrc" />
+  </project>
+  <project path="trusty/kernel" name="trusty/lk/trusty" groups="trusty,pdk" revision="a73ac68f8e38ad281a3dac5361c9360b0c89cf52" />
+  <project path="trusty/user/app/authmgr" name="trusty/app/authmgr" groups="trusty,pdk" revision="662dccf0e6c59c5f6cadffdeec5048ae229b22d2" />
+  <project path="trusty/user/app/avb" name="trusty/app/avb" groups="trusty,pdk" revision="f9c7a6f1c8a1b8825c190de042f9933f30b8fa61" />
+  <project path="trusty/user/app/cast-auth" name="trusty/app/cast-auth" groups="trusty,pdk" revision="873d46bdb2de5059aa46431fb7d2c3b5c9573b15" />
+  <project path="trusty/user/app/confirmationui" name="trusty/app/confirmationui" groups="trusty,pdk" revision="ff29a3a01fb0d0ea1e4eea76ab58a0168c54c45d" />
+  <project path="trusty/user/app/gatekeeper" name="trusty/app/gatekeeper" groups="trusty,pdk" revision="6ec9482662c6b3e7be532337d9aa408ed2402644" />
+  <project path="trusty/user/app/keymaster" name="trusty/app/keymaster" groups="trusty,pdk" revision="1550e7b92cbd336cd854dd4329c8f0eefed91395" />
+  <project path="trusty/user/app/keymint" name="trusty/app/keymint" groups="trusty,pdk" revision="38f01a37c7df556c600f2686cf5ff908eb249da6" />
+  <project path="trusty/user/app/sample" name="trusty/app/sample" groups="trusty,pdk" revision="b5d7684851f297b60918e22957d6da256af0d785" />
+  <project path="trusty/user/app/secretkeeper" name="trusty/app/secretkeeper" groups="trusty,pdk" revision="126a8496fe8c8c0cf261c65cecdd66f0613de5a2" />
+  <project path="trusty/user/app/storage" name="trusty/app/storage" groups="trusty,pdk" revision="b7230939b7263c4908bacef9b43a98eed4e1424f" />
+  <project path="trusty/user/base" name="trusty/lib" groups="trusty,pdk" revision="c5cb02566cde974ce617a6e4f9ca815901e333ea" />
+  <project path="trusty/user/desktop" name="trusty/user/desktop" groups="android-desktop,pdk,trusty" revision="ff33cb1234eba73ed8dd5a00e4d0780fe5185be1" />
+  <project path="trusty/vendor/google/aosp" name="trusty/vendor/google/aosp" groups="trusty,pdk" revision="9c665900ef073ff232ad891bd440fa8f129018fe">
+    <copyfile src="lk_inc.mk" dest="lk_inc.mk" />
+  </project>
+</manifest>

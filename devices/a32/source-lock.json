@@ -1,0 +1,145 @@
+{
+  "status": "BLOCKED_NOT_BUILDABLE_NOT_FLASHABLE",
+  "base": "Existing AOSP 17, NOT the LineageOS snapshot",
+  "aosp": [
+    {
+      "path": "build/make",
+      "head": "db2af4273fbe327f4d082f92e42193fbbedc3d1b"
+    },
+    {
+      "path": "frameworks/base",
+      "head": "008444ab4b0b846a884dcbe6de97d8d5cd4e7451"
+    },
+    {
+      "path": "frameworks/native",
+      "head": "593e3052380a5890d9c5fcefcda1e7275f6a2c01"
+    },
+    {
+      "path": "frameworks/av",
+      "head": "358ba8a2ab5cfa9316d24bce62fe5f3fd42dc50e"
+    },
+    {
+      "path": "hardware/interfaces",
+      "head": "ad6c3f901a7d9bcd7129c59c6b2bd59348c8e356"
+    },
+    {
+      "path": "system/libvintf",
+      "head": "4bb656a28cd971ec7577415d5b473624f9443075"
+    },
+    {
+      "path": "system/sepolicy",
+      "head": "7e7e42e3ff01369c815bc4d4bd9d80e032f92d2b"
+    },
+    {
+      "path": "system/core",
+      "head": "f27a8b52f9bf2b6c185c244ea0d7373df6ecfd8a"
+    },
+    {
+      "path": "system/media",
+      "head": "db3f396719824a3a68b3722767f1d6682b5355d5"
+    },
+    {
+      "path": "kernel/configs",
+      "head": "0fa04baabcdbb9583a8441936679932a81b325de"
+    },
+    {
+      "path": "packages/apps/Settings",
+      "head": "b4105a769c098f3a9e80f4f97487cde1118c9ffd"
+    },
+    {
+      "path": "packages/apps/Contacts",
+      "head": "820a8a55030a17a540920e6f2b00a61cf6c8dfcd"
+    }
+  ],
+  "donor_projects": [
+    {
+      "name": "LineageOS/android_device_mediatek_sepolicy_vndr",
+      "path": "device/mediatek/sepolicy_vndr",
+      "revision": "84712e40a702940183fff33b974c449c45d3c3f8",
+      "upstream": "lineage-24.0",
+      "dest-branch": "lineage-24.0",
+      "groups": "local::a32",
+      "source_url": "https://github.com/LineageOS/android_device_mediatek_sepolicy_vndr",
+      "role": "reference only; not checked out or activated"
+    },
+    {
+      "name": "LineageOS/android_prebuilts_clang_kernel_linux-x86_clang-r416183b",
+      "path": "prebuilts/clang/kernel/linux-x86/clang-r416183b",
+      "revision": "54220fd601050b350b2af7adc913089ebf0e7aed",
+      "upstream": "lineage-20.0",
+      "dest-branch": "lineage-20.0",
+      "clone-depth": "1",
+      "source_url": "https://github.com/LineageOS/android_prebuilts_clang_kernel_linux-x86_clang-r416183b",
+      "role": "reference only; not checked out or activated"
+    },
+    {
+      "name": "samsung-mt6768-aosp/android_device_samsung_a32",
+      "path": "device/samsung/a32",
+      "revision": "721b80f2e9c9ece898701165d3031a94cbd53153",
+      "upstream": "lineage-24.0",
+      "dest-branch": "lineage-24.0",
+      "groups": "local::a32",
+      "source_url": "https://github.com/samsung-mt6768-aosp/android_device_samsung_a32",
+      "role": "reference only; not checked out or activated"
+    },
+    {
+      "name": "samsung-mt6768-aosp/android_device_samsung_mt6768-common",
+      "path": "device/samsung/mt6768-common",
+      "revision": "55dd31aa2c5e037c07843ba64b565563d342ee20",
+      "upstream": "lineage-24.0",
+      "dest-branch": "lineage-24.0",
+      "groups": "local::a32",
+      "source_url": "https://github.com/samsung-mt6768-aosp/android_device_samsung_mt6768-common",
+      "role": "reference only; not checked out or activated"
+    },
+    {
+      "name": "samsung-mt6768-aosp/android_kernel_samsung_mt6768",
+      "path": "kernel/samsung/mt6768",
+      "revision": "0ee501d1af98faee49fa058f06026b8d23f1df44",
+      "upstream": "lineage-24.0",
+      "dest-branch": "lineage-24.0",
+      "groups": "local::a32",
+      "source_url": "https://github.com/samsung-mt6768-aosp/android_kernel_samsung_mt6768",
+      "role": "reference only; not checked out or activated"
+    },
+    {
+      "name": "samsung-mt6768-aosp/android_vendor_samsung_a32",
+      "path": "vendor/samsung/a32",
+      "revision": "e897400e0d97c0a320d8a821248af21051ffc2f4",
+      "upstream": "lineage-24.0-A325F",
+      "dest-branch": "lineage-24.0-A325F",
+      "groups": "local::a32",
+      "source_url": "https://github.com/samsung-mt6768-aosp/android_vendor_samsung_a32",
+      "role": "reference only; not checked out or activated"
+    },
+    {
+      "name": "samsung-mt6768-aosp/android_vendor_samsung_mt6768-common",
+      "path": "vendor/samsung/mt6768-common",
+      "revision": "d5419609fab823e6236a27ec041b2e868f3c52fb",
+      "upstream": "lineage-24.0",
+      "dest-branch": "lineage-24.0",
+      "groups": "local::a32",
+      "source_url": "https://github.com/samsung-mt6768-aosp/android_vendor_samsung_mt6768-common",
+      "role": "reference only; not checked out or activated"
+    },
+    {
+      "name": "samsung-mt6768-aosp/hardware_mediatek",
+      "path": "hardware/mediatek",
+      "revision": "ed41810724caac09e050b62311a87adca869ab1a",
+      "upstream": "lineage-24.0",
+      "dest-branch": "lineage-24.0",
+      "groups": "local::a32",
+      "source_url": "https://github.com/samsung-mt6768-aosp/hardware_mediatek",
+      "role": "reference only; not checked out or activated"
+    }
+  ],
+  "manifest_source": "${LIBRA_SOURCE}/local_manifests/snapshot-complet.xml",
+  "manifest_sha256": "41d7386c62ef705788903a22673d9253228092ccb7656e63e4a54ff216aef8ff",
+  "patches_applied": false,
+  "donor_scripts_run": false,
+  "kernel_build_run": false,
+  "notes": [
+    "Lineage revisions are BSP provenance only; no vendor/lineage product inheritance.",
+    "No vendor HAL is enabled by the templates."
+  ]
+}

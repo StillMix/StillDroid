@@ -1,0 +1,30 @@
+{
+  "argv": [
+    "${AOSP_ROOT}/out/host/linux-x86/bin/checkvintf",
+    "--check-compat",
+    "--kernel",
+    "4.14.357:${STAGE}/evidence/upstream/kernel/samsung/mt6768/arch/arm64/configs/mt6768-unifiedk414_lineage_defconfig",
+    "--dirmap",
+    "/system:${STAGE}/evidence/rootfs/system",
+    "--dirmap",
+    "/system_ext:${STAGE}/evidence/rootfs/system_ext",
+    "--dirmap",
+    "/product:${STAGE}/evidence/rootfs/product",
+    "--dirmap",
+    "/vendor:${STAGE}/evidence/rootfs/vendor",
+    "--dirmap",
+    "/odm:${STAGE}/evidence/rootfs/odm",
+    "--dirmap",
+    "/apex:${STAGE}/evidence/rootfs/apex",
+    "--property",
+    "ro.product.first_api_level=30",
+    "--property",
+    "ro.vendor.build.version.sdk=31",
+    "--property",
+    "ro.vndk.version=31"
+  ],
+  "exit_code": 70,
+  "scope": "negative version-family probe only; upstream defconfig is NOT the final a32 kernel .config",
+  "kernel_check_enabled": true,
+  "full_donor_kernel_validation": false
+}

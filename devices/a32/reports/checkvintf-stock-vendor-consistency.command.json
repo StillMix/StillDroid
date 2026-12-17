@@ -1,0 +1,15 @@
+{
+  "argv": [
+    "${AOSP_ROOT}/out/host/linux-x86/bin/checkvintf",
+    "--check-one",
+    "--dirmap",
+    "/vendor:${STAGE}/evidence/rootfs/vendor",
+    "--dirmap",
+    "/odm:${STAGE}/evidence/rootfs/odm"
+  ],
+  "exit_code": 0,
+  "utc": "2026-12-17T09:06:35.130681+00:00",
+  "kernel_checks_disabled": false,
+  "scope": "metadata diagnostic, NOT full a32 target validation",
+  "tool_sha256": "d20cce8bb1e640bc365be8054ac13019f4305dbf73a76803738434ad0d2953ce"
+}

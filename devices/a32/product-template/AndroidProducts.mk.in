@@ -1,0 +1,5 @@
+# Staging template. Not registered in the current AOSP checkout.
+$(error STILLDROID_A32_STAGE1_BLOCKED_VINTF_KERNEL_AVB_FBE)
+
+PRODUCT_MAKEFILES := $(LOCAL_DIR)/stilldroid_a32.mk
+COMMON_LUNCH_CHOICES := stilldroid_a32-aosp_current-userdebug

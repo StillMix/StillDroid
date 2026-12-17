@@ -1,0 +1,21 @@
+# Local outputs, factory firmware, signing material and tools are never source.
+.local/
+__pycache__/
+*.pyc
+out/
+out-*/
+.repo/
+factory/
+proprietary/
+*.img
+*.img.*
+*.apk
+*.apex
+*.zip
+*.enc4
+*.tar.md5
+*.pem
+*.pk8
+*.p12
+*.key
+*.jks

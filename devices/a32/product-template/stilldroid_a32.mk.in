@@ -1,0 +1,20 @@
+# SPDX-License-Identifier: Apache-2.0
+# Intent only: activating this product is blocked until compatibility is proven.
+$(error STILLDROID_A32_STAGE1_BLOCKED_VINTF_KERNEL_AVB_FBE)
+
+# Native AOSP runtime with 64-bit primary and 32-bit secondary zygote.
+$(call inherit-product, $(SRC_TARGET_DIR)/product/core_64_bit.mk)
+$(call inherit-product, $(SRC_TARGET_DIR)/product/base_system.mk)
+
+PRODUCT_NAME := stilldroid_a32
+PRODUCT_DEVICE := a32
+PRODUCT_BRAND := StillDroid
+PRODUCT_MANUFACTURER := samsung
+PRODUCT_MODEL := SM-A325F
+# Verified ro.product.first_api_level from the factory vendor, not the new OS SDK.
+PRODUCT_SHIPPING_API_LEVEL := 30
+# Both the factory kernel and the donor config use 4 KiB memory pages.
+PRODUCT_MAX_PAGE_SIZE_SUPPORTED := 4096
+
+# No vendor/lineage inheritance, proprietary file imports, HAL services or
+# stock-fingerprint spoofing. Telephony and other hardware are later stages.
